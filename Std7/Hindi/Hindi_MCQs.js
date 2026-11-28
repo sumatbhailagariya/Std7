@@ -1680,3 +1680,161 @@ var Std7_Hindi_MCQs = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "अपूर्व अनुभव (અપૂર્વ અનુભવ)",
+  "questionType": "બહુવિકલ્પી પ્રશ્નો (MCQs)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'अपूर्व अनुभव' पाठ के लेखक कौन हैं?",
+      "options": "A. सुभद्रा कुमारी चौहान, B. तेत्सुको कुरियानागी, C. प्रेमचंद, D. महादेवी वर्मा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. तेत्सुको कुरિયાનાગી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તોત્તો-ચાન એ જાપાનીઝ નામ છે, એટલે લેખકનું નામ પણ 'તેત્સુકો' (જાપાનીઝ) જેવું જ હશે તે યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "तोत्तो-चान का निजी पेड़ कहाँ स्थित था?",
+      "options": "A. स्कूल के खेल के मैदान में, B. कुहोनबुत्सु जाने वाली सड़क के पास, C. उसके घर के पीछे, D. पार्क के बीचों-बीच",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. कुहोनबुत्सु जाने वाली सड़क के पास</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કુહનબુત્સુ' (Kuhonbutsu) - આ જગ્યાનું નામ બે-ત્રણ વાર બોલશો એટલે તોત્તો-ચાનના રોડ સાથે જોડાઈ જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "यासुकी-चान को कौन-सी बीमारी थी?",
+      "options": "A. बुखार, B. टाइफाइड, C. पोलियो, D. दमा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. पोलियो</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'યા-પો' યાદ રાખો. યા એટલે યાશુકી અને પો એટલે પોલિયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "तोमोगे स्कूल में हर बच्चे का अपना क्या था?",
+      "options": "A. एक कमरा, B. एक खिलौना, C. एक निजी पेड़, D. एक कुत्ता",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. एक निजी पेड़</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ વાર્તા આખી ઝાડ પર ચઢવા વિશે છે, એટલે દરેક પાસે પોતાનું 'ઝાડ' (પેડ) હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "तोत्तो-चान ने यासुकी-चान को कहाँ आमंत्रित किया था?",
+      "options": "A. अपने घर पर, B. अपने निजी पेड़ पर, C. पिकनिक पर, D. सिनेमा देखने",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. अपने निजी पेड़ पर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તોત્તો-ચાન પોલિયોગ્રસ્ત મિત્રને દુનિયા બતાવવા પોતાના ઝાડ (Private Tree) પર જ બોલાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "यासुकी-चान के हाथ-पैर कैसे थे?",
+      "options": "A. बहुत मजबूत, B. बहुत लंबे, C. पोलियो के कारण कमजोर और स्थिर, D. बहुत सुंदर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. पोलियो के कारण कमजोर और स्थिर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોલિયોની અસર હંમેશા અંગોની નબળાઈ (Weakness) માં જોવા મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "तोत्तो-चान ने अपनी माँ से झूठ क्यों बोला?",
+      "options": "A. क्योंकि उसे स्कूल नहीं जाना था, B. क्योंकि वह फिल्म देखने जा रही थी, C. क्योंकि वह यासुकी-चान को पेड़ पर चढ़ाने वाली थी, D. क्योंकि उसे पैसे चाहिए थे",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. क्योंकि वह यासुकी-चान को पेड़ पर चढ़ाने वाली थी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો સાચું કહેત તો મમ્મી જોખમને લીધે ના પાડી દેત, એટલે એણે ડેન-એન-ચોફુ જવાનું બહાનું કાઢ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "तोत्तो-चान यासुकी-चान को पेड़ पर चढ़ाने के लिए चौकीदार के छप्पर से क्या खींचकर लाई?",
+      "options": "A. एक रस्सी, B. एक तिपाई सीढ़ी, C. एक मेज, D. एक बड़ी छड़ी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. एक तिपाई सीढ़ी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાદી નિસરણી કામ ન લાગી એટલે 'ત્રણ પગ વાળી' (તિપાઈ - Stepladder) સીઢી લાવી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "तोत्तो-चान का पेड़ जमीन से कितनी ऊँचाई पर था (जहाँ से दो शाखाएँ निकलती थीं)?",
+      "options": "A. दो फुट, B. चार फुट, C. छह फुट, D. दस फुट",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. छह फुट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક સામાન્ય માણસની ઊંચાઈ જેટલી એટલે કે '6 ફૂટ' યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "यासुकी-चान ने पहली बार पेड़ पर चढ़कर क्या देखा?",
+      "options": "A. ऊँचे पहाड़, B. पूरी दुनिया का एक नया नजारा, C. अपना घर, D. स्कूल की छत",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. पूरी दुनिया का एक नया नजारा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે ક્યારેય નથી કર્યું એ કરવાથી નવો નજારો (New View) જ મળે, એટલે જ પાઠનું નામ 'અપૂર્વ અનુભવ' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "तोत्तो-चान और यासुकी-चान किस शहर में रहते थे?",
+      "options": "A. ओसाका, B. टोक्यो, C. हिरोशिमा, D. नागासाकी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. टोक्यो</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જાપાનની રાજધાની 'ટોક્યો' માં આ શાળા આવેલી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "यासुकी-चान की बहन कहाँ रहती थी जिसने उसे टेलीविजन के बारे में बताया था?",
+      "options": "A. चीन में, B. भारत में, C. अमेरिका में, D. इंग्लैंड में",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. अमेरिका में</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તે સમયે ટીવી (Television) ની નવી શોધ અમેરિકામાં વધુ ચર્ચામાં હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "यासुकी-चान ने टेलीविजन को क्या बताया?",
+      "options": "A. एक रेडियो, B. एक छोटा डब्बा, C. एक जादू की छड़ी, D. एक बड़ी मशीन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. एक छोटा डब्बा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જૂના જમાનાના ટીવી ડબ્બા જેવા જ લાગતા હતા, એટલે 'છોટા ડબ્બા' (Small Box).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "पेड़ पर चढ़ते समय यासुकी-चान और तोत्तो-चान को सबसे ज्यादा किसने परेशान किया?",
+      "options": "A. बारिश ने, B. तेज हवा ने, C. कड़ी धूप ने, D. ठंड ने",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. कड़ी धूप ने</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉનાળાના દિવસો હતા, એટલે 'તડકો' (ધૂપ) જ નડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "यासुकी-चान को पेड़ की द्विशाखा तक पहुँचाने के लिए तोत्तो-चान ने क्या किया?",
+      "options": "A. उसे धक्का दिया, B. पीछे से अपने सिर से सहारा दिया, C. रस्सी से खींचा, D. चौकीदार को बुलाया",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. पीछे से अपने सिर से सहारा दिया</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તોત્તો-ચાન પોતે નાની હતી, એટલે એણે પોતાના 'માથા' (Head) નો ટેકો આપીને એને ઉપર ધકેલ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "तोत्तो-चान और यासुकी-चान का यह अनुभव 'अपूर्व' क्यों था?",
+      "options": "A. क्योंकि वे दोनों गिर गए थे, B. क्योंकि इससे पहले ऐसा कभी नहीं हुआ था, C. क्योंकि उन्होंने बहुत पैसे कमाए, D. क्योंकि वे स्कूल से भाग गए थे",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. क्योंकि इससे पहले ऐसा कभी नहीं हुआ था</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અપૂર્વ' = અ + પૂર્વ (જે પૂર્વે ક્યારેય ન બન્યું હોય તેવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "सीढ़ी के सबसे ऊपरी डंडे पर पहुँचकर यासुकी-चान कैसा महसूस कर रहा था?",
+      "options": "A. बहुत डरा हुआ, B. हताश और उदास, C. खुश और उत्साहित, D. उसे नींद आ रही थी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. हताश और उदास</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે તે પહેલીવાર સીઢીના છેડે પહોંચ્યો ત્યારે તે આગળ ન વધી શક્યો, તેથી થોડીવાર માટે 'હતાશ' થઈ ગયો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'द्विशाखा' शब्द का क्या अर्थ है?",
+      "options": "A. दो पत्तों वाला, B. जहाँ से पेड़ दो भागों में बँटता हो, C. पेड़ की जड़, D. पेड़ का फल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. जहाँ से पेड़ दो भागों में बँटता हो</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દ્વિ (બે) + શાખા (ડાળી). જે જગ્યાએથી બે ડાળીઓ પડતી હોય તે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "यासुकी-चान के लिए पेड़ पर चढ़ना किसका प्रश्न था?",
+      "options": "A. जीवन-मरण का, B. खेल-कूद का, C. बड़ी हिम्मत और चुनौती का, D. सजा का",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. बड़ी हिम्मत और चुनौती का</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક વિકલાંગ બાળક માટે ઝાડ પર ચઢવું એ દુનિયાનો સૌથી મોટો 'પડકાર' (Challenge) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "स्टेशन पर तोत्तो-चान ने अपनी माँ की आँखों में झाँकने से क्यों परहेज किया?",
+      "options": "A. क्योंकि उसे रोना आ रहा था, B. क्योंकि वह झूठ बोल रही थी, C. क्योंकि वह गुस्से में थी, D. क्योंकि धूप बहुत तेज थी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. क्योंकि वह झूठ बोल रही थी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે આપણે જૂઠું બોલીએ ત્યારે નજર મેળવી શકતા નથી (Eye contact avoid કરવો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'अपूर्व अनुभव' किस भाषा की मूल कृति का अनुवाद है?",
+      "options": "A. अंग्रेजी, B. हिंदी, C. जापानी, D. चीनी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C. जापानी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તોત્તો-ચાન, યાશુકી-ચાન, તોમોએ - આ બધા જાપાનીઝ નામો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "तोत्तो-चान की मदद के लिए अंत में पेड़ पर कौन छाया कर रहा था?",
+      "options": "A. बादल, B. बड़ा पत्ता, C. यासुकी-चान की बहन, D. चौकीदार",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> A. बादल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે તેઓ મહેનત કરતા હતા, ત્યારે ભગવાને વાદળ (Cloud) મોકલીને તેમને તડકાથી બચાવ્યા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "तिपाई सीढ़ी को स्थिर करने में किसने मदद की?",
+      "options": "A. चौकीदार ने, B. तोत्તો-चान ने स्वयं, C. यासुकी-चान ने, D. हवा ने",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. तोत्तो-चान ने स्वयं</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખું સાહસ તોત્તો-ચાને જ કર્યું હતું, એટલે સીઢી પકડવાનું કામ પણ તેણે જ કર્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "तोत्तो-चान को यासुकी-चान को ऊपर खींचते समय किसका डर था?",
+      "options": "A. पुलिस का, B. गिरने का અને કોઈ જોઈ જશે તેનો, C. होमवर्क का, D. अंधेरे का",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. गिरने का અને કોઈ જોઈ જશે તેનો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝાડ પર ચઢતી વખતે સૌથી મોટો ડર 'પડવાનો' (Falling) જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "लेखिका ने इस अनुभव को 'अपूर्व' क्यों कहा?",
+      "options": "A. क्योंकि यह बहुत महंगा था, B. क्योंकि यह साहस और मित्रता की अनोखी घटना थी, C. क्योंकि यह डरावना था, D. क्योंकि यह छोटा था",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> B. क्योंकि यह साहस और मित्रता की अनोखी घटना थी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દોસ્તી (Friendship) અને હિંમત (Courage) ના કારણે જ આ અનુભવ યાદગાર બન્યો.</p></div>"
+    }
+  ]
+}
