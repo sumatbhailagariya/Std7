@@ -156,3 +156,136 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "हम भी बनें महान",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "મેલે મેં નરેન્દ્રને એક ______ ખરીદા। (મિટી કા ખિલૌના, શિવલિંગ, છોટા બચ્ચા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શિવલિંગ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નરેન્દ્ર (વિકેકાનંદ) હંમેશા આધ્યાત્મિક હતા, એટલે તેમને રમકડું નહીં પણ 'શિવલિંગ' પસંદ કર્યું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નરેન્દ્રને બચ્ચે કો ______ કે નીચે આને સે બચાયા। (સાઇકિલ, મોટર, બૈલગાડી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોટર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસ્તા પર અકસ્માત 'મોટર'થી થતો હોય એમ યાદ રાખવું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "નરેન્દ્ર કે પાસ અબ કેવલ એક ______ બચી થી। (દુઅન્ની, ચવન્ની, અઠન્ની)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચવન્ની</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચ' થી ચવન્ની અને 'ચ' થી ચાર આના - નરેન્દ્ર પાસે છેલ્લે ચાર આના એટલે કે ચવન્ની વધી હતી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નરેન્દ્ર કે અનુસાર વસ્તુ સે ભી કીમતી ______ હૈ। (પૈસા, ઇન્સાન કી જાન, સમય)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઇન્સાન કી જાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માનવતા જ સૌથી મોટો ધર્મ છે, એટલે શિવલિંગ કરતા 'ઇન્સાન' મોટો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નરેન્દ્ર બડા હોકર સ્વામી ______ કે નામ સે પ્રસિદ્ધ હુઆ। (દયાનંદ, વિવેકાનંદ, રામકૃષ્ણ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિવેકાનંદ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નરેન્દ્ર' એ સ્વામી વિવેકાનંદનું બાળપણનું નામ છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સમારોહ કે મુખ્ય અતિથિ ______ થે। (ગોપાલકૃષ્ણ ગોખલે, મહાદેવ ગોવિંદ રાનડે, સચિન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મહાદેવ ગોવિંદ રાનડે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુખ્ય અતિથિ એટલે કે 'મહાન' વ્યક્તિ = 'મ' થી મહાદેવ ગોવિંદ રાનડે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સ્વયંસેવક ______ કી જાંચ કર રહા થા। (નામ, નિમંત્રણ-પત્ર, ઉમ્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિમંત્રણ-પત્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈપણ કાર્યક્રમમાં અંદર જવા 'કાર્ડ' (Invitation) જોઈએ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નિયમ સબકે લિએ ______ હોને ચાહિયે। (અલગ-અલગ, સમાન, કઠિન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાયદો બધા માટે એક સરખો - 'સમાન'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "દ્વાર પર નિમંત્રણ-પત્ર દેખકર પ્રવેશ દેને વાલા સ્વયંસેવક ______ થા। (નરેન્દ્ર, ગોપાલકૃષ્ણ ગોખલે, લોકમાન્ય તિલક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગોપાલકૃષ્ણ ગોખલે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગ' થી ગેટ અને 'ગ' થી ગોખલે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "અલ્પહાર કે સમય ક્રિકેટ ટીમ કા ______ નહીં દિખાઈ દે રહા થા। (કોચ, કપ્તાન, પ્રબંધક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કપ્તાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુખ્ય માણસ જ ગાયબ હોય ત્યારે જ પ્રશ્ન થાય, ક્રિકેટમાં મુખ્ય 'કપ્તાન' હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "કપ્તાન અપને કમરે મેં ______ કા અભ્યાસ કર રહા થા। (ગેંદબાજી, ક્ષેત્રરક્ષણ, બલ્લેબાજી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બલ્લેબાજી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સચિન હંમેશા બેટિંગ (બલ્લેબાજી) માટે જાણીતો છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સચિન તેન્દુલકર કે પિતા કા નામ ______ થા। (રમેશ, અર્જુન, સતીશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રમેશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સચિન રમેશ તેન્દુલકર - મધ્યમ નામ પિતાનું હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "સફળતા કા રહસ્ય એકાગ્રતા ઔર કઠોર ______ હૈ। (પરિશ્રમ, ભાગ્ય, આરામ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પરિશ્રમ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મહેનત (પરિશ્રમ) વગર સફળતા મળતી નથી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "હજરત અલી અપને રાજ્ય કે ______ કી જાંચ કરને ગએ। (ખજાને, વ્યાપાર, કામ-કાજ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખજાને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજ્યની તપાસમાં સૌથી મહત્વની વસ્તુ 'ખજાનો' હોય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "હજરત અલીને નિજી કામ કે લિએ ______ કી મોમબત્તી જલાઈ। (રાજ્ય, અપની, દોસ્ત કી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અપની</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રમાણિક માણસ પોતાનું કામ કરવા 'પોતાની' (અપની) વસ્તુ વાપરે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "હમ સબકે પૂર્વજ ______ થે। (બુદ્ધિમાન, આલસી, ઈમાનદાર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઈમાનદાર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠમાં હજરત અલી દ્વારા 'ઈમાનદારી'નો પાઠ શીખવાડ્યો છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "નરેન્દ્રને છોટે બચ્ચે કો બચાને મેં અપની ______ કી પરવાહ નહીં કી। (જાન, ચવન્ની, પુસ્તક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ બીજાને બચાવે ત્યારે તે પોતાની 'જાન' જોખમમાં નાખે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સ્વયંસેવકને મહાદેવ ગોવિંદ રાનડે કો પ્રવેશ દ્વાર પર ______ દિખાયે બિના અંદર જાને સે રોકા। (પૈસા, નિમંત્રણ-પત્ર, પહેચાન-પત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિમંત્રણ-પત્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ મુજબ 'નિમંત્રણ-પત્ર' અનિવાર્ય હતું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "સચિન તેન્દુલકર કી સફલતા કા આધાર ઉસકી ______ થી। (કિશ્મત, સતત મહેનત, અમીરી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સતત મહેનત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સચિનના જીવન પરથી 'પ્રેક્ટિસ' અને 'મહેનત' યાદ રાખવી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "હજરત અલી કા જીવન હમે ______ કી સીખ દેતા હૈ। (બેઈમાની, ઈમાનદારી, લાલચ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઈમાનદારી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોમબત્તી વાળો કિસ્સો 'ઈમાનદારી' (Honesty) દર્શાવે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "નરેન્દ્ર કે લિએ ______ સબસે ઉપર થા। (ખેલ, કર્તવ્ય, પૈસા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કર્તવ્ય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજાની મદદ કરવી એ આપણું સૌથી મોટું 'કર્તવ્ય' છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "પુણે કે ન્યુ ઇંગ્લિશ હાઈસ્કૂલ મેં ______ કા આયોજન થા। (ખેલ મહોત્સવ, વાર્ષિકોત્સવ, સંગીત સમારોહ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વાર્ષિકોત્સવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શાળામાં વર્ષના અંતે 'વાર્ષિકોત્સવ' (Annual Function) જ હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "સ્વયંસેવકને કિસી કે સાથ ______ કા વ્યવહાર નહીં કિયા। (અચ્છા, ભેદભાવ, સમાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભેદભાવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિયમ બધા માટે સરખા એટલે 'ભેદભાવ' વગરનું કામ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "ક્રિકેટ ટીમ કે કપ્તાનને રાત કો સોને સે પહેલે ક્યા કિયા? ______ કિયા। (ભોજન, અભ્યાસ, વિશ્રામ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અભ્યાસ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મહાન લોકો ઊંઘતા પહેલા પણ પોતાના લક્ષ્ય માટે 'અભ્યાસ' કરે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "હજરત અલી રાજ્ય કે કામ કે લિએ કિસે જલાતે થે? ______ (મોમબત્તી, લાલટેન, દીપક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોમબત્તી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંધારામાં પ્રકાશ માટે 'મોમબત્તી' (Candle) નો ઉપયોગ થયો છે. (NJ Classes)</p></div>"
+    }
+  ]
+}
