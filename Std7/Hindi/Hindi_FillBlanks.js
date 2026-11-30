@@ -630,3 +630,161 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "धरती की शान",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ધરતી કી ______ તૂ ભારત કી સંતાન. (શાન, જાન, માન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાની પહેલી પંક્તિ યાદ રાખો: 'ધરતી કી શાન' એટલે કે પૃથ્વીનું ગૌરવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "મનુષ્ય કી મુઠ્ઠિયોં મેં ______ બંધ હૈ. (આકાશ, પાતાળ, તૂફાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તૂફાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુઠ્ઠીમાં શક્તિ હોય અને શક્તિનું પ્રતીક અહીં 'તૂફાન' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "તૂ જો ચાહે પર્વત ______ કો ફોડ દે. (પહાડોં, પથ્થરોં, દીવારોં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પહાડોં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પર્વત સાથે હંમેશા 'પહાડ' શબ્દનો પ્રાસ બેસે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "મનુષ્ય ચાહે તો ______ કે રુખ કો મોડ દે. (હવાઓં, નદિયોં, સાગર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નદિયોં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નદીનો પ્રવાહ (રુખ) બદલવાની તાકાત મનુષ્યમાં છે તેમ કવિ કહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "મનુષ્ય માટી સે ______ નિચોડ સકતા હૈ. (તેલ, પાની, અમૃત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અમૃત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખેડૂત માટીમાંથી અનાજ પકવે છે, જેને કવિએ 'અમૃત' સમાન ગણાવ્યું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "મનુષ્ય ધરતી કો ______ સે જોડ સકતા હૈ. (અમ્બર, પાતાળ, સાગર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અમ્બર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધરતીની વિરુદ્ધમાં આકાશ (અમ્બર) આવે, મનુષ્ય આ બંનેને જોડી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "મનુષ્ય કી આત્મા મેં સ્વયં ______ હૈ. (શૈતાન, ભગવાન, ઇન્સાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભગવાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દરેક મનુષ્યમાં ઈશ્વરનો અંશ છે, એટલે કે 'ભગવાન' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "મનુષ્ય કે નયનોં મેં ______ હૈ. (નીર, જ્વાલ, પ્યાર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્વાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુસ્સામાં આંખો લાલ થાય તેને 'જ્વાલ' (અગ્નિ) સાથે સરખાવી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "મનુષ્ય કી ચાલ મેં ______ હૈ. (ભૂકંપ, સુનામી, ભૂચાલ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભૂચાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાલ અને ભૂચાલ - બંને શબ્દોના પ્રાસ મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "મનુષ્ય કી છાતી મેં ______ છિપા હૈ. (મહાકાલ, ઇન્દ્ર, અગ્નિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મહાકાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિવજીનું એક નામ મહાકાલ છે, જે વિનાશક શક્તિનું પ્રતીક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "પૃથ્વી કે લાલ તેરા ______ સા ભાલ. (સાગર, હિમગિરિ, આકાશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિમગિરિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાલ એટલે કપાળ. હિમાલય (હિમગિરિ) જેમ ઊંચો છે તેમ મનુષ્યનું કપાળ ગર્વથી ઊંચું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "તેરી ______ મેં તાણ્ડવ કા તાલ હૈ. (ભૃકુટિ, મુઠ્ઠી, છાતી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભૃકુટિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૃકુટિ એટલે ભ્રમર (Eyebrows). જ્યારે ગુસ્સો આવે ત્યારે તેમાં તાંડવ દેખાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "તેરી ______ મેં યુગ કા આહ્વાન હૈ. (સોચ, વાણી, કલમ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વાણી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનુષ્ય જે બોલે છે (વાણી), તેનાથી યુગ બદલાઈ શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ધરતી સા ______ તૂ હૈ અગ્નિ સા વીર. (ધીર, ગંભીર, શાંત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધીર</p><hr><p style='color:#d32f2f; padding:5px; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધરતી ધૈર્યવાન (ધીર) છે અને અગ્નિ પરાક્રમી (વીર) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "તૂ જો ચાહે તો ______ કો ભી થામ લે. (સૂરજ, કાલ, પવન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાલ એટલે સમય. મનુષ્ય સમયને પણ રોકવાની ક્ષમતા ધરાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "પાપોં કા ______ રુકે, પશુતા કા શીશ ઝુકે. (વિનાશ, પ્રલય, અંત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રલય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાપ વધે ત્યારે પ્રલય આવે, તેને મનુષ્ય રોકી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "મનુષ્ય તૂ બડા ______ હૈ. (બલવાન, મહાન, ચાલાક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મહાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ કવિતાનો મુખ્ય સંદેશ જ એ છે કે મનુષ્ય સૌથી 'મહાન' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "અમર તેરે પ્રાણ મિલા તુઝકો ______. (ઉપહાર, વરદાન, સમ્માન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વરદાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનુષ્યને અમરતાનું 'વરદાન' મળ્યું હોય તેવા કાર્યો તે કરી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "નિજ કો તૂ ______ ઝરા શક્તિ પહચાન. (માન, જાન, ઠાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોતાની જાતને ઓળખવી એટલે કે 'જાનના'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "'ધરતી કી શાન' કવિતા કે કવિ ______ હૈં. (પં. ભરત વ્યાસ, કબીરદાસ, તુલસીદાસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પં. ભરત વ્યાસ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભરત' એટલે ભારત, ભારતની શાન માટે 'ભરત વ્યાસ' યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "મનુષ્ય મેં નભ સી ______ હૈ. (ગતિ, મતિ, શક્તિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નભ (આકાશ) જેટલી વિશાળ બુદ્ધિ એટલે કે 'મતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "મનુષ્ય ચાહે તો ______ કો ભી ઝુકા સકતા હૈ. (હિમાલય, આકાશ, પાતાળ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આકાશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતા મુજબ મનુષ્ય આકાશ (અમ્બર) ને પણ ઝુકાવી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "મનુષ્ય કી વાણી મેં ______ કા આહ્વાન હૈ. (સંગ્રામ, યુગ, શાંતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> યુગ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવો 'યુગ' લાવવાની શક્તિ વાણીમાં છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "______ કે લાલ તેરા હિમગિરિ સા ભાલ. (ભારત, ધરતી, પૃથ્વી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પૃથ્વી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પૃથ્વી કે લાલ' એટલે પૃથ્વીનો પુત્ર એટલે કે મનુષ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "મનુષ્ય ગુરુ સા ______ હૈ. (ધીરજવાન, ગતિમાન, બુદ્ધિમાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગતિમાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુરુ એટલે વિશાળ અને ગતિશીલ જ્ઞાનનો સ્ત્રોત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "મનુષ્ય ચાહે તો મિટ્ટી સે ______ નિકાલ સકતા હૈ. (સોના, લોહા, અનાજ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અનાજ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાવવાહી અર્થમાં તે 'અમૃત' છે, પણ વ્યવહારમાં 'અનાજ' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "મનુષ્ય કી શક્તિ કે સામને ______ ભી હાર જાતા હૈ. (સૂરજ, કાલ, પવન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિ કહે છે કે મનુષ્ય કાલ (સમય) ને પણ થંભાવી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "મનુષ્ય કી આંખોં મેં ______ કી જ્વાલા હૈ. (ક્રોધ, શાંતિ, પ્રેમ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્રોધ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નયનોં મેં જ્વાલ' નો અર્થ ક્રોધાગ્નિ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "મનુષ્ય સબસે ______ પ્રાણી હૈ. (સુંદર, બુદ્ધિમાન, શક્તિશાળી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બુદ્ધિમાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનુષ્ય પોતાની બુદ્ધિથી જ પર્વત અને નદીઓને જીતી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "ધરતી કી શાન કવિતા હમેં ______ કી પ્રેરણા દેતી હૈ. (આળસ, સાહસ, નિરાશા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાહસ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતા વાંચતા જ મનમાં જોશ અને 'સાહસ' જાગે છે.</p></div>"
+    }
+  ]
+}
