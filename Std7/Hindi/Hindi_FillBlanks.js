@@ -472,3 +472,161 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "કથની ઔર કરની (कथनी और करनी)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ઈશ્વરને મનુષ્ય કો અન્ય પ્રાણીઓ સે ____ બનાયા હૈ. (શ્રેષ્ઠ, નિમ્ન, સમાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શ્રેષ્ઠ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠની શરૂઆતની લીટી યાદ રાખો - 'ઈશ્વરને મનુષ્ય કો કઈ ગુણોં સે સંવારા હૈ', એટલે તે બધા પ્રાણીઓમાં શ્રેષ્ઠ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ઈશ્વરને મનુષ્ય કો વિચારને કે લિયે ____ દી હૈ. (બુદ્ધિ, શક્તિ, ભાષા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બુદ્ધિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિચારવાનું કામ બુદ્ધિ કરે છે, જ્યારે અભિવ્યક્તિ માટે ભાષા વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બગીચે મેં સજ્જન ને '____ તોડના મના હૈ' કી તખ્તી લગાઈ થી. (ફૂલ, પત્તે, ફલ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બગીચો ફૂલોથી સુંદર લાગે છે, માટે જ ત્યાં ફૂલ તોડવાની મનાઈની તખ્તી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "તખ્તી લગાને વાલે સજ્જન ખુદ ____ ફૂલ તોડ રહે થે. (સુબહ-સુબહ, શામ કો, રાત કો)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સુબહ-સુબહ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લોકો જોઈ ન જાય તે માટે તેઓ વહેલી સવારે જ ફૂલો તોડતા પકડાયા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "બસ મેં લિખ્ખા થા—'____ કરના વર્જિત હૈ'. (ધૂમ્રપાન, શોર, ભોજન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધૂમ્રપાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જાહેર પરિવહનમાં સ્વાસ્થ્યના હિતમાં 'ધૂમ્રપાન નિષેધ' (Smoking prohibited) ની સૂચના હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "કંડક્ટર ને યાત્રી કી જલતી ____ ખિડકી સે બહાર ફેંકવા દી. (સિગરેટ, અગરબત્તી, માચીસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સિગરેટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધૂમ્રપાન માટે સિગરેટનો જ ઉલ્લેખ પાઠમાં કરવામાં આવ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ડ્રાઈવર કે કેબિન મેં જાકર કંડક્ટર ને ____ જલાઈ. (સિગરેટ, મોમબત્તી, લાલટેન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સિગરેટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ કિસ્સો કથની અને કરની વચ્ચેના તફાવતનો છે, જ્યાં કંડક્ટર બીજાને રોકે છે પણ પોતે પીએ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "મકાનમાલિક અપને કિરાયેદાર સે ____ લેને આયા થા. (કિરાયા, પુસ્તક, સામાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કિરાયા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મકાનમાલિક અને કિરાયેદાર (ભાડુઆત) નો સંબંધ હંમેશા ભાડા (કિરાયા) સાથે જોડાયેલો હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "મકાનમાલિક કા ____ બહાર નિકલકર બોલા કિ પિતાજી ઘર પર નહીં હૈં. (લડકા, નોકર, મિત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લડકા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકો નિર્દોષ હોય છે, પિતાએ શિખવાડ્યું પણ છોકરાએ સાચું બોલી દીધું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "દાદાજી અપને ____ કે સાથ બિજલી કા બિલ જમા કરવાને ગયે થે. (પોતે, બેટે, ભાઈ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પોતે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દાદાજી સાથે તેમનો 8 વર્ષનો પૌત્ર (પોતા) હતો જેણે દાદાની ભૂલ પકડી પાડી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "દાદાજી કા પોતા ____ વર્ષ કા થા. (આઠ, સાત, દસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આઠ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આઠ' આંકડો યાદ રાખવો, જે પાઠમાં સ્પષ્ટ આપ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "દાદાજી ને લાઈન મેં લગને કે બજાય ____ કા રાસ્તા અપનાયા. (ગલત, સીધા, લંબા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગલત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાઈન તોડીને ઓળખાણનો ઉપયોગ કરવો તે નૈતિક રીતે 'ગલત' એટલે કે ખોટો રસ્તો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "દાદાજી ને અપને ____ કો દેખકર ઉન્હેં બિલ દે દિયા. (પરિચિત, શત્રુ, અનજાન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પરિચિત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરિચિત (ઓળખીતા) વ્યક્તિ દ્વારા કામ કરાવવાનો પ્રયત્ન દાદાજીએ કર્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "લોગોં કી કથની ઔર કરની મેં ____ દેખને કો મિલતા હૈ. (અંતર, સમાનતા, મેલ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંતર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખા પાઠનો સાર જ એ છે કે લોકો બોલે છે કંઈક અને કરે છે કંઈક, એટલે કે બંનેમાં 'અંતર' (તફાવત) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જિસકી કથની ઔર કરની એક સમાન હોતી હૈ, ઉસે જગ મેં ____ મિલતા હૈ. (સમ્માન, દંડ, પદ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમ્માન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રામાણિક અને એકનિષ્ઠ વ્યક્તિને જ દુનિયામાં આદર કે સમ્માન મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "બગીચે મેં ____ બહુત સુંદર થે. (ફૂલ, કાંટે, પથ્થર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બગીચો હંમેશા ફૂલોને કારણે જ સુંદર લાગે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સજ્જન ને કહા—'પૂજા કે લિયે ____ તોડ રહા હૂં'. (ફૂલ, ફલ, પત્તે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે સજ્જન પકડાયા ત્યારે તેમણે બચાવમાં 'પૂજા' નું બહાનું કાઢ્યું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "બસ મેં યાત્રી ____ પી રહા થા. (બીડી, સિગરેટ, પાની)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બીડી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના શબ્દો મુજબ યાત્રી બીડી પી રહ્યો હતો, જ્યારે કંડક્ટરે પછી સિગરેટ જલાવી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કિરાયેદાર કે ઘર ઉસકા ____ આયા હુઆ થા. (મિત્ર, ભાઈ, ચાચા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિત્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાડુઆતનો મિત્ર આવ્યો હતો, જેની સામે જ ભાડુઆતે જૂઠું બોલવાનો પ્રયત્ન કર્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "મકાનમાલિક કો દેખકર કિરાયેદાર ____ ગયા. (ઘબરા, હંસ, સો)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘબરા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૈસા બાકી હોય અને લેણદાર સામે આવે ત્યારે માણસ હંમેશા ગભરાઈ જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "દાદાજી બિલ જમા કરવાને કહાં ગયે થે? (બિજલી દફ્તર, પોસ્ટ ઓફિસ, બેંક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિજલી દફ્તર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિજલી (વીજળી) નું બિલ હંમેશા પાવર હાઉસ કે બિજલી દફ્તરમાં જ જમા થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "દાદાજી કે મુખ સે નિકલા—'બેટા, હમેં અપની ____ કી પ્રતીક્ષા કરની ચાહિયે'. (બારી, ગાડી, છુટ્ટી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બારી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બારી' એટલે વારો. લાઈનમાં હંમેશા પોતાના વારાની રાહ જોવી જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "મકાનમાલિક પિછલે ____ મહીનોં કા કિરાયા માંગ રહા થા. (ચાર, દો, તીન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચાર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠમાં 'ચાર મહીનોં કા કિરાયા' શબ્દસમૂહ વપરાયો છે, જે યાદ રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "કંડક્ટર કે અનુસાર નિયમ ____ કે લિયે હોતે હૈં. (સબ, યાત્રિયોં, ડ્રાઈવર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> યાત્રિયોં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કંડક્ટરે વ્યંગમાં કહ્યું હતું કે નિયમ માત્ર મુસાફરો (યાત્રિયોં) માટે છે, તેના માટે નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "ઈશ્વરને મનુષ્ય કો ____ શક્તિ પ્રદાન કી હૈ. (વાણી, ઉડને, તેજ ભાગને)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વાણી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બોલવાની શક્તિ એટલે 'વાણી' જે મનુષ્યને અન્ય પ્રાણીઓથી અલગ પાડે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "બસ્તી કે બીચ સરકાર ને ____ બનાને કી જગહ છોડ રખી થી. (પાર્ક, સ્કૂલ, અસ્પતાલ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાર્ક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના પ્રથમ કિસ્સામાં બગીચો કે પાર્ક બનાવવાની વાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "ફૂલ તોડને વાલે સજ્જન કી ____ લોગ કરને લગે. (હંસી, પ્રશંસા, શિકાયત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હંસી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કથની અને કરની અલગ હોય ત્યારે લોકો મજાક ઉડાવે એટલે કે 'હંસી' કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "દાદાજી કે સામને વાલે પરિચિત વ્યક્તિ કો દાદાજી ને બિલ કે સાથ ____ ભી થમા દિયે. (રૂપયે, કાગજ, ચોકલેટ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રૂપયે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિલ ભરવા માટે બિલની સાથે પૈસા (રૂપયે) આપવા જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "પોતા બાર-બાર દાદાજી કો ____ કે લિયે કહ રહા થા. (લાઈન મેં લગને, ઘર જાને, ખેલને)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લાઈન મેં લગને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૌત્ર શિખવાડેલી વાતો પર અમલ કરવા માંગતો હતો, તેથી તે લાઈનમાં ઊભા રહેવા આગ્રહ કરતો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "હમેં કભી કિસી કે સાથ ____ વ્યવહાર નહીં કરના ચાહિયે. (દોહરા, સચ્ચા, મીઠા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દોહરા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દોહરા' એટલે બેવડો (કહેવું કંઈક અને કરવું કંઈક), આવો વ્યવહાર ન કરવો જોઈએ.</p></div>"
+    }
+  ]
+}
