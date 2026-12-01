@@ -788,3 +788,136 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "मालवजी फौजदार",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "शिवाजी के शयनकक्ष में एक ______ वर्ष का सुंदर बालक हाथ में नंगी तलवार लिए खड़ा था। (10-12, 14-15, 12-14)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 12-14</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજીની ઉંમર કિશોરાવસ્થાની શરૂઆત એટલે કે 12 થી 14 વર્ષ યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "शिवाजी के प्राणों की रक्षा करने वाले सेनापतिનું નામ ______ હતું. (तानाजी, मानसिंह, जयसिंह)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तानाजी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિવાજીના સાચા સાથી અને રક્ષક હંમેશા 'તાનાજી' જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "मालवजी के पिता शिवाजी की सेना में ______ थे। (नायक, सिपाही, सेनापति)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सिપાહી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજીના પિતા દેશ માટે શહીદ થનાર એક સામાન્ય 'સિપાહી' હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "मालवजी को शिवाजी की हत्या करने के लिए ______ ने लालच दिया था। (एक सैनिक, दरबारी, विदेशी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> एक सैनिक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગરીબીનો ફાયદો ઉઠાવી એક લાલચુ 'સૈનિકે' જ બાળકને ઉશ્કેર્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "मालवजी मृत्युदंड पाने से पहले अपनी ______ के दर्शन करना चाहता था। (पिता, माँ, गुरु)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાચો પુત્ર હંમેશા અંતિમ સમયે પોતાની 'માતા' ને જ યાદ કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "शिवाजी मालवजी की ______ देखकर बहुत प्रभावित हुए। (वीरता, चतुराई, सुंदरता)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> वीरता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિવાજી પોતે વીર હતા, એટલે તેમને માલવજીની 'વીરતા' જ ગમી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "तानाजी ने शिवाजी के प्राण बचाकर अपनी ______ निभाई। (दोस्ती, शत्रुता, स्वामिभक्ति)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> स्वामिभक्ति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સેવક જ્યારે રાજાનો જીવ બચાવે ત્યારે તેને 'સ્વામીભક્તિ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "शिवाजी के अनुसार भारत माता मालवजी जैसे ______ पर गर्व करती है। (वीर, सपूतों, बालकों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सपूतों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભારત માતા હંમેશા તેના સારા પુત્રો એટલે કે 'સપૂતો' પર ગર્વ કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मालवજી કે પિતા કી મૃત્યુ ______ વર્ષ પહેલે હુઈ થી? (दो, तीन, चार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दो</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજીના પિતા બે (2) વર્ષ પહેલા યુદ્ધમાં શહીદ થયા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "शिवाजी बालक मालवजी की ______ करना चाहते थे। (हत्या, परीक्षा, प्रशंसा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> परीक्षा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજા હંમેશા કોઈને સજા આપતા પહેલા તેની ધૈર્ય કે ગુણોની 'પરીક્ષા' લે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मालवજી ને કહા કી 'ઝૂઠ બોલકર ______ બચના નહીં ચાહતા'। (जीवन, प्राण, सिर)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मृत्यु</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજી સત્યવાદી હતો, એટલે તે ખોટું બોલીને 'મૃત્યુ' થી બચવા નહોતો માંગતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "शिवाजी के शयनकक्ष का दृश्य ______ और वैभवशाली था। (साधारण, गंभीर, सुसज्जित)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सुसज्जित</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાજાનો રૂમ હંમેશા દરેક વસ્તુથી 'સુસજ્જિત' (decorated) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "तानाजी, इस बालक को ले जाकर ______ में बंद कर दो। (जेल, कोठरी, कारागार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कारागार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિન્દી સાહિત્યમાં જેલ માટે 'કારાગાર' શબ્દ વધુ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मालवजी की आँखों में ______ की झलक थी। (डर, लालच, चमक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चमक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વીર બાળકની આંખોમાં ડર નહિ પણ આત્મવિશ્વાસની 'ચમક' હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मालवजी ने माँ को अपना ______ नहीं बताया था। (नाम, दुख, अपराध)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अपराध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજી તેની માતાને દુઃખી નહોતો કરવા માંગતો એટલે તેણે પોતાનો 'અપરાધ' છુપાવ્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "शिवाजी मालवजी को सेना में ______ बनाना चाहते थे। (सैनिक, सेनापति, सिपाही)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सिपाही</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તેના પિતા પણ 'સિપાહી' હતા અને શિવાજીએ તેને પણ 'સિપાહી' જ બનાવવાનું નક્કી કર્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "तानाजी शिवाजी के ______ मित्र थे। (बचपन के, विश्वासपात्र, दूर के)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> विश्वासपात्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તાનાજી પર શિવાજીને પૂરો ભરોસો હતો, એટલે તેઓ 'વિશ્વાસપાત્ર' મિત્ર હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "मालवजी के घर में अनाज का ______ भी नहीं था। (दाना, बोरा, ढी़र)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दाना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગરીબી દર્શાવવા માટે 'અનાજનો એક દાણો' પણ ન હોવો એવો રૂઢિપ્રયોગ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "शिवाजी को मारने के लिए मालवजी के पास ______ थी। (तलवार, कटार, पिस्तौल)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तलवार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તે સમયના યુદ્ધમાં મુખ્ય શસ્ત્ર 'તલવાર' જ હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "शिवाजी ने मालवજી સે કહા કિ મેં તુમ્હારી ______ સે પ્રસન્ન હૂં। (सच्चाई, निडरता, भक्ति)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> निडरता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૃત્યુ સામે હોવા છતાં માલવજી ડર્યો નહીં, એટલે શિવાજી તેની 'નિડરતા' થી ખુશ થયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "तानाजी ने शिवाजी से कहा कि आपकी ______ धन्य है। (शक्ति, उदारता, सेना)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> उदारता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ ગુનેગારને માફ કરવામાં આવે ત્યારે તેને રાજાની 'ઉદારતા' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मालवजी का पूरा शरीर ______ से काँप रहा था। (डर, ठंडी, क्रोध)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> डर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ પકડાઈ જાય ત્યારે પકડાઈ જવાનો 'ડર' શરીરમાં ધ્રુજારી લાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "शिवाजी की सेना में ______ जैसा वीर बालक होना गर्व की बात है। (तानाजी, मालवजी, शिवाजी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मालवजी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ આખા પ્રકરણનો હીરો 'માલવજી' છે, એટલે જવાબ માલવજી જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "मालवજી ને કહા - 'મહારાજ, મેરા અપરાધ ______ હૈ'। (क्षमा योग्य, दंडनीय, छोटा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> क्षमा योग्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માલવજી નમ્ર હતો, છતાં તે જાણતો હતો કે તેનો ગુનો મોટો છે, પણ છેલ્લે તે 'ક્ષમા યોગ્ય' ઠર્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "शिवाजी मालवजी के पिता की ______ का सदा सम्मान करते थे। (बलिदान, सेवा, वीरता)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> वीरता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિવાજી હંમેશા પોતાના સૈનિકોની 'વીરતા' અને સાહસની કદર કરતા હતા.</p></div>"
+    }
+  ]
+}
