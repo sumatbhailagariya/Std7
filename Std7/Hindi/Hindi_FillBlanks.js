@@ -921,3 +921,161 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "बढ़े कहानी",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "कहानी पढ़ने અને लिखने से बच्चों की _____ शक्ति का विकास होता है। (बोलने / कल्पनाशक्ति / दौड़ने)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કલ્પનાશક્તિ (कल्पनाशक्ति)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તા એટલે કલ્પનાનું જગત! યાદ રાખો: વાર્તા = કલ્પનાશક્તિનો વિકાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "एक बहुत प्यासा _____ था। (कौआ / कबूतर / तोता)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કાગડો (कौआ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિન્દી વાર્તાઓમાં તરસ્યા પક્ષી તરીકે હંમેશા 'કૌઆ' (કાગડો) જ પ્રસિદ્ધ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "कौए ने इधर-उधर _____ की तलाश की। (भोजन / पानी / मित्र)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાણી (पानी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રશ્ન 2 માં જોયું કે કાગડો 'તરસ્યો' હતો, અને તરસ લાગે ત્યારે હંમેશા 'પાણી' જ શોધાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "उड़ते-उड़ते कौआ एक _____ के पास पहुँचा। (पहाड़ / महल / झोपड़ी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઝૂંપડી (झोपड़ी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠ્યપુસ્તકની વાર્તા મુજબ કાગડો ઉડતા-ઉડતા ઝૂંપડી પાસે પહોંચે છે જ્યાં તેને ઘડો દેખાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "कौए ने झोपड़ी के पास एक _____ देखा। (कुआँ / घड़ा / तालाब)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘડો (घड़ा)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાગડાની વાર્તાનો મુખ્ય વળાંક 'ઘડો' (घड़ा) જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "घड़े में पानी _____ था। (बहुत ज्यादा / थोड़ा / गर्म)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> થોડું (थोड़ा)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જો પાણી વધારે હોત તો વાર્તા જ ના બનત! મુશ્કેલી ત્યારે જ આવે જ્યારે પાણી 'થોડું' હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "कौए की _____ पानी तक पहुँच नहीं पा रही थी। (पूंछ / चोंच / पंख)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચાંચ (चोंચ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પક્ષીઓ પાણી પીવા માટે પોતાની 'ચાંચ' (चोंच) નો ઉપયોગ કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "कौए ने पास में पड़े _____ देखे। (पत्ते / कंकड़ / सिक्के)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કાંકરા (कंकड़)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિજ્ઞાનનો નિયમ અને કાગડાની ચતુરાઈ - 'કાંકરા' નાખવાથી જ પાણી ઉપર આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कौए ने एक-एक कंकड़ _____ में डालना शुरू किया। (मैदान / घड़े / पेड़)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘડો (घड़े)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લક્ષ્ય ઘડાનું પાણી હતું, એટલે કાંકરા પણ 'ઘડા' માં જ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "कंकड़ डालने से घड़े का पानी _____ आ गया। (नीचे / ऊपर / बाहर)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપર (ऊपर)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ વસ્તુમાં વજનદાર પદાર્થ નાખવામાં આવે, ત્યારે પ્રવાહી 'ઉપર' આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "कौए ने पानी पीकर अपनी _____ बुझाई। (भूख / प्यास / नींद)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તરસ (प्यास)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં કાગડો શરૂઆતથી 'તરસ્યો' હતો, એટલે અંતમાં 'તરસ' જ છિપાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "कौआ बहुत _____ था। (आलसी / चतुर / डरपोक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુર (चतुर)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મુશ્કેલ સમયમાં રસ્તો કાઢનારને હંમેશા 'ચતુર' કહેવામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "कहानी लेखन में _____ का प्रयोग कहानी को रोचक बनाता है। (मुहावरों / अंकों / तारीखों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રૂઢિપ્રયોગો (मुहावरों)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાષાને સજાવવા માટે હંમેશા 'મુહાવરા' (રૂઢિપ્રયોગો) બેસ્ટ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "दिए गए _____ के आधार पर कहानी को आगे बढ़ाना चाहिए। (चित्रों / ढाँचे / दोनों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બંને (दोनों)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તા લખવા માટે ચિત્રો અને મુદ્દા (ઢાંચા) બંને જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "कहानी के अंत में _____ लिखना ज़रूरी है। (नाम / पता / सीख/बोध)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બોધ/શિક્ષા (सीख/बोध)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈપણ વાર્તા અધૂરી ગણાય જો તેનાથી કોઈ 'બોધ' ન મળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "कहानी का _____ छोटा और आकर्षक होना चाहिए। (अंत / पात्र / शीर्षक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શીર્ષક (शीर्षक)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેમ માણસની ઓળખ નામથી થાય, તેમ વાર્તાની ઓળખ 'શીર્ષક' થી થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "एक चरवाहा अपनी _____ चराने जंगल में गया। (गायें / भेड़-बकरियाँ / भैंस)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘેટાં-બકરાં (भेड़-बकरियाँ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ચરવાહા' શબ્દ સાથે મોટેભાગે 'ભેડ-બકરિયાં' જોડાયેલા હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "अचानक चरवाहे को _____ करने की सूझी। (मजाक / मेहनत / लड़ाई)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મજાક (मजाक)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ વાર્તા 'ખોટા મજાક' ના પરિણામ પર આધારિત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "चरवाहा जोर-जोर से चिल्लाया - '_____ आया, बचाओ!' (शेर / बाघ / भेड़िया)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વરુ (भेड़िया)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિન્દીની આ પ્રસિદ્ધ વાર્તા 'भेड़िया आया' (વરુ આવ્યું) તરીકે જાણીતી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "गाँव के लोग लाठियाँ लेकर _____ आए। (भागते / हँसते / सोते)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દોડતા (भागते)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ મદદ માટે બૂમ પાડે ત્યારે લોકો 'દોડીને' જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "जब सचमुच भेड़िया आया, तब _____ मदद के लिए नहीं आया। (कोई / सब / पड़ोसी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈ નહીં (कोई)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જૂઠ બોલનારનો વિશ્વાસ કોઈ કરતું નથી, એટલે અંતે 'કોઈ' ન આવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "भेड़िया कई भेड़ें _____ ले गया। (पाल / मार / खिला)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મારી (मार)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વરુ શિકારી પ્રાણી છે, તે ઘેટાંને 'મારી' જ નાખે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "चरवाहे को अपनी _____ की आदत के कारण नुकसान झेलना पड़ा। (झूठ बोलने / सच बोलने / गाने)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જૂઠું બોલવાની (झूठ बोलने)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ વાર્તાનો મુખ્ય બોધ 'જૂઠું ન બોલવું' એ જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "कहानी के पात्रों के बीच _____ कहानी को जीवंत बनाते हैं। (झगड़े / संवाद / मौन)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંવાદો (संवाद)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાત્રો વચ્ચેની વાતચીત એટલે 'સંવાદ' (Dialogue), જે વાર્તામાં જીવ પૂરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कहानी _____ काल में लिखनी चाहिए। (वर्तमान / भूत / भविष्य)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભૂતકાળ (भूत)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તા હંમેશા વીતેલી ઘટના હોય છે, તેથી તે 'ભૂતકાળ' માં લખાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "कौए वाली कहानी से हमें सीख मिलती है कि _____ ही बल है। (शरीर / बुद्धि / धन)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બુદ્ધિ (बुद्धि)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાગડાએ બુદ્ધિ વાપરીને પાણી પીધું, એટલે 'બુદ્ધિ એ જ બળ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "बढ़े कहानी पाठ में _____ पूर्ति द्वारा कहानी पूरी करनी है। (रिक्त स्थान / शब्द / वाक्य)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખાલી જગ્યા (रिक्त स्थान)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠનું નામ 'બઢે કહાની' છે જેમાં ખાલી જગ્યાઓ ભરીને વાર્તા પૂરી કરવાની રીત આપી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "चरवाहे ने हाथ जोड़कर गाँव वालों से _____ माँगी। (माफी / रोटी / लाठी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માફી (माफी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભૂલનો અહેસાસ થાય ત્યારે હંમેશા 'માફી' મંગાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "कहानी का विस्तार करना _____ का एक हिस्सा है। (लेखन कला / खेलकूद / चित्रकला)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લેખન કલા (लेखन कला)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તા લખવી એ એક આર્ટ એટલે કે 'લેખન કલા' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "कौए ने घड़े में कंकड़ डाले, जिससे पानी _____ आ गया। (बाहर / ऊपर / नीचे)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપર (ऊपर)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ પ્રશ્ન વારંવાર પુછાય છે! કાંકરા = પાણી ઉપર.</p></div>"
+    }
+  ]
+}
