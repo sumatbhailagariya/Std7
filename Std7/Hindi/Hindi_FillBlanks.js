@@ -1079,3 +1079,161 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "मुस्कान के मोती (चुटकुलों का संकलन)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "चिंटू : \"क्या आपने कभी _________ को देखा है?\" (इंसान, संसार, आसमान)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> संसार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિન્ટુ આખા જગત (સંસાર) ની વાત કરે છે, જે તેને જોયું હોવાનો દાવો કરે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "किरायेदार : \"पर आपने तो कहा था कि इस मकान में _________ नहीं हैं।\" (मच्छर, चूहे, बिच्छू)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चूहे</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મકાનમાલિક અને ભાડૂઆત વચ્ચેની વાતચીતમાં 'ઉંદર' (ચૂહે) મુખ્ય વિષય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "मालिक : \"वे तो _________ हैं।\" (पड़ोसी, मेहमान, दोस्त)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मेहमान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિકે ઉંદરને મકાનના કાયમી સભ્યો નહીં પણ 'મહેમાન' કહીને મજાક કરી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "सोनू : \"मुझे रात को नींद में _________ आते हैं।\" (मच्छर, सपने, विचार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सपने</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંઘમાં 'સપના' જ આવે, અને સોનુ તેને સ્પષ્ટ જોવા ચશ્મા પહેરે છે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "सोनू रात को सोते समय _________ लगा लेता है। (ताला, चश्मा, मुखौटा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चश्मा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સપના સાફ દેખાય એટલે ચશ્મા - આ જ તો જોક છે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "पिताजी : \"बेटा, तुम्हारा _________ आ गया है।\" (रिजल्ट, मित्र, पत्र)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रिजल्ट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરીક્ષા પછી હંમેશા 'રિઝલ્ટ' ની જ ચર્ચા થાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "पप्पू : \"पापा, मैं इस बार _________ फेल हो गया हूँ।\" (सिर्फ, फिर से, शायद)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> फिर से</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પપ્પુની આદત મુજબ તે વારંવાર (ફરીથી) નાપાસ થાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "नौकर : \"साहब, आपने तो कहा था कि कुत्ते को _________ मत देना।\" (पानी, रोटी, दूध)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रोटी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુતરાને 'રોટલી' ન આપવાની સૂચના માલિકે આપી હતી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "नौकर : \"यह कुत्ता तो _________ की रोटी खा रहा है।\" (रबड़ी, हलवा, मिठाई)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रबड़ी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોટલી મોંઘી છે કે રબડી? અહીં રબડી સાથેની રોટલીની મજાક છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "शिक्षक : \"पप्पू, _________ के दस नाम बताओ।\" (पशुओं, फलों, फूलों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> फलों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફળોના નામ પૂછવામાં આવ્યા ત્યારે પપ્પુએ ડઝન કેળાં ગણાવ્યા! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "हँसना हमारे _________ के लिए बहुत ज़रूरी है। (पढ़ाई, स्वास्थ्य, मनोरंजन)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> स्वास्थ्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Health is Wealth' - હસવું એ સ્વાસ્થ્ય માટે ઉત્તમ દવા છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "'मुस्कान के मोती' पाठ का साहित्य प्रकार _________ है। (कहानी, कविता, चुटकुले)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चुटकुले</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પ્રકરણમાં માત્ર ટુચકાઓ (જોક્સ) આપેલા છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "साहब ने नौकर को _________ बनाने का आदेश दिया। (खाना, चाय, नाश्ता)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चाय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિકે ચા બનાવવાનું કહ્યું અને નોકરે હોટલ શોધવાની વાત કરી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "नौकर के अनुसार शहर में कोई _________ भी नहीं थी। (दुकान, होटल, गली)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> होटल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નોકર એટલો આળસુ હતો કે ચા માટે હોટલ શોધવા ગયો! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुस्कान के मोती हमें जीवन में _________ रहना सिखाते हैं। (गंभीर, उदास, प्रसन्न)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> प्रसन्न</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્મિત એટલે જ પ્રસન્નતા. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "चिंटू को दुनिया में सब कुछ _________ नजर आता है। (साफ़, गोल, धुंधला)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गोल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૃથ્વી ગોળ છે, એટલે ચિન્ટુને બધું જ 'ગોળ' લાગે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "पप्पू ने एक _________ केला और दस आम बताए। (दर्जन, किलो, पाव)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दर्जन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કેળા હંમેશા ડઝન (૧૨) માં વેચાય, એટલે પપ્પુએ આ ટ્રીક વાપરી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "किरायेदार को घर में _________ का डर था। (भूतों, चूहों, चोरों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चूहों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાડૂઆત અને માલિક વચ્ચે ઉંદર બાબતે તકરાર થઈ હતી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "जीवन के दुखों को भूलने के लिए _________ आवश्यक है। (रोना, हँसना, भागना)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાસ્ય એ દુઃખની સૌથી મોટી દવા છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "सोनू का चश्मा पहनकर सोना एक _________ बात है। (गंभीर, हास्यास्पद, डरावनी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हास्यास्पद</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ પણ વ્યક્તિ સપના જોવા ચશ્મા ન પહેરે, એટલે આ વાત રમુજી (હાસ્પદ) છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "चिंटू ने कहा, \"मैने तो _________ को नक्शे में देखा है।\" (संसार, भारत, अमेरिका)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> संसार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિન્ટુએ આખા વિશ્વને નકશા (Map) માં જોવાની મજાક કરી છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "पिताजी ने पप्पू से उसके _________ के बारे में पूछा। (मित्र, स्वास्थ्य, रिजल्ट)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रिजल्ट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિતા હંમેશા બાળકના અભ્યાસ અને રિઝલ્ટમાં જ રસ ધરાવે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "पप्पू को लगा कि एक दर्जन केला बोलने से _________ नाम हो जाएँगे। (दस, बारह, बीस)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बारह</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૧ ડઝન = ૧૨ નંગ. પપ્પુને ૧૦ પૂછ્યા હતા તો તેણે ૧૨ કહી દીધા! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "साहब और _________ के बीच का संवाद बहुत मजेदार है। (मजदूर, नौकर, दोस्त)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नौकर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાહેબ અને નોકરના જોક્સ હંમેશા પ્રખ્યાત હોય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "मकान मालिक ने चूहों को _________ का दर्जा दिया। (दुश्मन, मेहमान, चौकीदार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मेहमान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉંદરને મહેમાન કહીને વાત વાળી લીધી! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "हँसने से मन का _________ दूर होता है। (उत्साह, तनाव, सुख)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तनाव</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હસવું (Laughter) એ ટેન્શન (Stress/T तनाव) ને દૂર કરે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "चुटकुले हमें जीवन की _________ परिस्थितियों में भी हँसाते हैं। (सरल, कठिन, सामान्य)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कठिन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુશ્કેલ સમયમાં હાસ્ય જ સાથ આપે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "पप्पू को रिजल्ट में _________ नंबर मिले थे। (शून्य, दस, पचास)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शून्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પપ્પુ નાપાસ થયો એટલે તેને 'ઝીરો' મળ્યો હોય તેવી કલ્પના છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "नौकर बहुत _________ स्वभाव का था। (मेहनती, आलसी, बुद्धिमान)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> आलसी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આળસુ નોકર જ ચા માટે હોટલ ગોતવા જાય! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "मुस्कान के मोती पाठ का मुख्य उद्देश्य _________ है। (रुलाना, हँसाना, डराना)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसाना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું નામ 'મુસ્કાન' (Smile) છે, એટલે હેતુ હસાવવાનો જ હોય. (NJ Classes)</p></div>"
+    }
+  ]
+}
