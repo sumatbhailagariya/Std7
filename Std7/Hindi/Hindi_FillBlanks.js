@@ -1370,3 +1370,136 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "अंदाज अपना-अपना",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "दिमागी दौड़ का मुख्य उद्देश्य विद्यार्थी की ______ शक्ति का विकास करना है। (शारीरिक, तार्किक, आर्थिक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तार्किक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અંદાઝ અપના-અપના' પ્રકરણમાં મગજની કસરત અને તર્ક (Logic) પર ભાર મૂકવામાં આવ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "बख्तावर सिंह के घर में ______ की पेटी चोरी हो गई थी। (मिठाइयों, गहनों, रुपयों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गहनों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બખ્તાવર સિંહ એક અમીર વ્યક્તિ હતા અને ચોરી હંમેશા કિંમતી વસ્તુ એટલે કે 'ગહનો' ની જ થાય આ પાઠમાં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बख्तावर सिंह के यहाँ हुई चोरी में पुलिस ने कुल ______ लोगों पर शक किया। (तीन, चार, पाँच)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तीन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: લાખૂ, કાખૂ અને સાખૂ - આ ત્રણ જ મુખ્ય શકમંદો હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "पहले संदिग्ध ______ ने कहा कि उसने पेटी काखू के पास देखी थी। (लाखू, साखू, भीखू)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखू</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'લ' થી લાખૂ અને 'ક' થી કાખૂ - લાખૂએ કાખૂ પર આરોપ લગાવ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "काखू ने पुलिस को बताया कि वह रात को अपने ______ के घर गया था। (भाई, दोस्त, चाचा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दोस्त</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાખૂનો બચાવ એ હતો કે તે તેના મિત્ર (દોસ્ત) ના ઘરે હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "साखू ने कहा कि चोरी की रात वह ______ में था। (शहर, मेले, गाँव)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मेले</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાખૂનો તર્ક હતો કે તે ગામના 'મેળા' (મેલે) માં વ્યસ્ત હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "यदि किसी ऊँट का एक पैर खराब है, तो वह ______ चलेगा। (लँगड़ाकर, दौड़कर, सीधा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लँगड़ाकर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પગ ખરાબ હોય તો લંગડાઈને જ ચલાય - આ સામાન્ય તર્ક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ऊँट के एक तरफ ______ और दूसरी तरफ गेहूँ लदे थे। (चीनी, शहद, नमक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शहद</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠમાં ઊંટની ઓળખમાં 'મધ' (શહદ) અને 'ઘઉં' (ગેહૂં) નો ઉલ્લેખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "शहद गिरने पर उस पर ______ भिनभिना रही थीं। (चींटियाँ, मक्खियाँ, तितलियाँ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मक्खियाँ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગળી વસ્તુઓ પર હંમેશા માખીઓ (મક્ખિયાઁ) જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "गेहूँ गिरने पर उसे ______ खा रही थीं। (बिल्लियाँ, चींटियाँ, गाएँ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चींटियाँ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસ્તા પર વેરાયેલા અનાજના દાણા કીડીઓ (ચીંટિયાઁ) જ ભેગા કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ऊँट ने केवल रास्ते की ______ तरफ की ही घास खाई थी। (बाईं, दाईं, एक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> एक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંટ એક આંખે કાણો હતો, તેથી તેણે માત્ર 'એક' જ બાજુનું ઘાસ ખાધું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "जिस पक्षी का आधा शरीर पिंजरे के बाहर है, वह ______ नहीं है। (आजाद, कैद, जीवित)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कैद</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો અડધું શરીર બહાર હોય, તો તે પક્ષી બંધાયેલું એટલે કે 'કેદ' નથી ગણાતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सीता और गीता सहेलियाँ हैं, वे हर ______ साथ खेलने जाती हैं। (रविवार, सोमवार, शनिवार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रविवार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રજાના દિવસે એટલે કે 'રવિવાર' ના દિવસે જ બાળકો સાથે રમવા જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "परेशान व्यक्ति का चेहरा ______ होता है। (उतरा हुआ, खिला हुआ, हँसता हुआ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> उतरा हुआ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં ઉદાસ હોવાને 'ચેહરા ઉતર જાના' મુહાવરા તરીકે ઓળખાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "पहेली 'एक पैर है पर चलती नहीं' का उत्तर ______ है। (पेड़, मेज, कुर्सी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पेड़</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝાડ (પેડ) નું થડ તેનો એક પગ છે પણ તે ચાલી શકતું નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'अंदाज अपना-अपना' में दिमागी ______ का अभ्यास कराया गया है। (थकावट, कसरत, खेल)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कसरत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિચારવાની ક્ષમતા વધારવા માટે 'દિમાગી કસરત' શબ્દ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "भिखारी के पास हमेशा एक ______ होता है। (बैग, कटोरा, डंडा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कटोरा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભિખારીની ઓળખ તેના હાથમાં રહેલા 'કટોરા' થી થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "यदि आप चित्रकार होते, तो आकाश में ______ का चित्र बनाते। (सितारों, मछलियों, पेड़ों)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सितारों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આકાશમાં તારા (સિતારે) હોય, માછલી કે ઝાડ નહીં - આ સામાન્ય જ્ઞાન છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "बख्तावर सिंह के घर की रखवाली ______ कर रहा था। (कुत्ता, चौकीदार, नौकर)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વફાદાર પ્રાણી 'કુતરા' (કુત્તા) નો ઉપયોગ સુરક્ષા માટે થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "किसी भी समस्या का समाधान ______ से ढूँढा जा सकता है। (डर, सोच-विचार, भागने)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सोच-विचार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ આખા પાઠનો સાર 'સોચ-વિચાર' (વિચારવાની શક્તિ) જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "जिस व्यक्ति की एक आँख नहीं होती, उसे ______ कहते हैं। (अंधा, काना, बहरा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> काना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક આંખ ન હોવી એટલે 'કાણા' (કાના) હોવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "ऊँट के पैरों के निशान देखकर पता चला कि वह ______ चल रहा था। (तेज, लँगड़ाकर, धीरे)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लँगड़ाकर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રણ પગના નિશાન ઊંડા અને એકના આછા હોવાથી 'લંગડાકર' જવાબ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "पेटी चुराकर चोर ______ की ओर भागा होगा। (जंगल, नदी, गुफा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नदी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના તર્ક મુજબ, પગના નિશાન નદીના કિનારે અદ્રશ્ય થયા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "अंदाज अपना-अपना में दी गई पहेलियाँ हमारे ______ का परीक्षण करती हैं। (शरीर, बुद्धि, धन)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बुद्धि</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉખાણાં હંમેશા બુદ્ધિની કસોટી કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "रात के समय चोरों ने ______ का फायदा उठाया होगा। (अंधेरे, उजाले, बारिश)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अंधेरे</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોરી હંમેશા અંધારાનો (અંધેરે) લાભ લઈને જ કરવામાં આવે છે.</p></div>"
+    }
+  ]
+}
