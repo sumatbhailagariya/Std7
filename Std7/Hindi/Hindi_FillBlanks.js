@@ -1237,3 +1237,136 @@ var Std7_Hindi_FillBlanks = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "निर्भय बनो",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'निर्भय बनो' उपन्यास के अंश के लेखक ______ हैं। (प्रेमचंद, फणीश्वरनाथ 'रेणु', जयशंकर प्रसाद)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> फणीश्वरनाथ 'रेणु'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નિર્ભય' બનવા માટે 'રેણુ' (ધૂળ) માં રમવું પડે એમ યાદ રાખો - લેખક રેણુજી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "प्रियव्रत राय को सभी साथी ______ कहकर बुलाते थे। (प्रियोदा, प्रियम, राजा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> प्रियोदा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રિયવ્રત નું ટૂંકું નામ 'પ્રિયો' અને માનવાચક શબ્દ 'દા' એટલે 'પ્રિયોદા'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "स्कूल के छात्र और शिक्षक प्रियोदा को ______ मानते थे। (डरपोक, अपना नेता, घमंडी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अपना नेता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે બીજાની સેવા કરે અને બધાને સાથે રાખે તે હંમેશા 'નેતા' હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "प्रियोदा की टोली हर ______ को मुठिया वसूलने निकलती थी। (रविवार, सोमवार, शनिवार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शनिवार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્કૂલમાં રજાના આગલા દિવસે એટલે કે 'શનિવારે' જ બધા સેવા કાર્ય માટે નીકળતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "टोली के सदस्य बीमार छात्र या शिक्षक की ______ करते थे। (मजाक, सेवा, निंदा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सेवा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠ પરોપકાર અને 'સેવા' ના ભાવ પર આધારિત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "मनमोहन को प्रियोदा की टोली में शामिल करने के लिए ______ नदी के किनारे बुलाया गया। (गंगा, परमान, यमुना)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> परमान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પર' (બીજા) ની સેવા કરવા માટે 'પરમાન' નદીના કિનારે ગયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मनमोहन को सबसे अधिक ______ से डर लगता था। (साँप, अँधेरे, मुर्दे)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मुर्दे</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનમોહન 'મ' પરથી શરૂ થાય છે અને 'મ'ુર્દા (લાશ) થી તેને ડર લાગતો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "प्रियोदा की टोली का मुख्य नियम था कि कोई सदस्य ______ नहीं बोलेगा। (अपशब्द, सच, झूठ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अपशब्द</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિસ્તબદ્ધ ટોળીમાં ક્યારેય ગાળો કે 'અપશબ્દ' બોલાય નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मनमोहन ने ______ की हैसियत से टोલીમાં ગીત ગાયું. (गायक, सदस्य, मेहमान)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गायक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનમોહનને ગાવું ગમતું હતું, એટલે તેણે 'ગાયક' તરીકે ગીત સંભળાવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "प्रियोदा के दल के सभी सदस्य ______ को बालूचर पर इकट्ठा होते थे। (रविवार, शनिवार, शुक्रवार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रविवार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુઠિયા ઉઘરાવવાનું કામ 'શનિવારે' અને મીટિંગ (બાલૂચર પર) 'રવિવારે' થતી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मनमोहन के गुरु का नाम ______ था। (सूर्य नारायण, रामानन्द, कालू)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सूर्य नारायण</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનમોહન સૂર્ય સમાન તેજસ્વી બનવા માંગતો હતો, તેના ગુરુ 'સૂર્ય નારાયણ' હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "दल का नियम तोड़ने पर ______ नाम के सदस्य को चेतावनी दी गई थी। (कालू, इब्राहिम, सूर्य नारायण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इब्राहिम</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઇબ્રાહિમે ગાળ બોલી હતી, એટલે તેને વોર્નિંગ મળી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "प्रियोदा की टोली गरीब छात्रों के लिए ______ इकट्ठा करती थी। (पैसे, मुठिया, कपड़े)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मुठिया</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અનાજની એક 'મુઠ્ઠી' એટલે કે 'મુઠિયા' ઉઘરાવીને ગરીબોની મદદ કરતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मनमोहन ने ______ का गाना सुनाया था। (राम-रहीम, देशभक्ति, भजन)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम-रहीम</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રામ રહીમ ના જુદા કરો ભાઈ' - એકતાનું ગીત મનમોહને ગાયું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "रास्ते में प्रियोदा ने मनमोहन को ______ के पास खड़ा कर दिया। (मंदिर, पुल, खंडहर)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पुल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડર દૂર કરવા માટે 'પુલ' ના એકલા છેડે મનમોહનને ઉભો રાખ્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "प्रियोदा की टोली के सदस्य बीमार की सेवा के लिए ______ में भी तैयार रहते थे। (आधी रात, सुबह, शाम)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> आधी रात</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચી સેવા એ જ છે જે 'અડધી રાત્રે' પણ કામ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "इब्राहिम के मुँह से गाली निकलने पर प्रियोदा ने ______ कहा। (शाबाश, साला, चुप रहो)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> साला</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રિયોદાએ તેને રોકવા માટે 'સાલા' શબ્દ વાપરવાની મનાઈ કરી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कालू प्रियोदा के दल का ______ सदस्य था। (पुराना, नया, आलसी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पुराना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાલીચરણ (કાલૂ) જૂનો અને વફાદાર સભ્ય હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "मनमोहन को निर्भय बनाने के लिए प्रियोदा उसे ______ के पास ले गए। (शमशान, स्कूल, बाजार)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शमशान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાશનો ડર દૂર કરવા 'સ્મશાન' (Post-mortem house) પાસે જવું પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "प्रियोदा का स्वभाव ______ और सेवाभावी था। (परोपकारी, क्रोधी, लोभी)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> परोपकारी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે બીજા માટે કામ કરે તે 'પરોપકારી' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "मनमोहन जब छोटा था, तब उसे ______ के बारे में सुनकर डर लगता था। (भूत-प्रेत, पुलिस, चोर)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भूत-प्रेत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટેભાગે બાળકોને 'ભૂત-પ્રેત' ની વાર્તાઓથી જ ડર લાગે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "हाल्टू स्टेशन के पास ______ का घर था। (प्रियोदा, मनमोहन, डाक साहब)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> डाक साहब</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્ટેશન પાસે હંમેશા ટપાલ વિભાગ (ડાક સાહેબ) નું લોકેશન યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "प्रियोदा के दल का मुख्य उद्देश्य ______ करना था। (खेलना, सेवा, पैसा कमाना)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सेवा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખી વાર્તામાં પ્રિયોદા માત્ર 'સેવા' કાર્યો પર જ ભાર આપે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "इब्राहिम ने अपनी गलती के लिए ______ माँगी। (सजा, माफी, मिठाई)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माफी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૂલ થાય ત્યારે હંમેશા 'માફી' માંગવી જોઈએ, ઇબ્રાહિમે પણ એ જ કર્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "______ ने कहा, \"दस बज गए, अब घर चलो।\" (प्रियोदा, मनमोहन, कालू)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> प्रियोदा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગ્રુપ લીડર (પ્રિયોદા) જ હંમેશા સમયની મર્યાદા નક્કી કરે છે.</p></div>"
+    }
+  ]
+}
