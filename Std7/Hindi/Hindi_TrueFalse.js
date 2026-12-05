@@ -106,3 +106,136 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "हम भी बने महान",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "नरेन्द्र ने मेले में से एक मिट्टी का शिवलिंग खरीदा।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નરેન્દ્ર (વિવેકાનંદ) નાનપણથી જ આધ્યાત્મિક અને દયાળુ હતા, તેથી તેમણે શિવલિંગ ખરીદ્યું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "नरेन्द्र द्वारा खरीदे गए शिवलिंग की कीमत पाँच पैसे थी।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: શિવલિંગની કિંમત માત્ર બે પૈસા હતી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો - 'નરેન્દ્રના બે પૈસા' (બે પૈસાનું શિવલિંગ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "नरेन्द्र ने एक बालक को घोड़ागाड़ी के नीचे आने से बचाया।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કર્તવ્યના પાઠમાં નરેન્દ્રએ શિવલિંગની ચિંતા કર્યા વગર બાળકની જાન બચાવી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "नरेन्द्र के अनुसार वस्तु से व्यक्ति का जीवन अधिक महत्वपूर्ण है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માનવતા > વસ્તુ. આ નરેન્દ્રનો મુખ્ય સિદ્ધાંત હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "नरेन्द्र आगे चलकर स्वामी विवेकानन्द के नाम से प्रसिद्ध हुए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળપણનું નામ 'નરેન્દ્ર' અને મોટા થયા પછી 'સ્વામી વિવેકાનંદ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "पुणे के न्यू इंग्लिश हाईस्कूल में समारोह आयोजित किया गया था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શહેરનું નામ પૂણે અને શાળા 'ન્યુ ઈંગ્લીશ હાઈસ્કૂલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मुख्य द्वार पर नियुक्त स्वयंसेवक का नाम गोपाल कृष्ण गोखले था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નિયમ સબકે લિએ હૈ' પ્રસંગમાં ગોપાલ કૃષ્ણ ગોખલે મુખ્ય પાત્ર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "समारोह के मुख्य अतिथि महादेव गोविन्द रानडे थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોખલે (સ્વયંસેવક) અને રાનડે (અતિથિ) - આ જોડી યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "स्वयंसेवक ने रानडे को बिना निमंत्रण पत्र के प्रवेश दिया।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: ગોખલેએ મક્કમતાથી નિયમનું પાલન કર્યું અને રાનડેને રોક્યા હતા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નો કાર્ડ, નો એન્ટ્રી' - ભલે તે મુખ્ય અતિથિ કેમ ન હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "गोपाल कृष्ण गोखले आगे चलकर गांधीजी के राजनीतिक गुरु बने।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ એક મહત્વની જીકે ફેક્ટ છે, જે પાઠમાં ગોખલેના વ્યક્તિત્વને સમજાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "भारतीय क्रिकेट टीम अहमदाबाद में ठहरी थी।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સચિન તેંડુલકર વાળો કિસ્સો અમદાવાદની હોટલનો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "अल्पाहार के समय टीम का कप्तान कमरे में सो रहा था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: તે પોતાના રૂમમાં ક્રિકેટની પ્રેક્ટિસ (અભ્યાસ) કરી રહ્યો હતો.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફળતાનો રહસ્ય એટલે 'સતત અભ્યાસ', ઊંઘ નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "वह लड़का (कप्तान) रात को भी खुद अभ्यास करता था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાત્રે એકલા પ્રેક્ટિસ કરવી એ સચિનની ખાસિયત હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "सफलता का रहस्य एकाग्रता, अभ्यास और कठोर परिश्रम है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનો ત્રીજો ભાગ 'સફળતા કા રહસ્ય' આ જ શીખવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "अल्पाहार का अर्थ 'दोपहर का भोजन' होता है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: 'અલ્પહાર' એટલે સવારનો નાસ્તો (Break-fast).)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અલ્પ + આહાર = થોડો નાસ્તો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "हजरत अली राज्य के खजाने की जाँच करने गए थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હજરત અલી અને પ્રમાણિકતાનો કિસ્સો 'ખજાના' સાથે જોડાયેલો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "निजी काम शुरू करते ही हजरत अली ने सरकारी मोमबत्ती बुझा दी।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજ્યનું કામ = રાજ્યની મીણબત્તી, પોતાનું કામ = પોતાની મીણબત્તી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "हजरत अली को अपने सुख-सुविधाओं का बहुत लालच था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: તેઓ અત્યંત પ્રમાણિક હતા અને રાજ્યની વસ્તુનો અંગત ઉપયોગ પાપ સમજતા હતા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હજરત અલી = નિઃસ્વાર્થ અને પ્રામાણિક નેતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "राष्ट्र की उन्नति के लिए प्रत्येक नागरिक में ईमानदारी होनी चाहिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રામાણિકતા એ દેશના વિકાસનો પાયો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "हजरत अली ने दो मोमबत्तियाँ अपने साथ रखी थीं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક રાજ્ય માટે અને બીજી પોતાની વ્યક્તિગત જરૂરિયાત માટે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "सचिन तेंदुलकर के पिता का नाम 'अर्जुन' था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: સચિનના પિતાનું નામ 'રમેશ તેંડુલકર' હતું.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો - રમેશ તેંડુલકર (પિતા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "स्वागत समिति के सदस्य रानडे को मंच की ओर ले जाने का प्रयास कर रहे थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અતિથિ હોવાને કારણે સમિતિના સભ્યો તેમને સીધા લઈ જવા માંગતા હતા, પણ સ્વયંસેવકે નિયમ પાળ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "गोपाल कृष्ण गोखले ने रानडे से निमंत्रण पत्र नहीं माँगा।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (સાચું કારણ: ગોખલેએ વિનમ્રતાપૂર્વક પણ મક્કમતાથી રાનડે પાસે નિમંત્રણ પત્ર માંગ્યું હતું.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોખલે એટલે 'નિયમોના પાલનહાર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "नरेन्द्र ने जिस बच्चे को बचाया था, वह रो रहा था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળક ગભરાઈ ગયો હતો એટલે રોતો હતો, જેણે નરેન્દ્રનું ધ્યાન ખેંચ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "प्रमाणिकता (Honesty) ही सच्ची मानवता है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હજરત અલીનો આખો પ્રસંગ આ જ વાત સમજાવે છે.</p></div>"
+    }
+  ]
+}
