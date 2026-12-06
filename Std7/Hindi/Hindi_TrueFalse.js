@@ -505,3 +505,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "हिंद देश के निवासी (કવિતા)",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "હિંદ દેશના નિવાસીઓ અલગ-અલગ હોવા છતાં પણ સૌ એક છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'હિંદ દેશ કે નિવાસી સભી જન એક હૈ' - કવિતાની પ્રથમ પંક્તિ જ આ વાત સ્પષ્ટ કરે છે. (વિવિધતામાં એકતા)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ભારત દેશના લોકોના રંગ, રૂપ, વેશ અને ભાષા એક સમાન છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (ભારત દેશના લોકોના રંગ, રૂપ, વેશ અને ભાષા અલગ-અલગ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રંગ-રૂપ-વેશ-ભાષા ચાહે અનેક હૈ' - આ શબ્દ યાદ રાખો કે આ બધું અલગ છે, માત્ર ભાવ એક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બેલા, ગુલાબ, જૂહી, ચંપા અને ચમેલી એ માળામાં ગૂંથાયેલા વિવિધ ફૂલો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલોના નામ (બેલા-ગુલાબ-જૂહી-ચંપા-ચમેલી) એક માળામાં સંગઠિત થાય છે જે વિવિધતા દર્શાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કોયલની સુંદરતા તેના રંગમાં રહેલી છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કોયલની ઓળખ અને સુંદરતા તેની 'કૂક' એટલે કે મીઠા અવાજમાં છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કોયલ કી હૈ કૂક ન્યારી' - કૂક એટલે બોલી, રંગ નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પપૈયાની બોલી મીઠી હોય છે તેને 'તેર' કહેવામાં આવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પપીહા (પપૈયો) = તેર (બોલી). આ જોડી યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બધી જ નદીઓ અલગ-અલગ જગ્યાએથી વહીને અંતે પર્વતમાં મળી જાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (નદીઓ અંતે સાગરમાં મળીને એક થઈ જાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મિલકર હુઈ સબ એક હૈ સાગર મેં' - નદી હંમેશા સાગરમાં વિલીન થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ગંગા, યમુના, બ્રહ્મપુત્રા, કૃષ્ણા અને કાવેરી એ ભારતની પ્રમુખ નદીઓ છે જેનો ઉલ્લેખ કવિતામાં છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંક્તિ યાદ રાખો: ગંગા, યમુના, બ્રહ્મપુત્રા, કૃષ્ણા, કાવેરી - આ પાંચેય નદીઓ એકતાનું પ્રતીક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ભારતીય ધર્મો અનેક છે, પણ તેમનો સાર એક જ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ધર્મ હૈ અનેક, જિનકા સાર વહી હૈ' - માર્ગ અલગ હોઈ શકે, લક્ષ્ય એક જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ભારત દેશમાં વિવિધ પંથો હોવા છતાં સૌની મંઝિલ અલગ-અલગ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (ભારતમાં પંથો નિરાળા છે, પણ સૌની મંઝિલ 'એક' જ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંથ અનેક - મંઝિલ એક! આ સૂત્ર યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "કવિતા મુજબ માળાના ફૂલો એકબીજાથી અલગ રહીને જ સુંદર લાગે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (ફૂલો માળામાં ગૂંથાઈને 'એક' બને ત્યારે તેની શોભા વધે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્યારી-પ્યારી કલિયાં ગૂંથી માલા મેં એક હૈ' - એકતામાં જ સુંદરતા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "કવિતામાં બુલબુલ પક્ષીના અવાજનો ઉલ્લેખ કરવામાં આવ્યો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કવિતામાં કોયલ અને પપીહા (પપૈયો) નો ઉલ્લેખ છે, બુલબુલનો નહીં.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષીઓ માટે માત્ર 'કોયલ' અને 'પપીહા' શબ્દો જ યાદ રાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિવિધતામાં એકતા એ જ ભારતની સૌથી મોટી વિશેષતા છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ આખી કવિતાનો મુખ્ય ઉદ્દેશ્ય જ 'વિવિધતામાં એકતા' સમજાવવાનો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "નદીઓ જેમ સાગરમાં મળે છે તેમ ભારતના લોકો પણ રાષ્ટ્રમાં એક થઈ જાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નદી = સાગર, વ્યક્તિ = દેશ. મિલન જ સર્વોપરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "હિંદ દેશના રહેવાસીઓમાં માત્ર ભાષાનો જ ભેદ જોવા મળે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (ભાષા ઉપરાંત રંગ, રૂપ અને વેશમાં પણ ભેદ જોવા મળે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રંગ, રૂપ, વેશ અને ભાષા - આ ચાર બાબતોમાં વિવિધતા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "પપીહાની તેર અને કોયલનો કૂક સાંભળવામાં ગમતા નથી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (તે બંનેનો અવાજ અત્યંત મધુર અને પ્યારો હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગાઈ રહી તરાના બુલબુલ (પંખીઓ) રાગ મગર એક હૈ. અવાજ તો હંમેશા મીઠો જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "માલા (માળા) માં ગૂંથાતા ફૂલો પોતાની અલગ ઓળખ ગુમાવીને હારનો હિસ્સો બને છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માળામાં ફૂલ ભેગા થાય ત્યારે તે 'માળા' કહેવાય છે, પછી કોઈ અલગથી ગુલાબ કે મોગરો જોતું નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "કવિતા મુજબ ભારતીય સંસ્કૃતિમાં માત્ર હિન્દુ ધર્મનો જ પ્રભાવ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (ભારતીય સંસ્કૃતિ અનેક પંથો અને ધર્મોનું મિશ્રણ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પંથ હૈ નિરાલે, મંઝિલ સબકી એક હૈ' - આ પંક્તિ સર્વધર્મ સંભાવ દર્શાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "બ્રહ્મપુત્રા અને કૃષ્ણા નદીઓ અલગ-અલગ સાગરમાં મળે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કવિતા મુજબ બધી નદીઓ સાગરમાં મળીને 'એક' થઈ જાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાગર તો એક જ વિશાળ જળરાશિ છે, જ્યાં બધી નદીઓ એકાકાર થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કવિતામાં ફૂલોને ગૂંથવા માટે 'માલા' (માળા) શબ્દનો ઉપયોગ થયો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલોની એકતા દર્શાવવા માટે માળા (Garland) શ્રેષ્ઠ ઉદાહરણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "હિંદ દેશના નિવાસીઓ પ્રત્યે કવિને આદર અને પ્રેમ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેશભક્તિની કવિતામાં કવિ હંમેશા પોતાના દેશવાસીઓ પ્રત્યે ગૌરવ અને પ્રેમની લાગણી જ વ્યક્ત કરે છે.</p></div>"
+    }
+  ]
+}
