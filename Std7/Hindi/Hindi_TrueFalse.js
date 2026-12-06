@@ -397,3 +397,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "कथनी और करनी",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ईश्वर ने मनुष्य को अन्य प्राणियों से श्रेष्ठ बनाया है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઈશ્વરની સર્વશ્રેષ્ઠ રચના એટલે 'મનુષ્ય' - આ વાક્ય પાઠની શરૂઆતમાં જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "सभी मनुष्य अपनी कथनी और करनी में समानता रखते हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે ઘણા મનુષ્યો જેવું કહે છે તેવું કરતા નથી, તેમની કથની અને કરણીમાં તફાવત જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કથની ≠ કરણી (મોટાભાગના કિસ્સામાં લોકો બોલે છે અલગ અને કરે છે અલગ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बस्ती के बीच में सरकार ने पार्क (बगीचा) लगाने की जगह छोड़ी थी।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં 'બસ્તી કે બીચ' બગીચાની જગ્યાનો ઉલ્લેખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "सज्जन ने बगीचे में फूल के पौधे लगाए थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ફૂલના છોડ વાવનાર વ્યક્તિને પાઠમાં 'સજ્જન' કહ્યા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "सज्जन ने बगीचे में तख्ती लगाई थी कि 'फूल तोड़ना मना है'।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તખ્તી (બોર્ડ) નો મુખ્ય ઉદ્દેશ્ય લોકોને ફૂલ તોડતા રોકવાનો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "तख्ती लगाने वाले सज्जन स्वयं कभी फूल नहीं तोड़ते थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે તે સજ્જન પોતે જ સવારે વહેલા ફૂલો તોડતા પકડાઈ ગયા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પૂજા માટે ફૂલ તોડવા એ બહાનું હતું, પણ નિયમ તેમણે પોતે જ તોડ્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "बस में लिखा होता है - 'धूम्रपान करना वर्जित है'।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વર્જિત' એટલે મનાઈ (Prohibited).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "कंडक्टर ने यात्री को सिगरेट जलाने से मना किया।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કંડક્ટરે મુસાફરને નિયમ સમજાવ્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कंडक्टर ने स्वयं भी धूम्रपान नहीं किया।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે કંડક્ટરે ડ્રાઈવરની કેબિનમાં જઈને સિગરેટ સળગાવી હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નિયમ અપને લિયે નહીં, દૂસરોં કે લિયે' - આ કંડક્ટરની માનસિકતા હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "दुकानदार ने अपनी दुकान के सामने स्कूटर खड़ा करने से ग्राहक को मना किया।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દુકાનદારે કહ્યું કે રસ્તો રોકાય છે, તેથી સ્કૂટર ત્યાં ન પાર્ક કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "दुकानदार का बेटा दुकान के सामने स्कूटर खड़ा नहीं करता था।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે જ્યારે દુકાનદારનો પોતાનો પુત્ર આવ્યો ત્યારે તેણે ત્યાં જ સ્કૂટર ઊભું રાખ્યું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પુત્ર માટે નિયમ અલગ અને ગ્રાહક માટે અલગ - આ ખોટી વાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "बिजली का बिल भरने के लिए दादाजी अपने पोते के साथ गए थे।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દાદાજી અને પૌત્ર (8 વર્ષનો) બિલ ભરવા લાઈનમાં ઊભા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "लाइन में खड़े दादाजी ने अपने मित्र को देखकर उसे पैसे दे दिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દાદાજીએ લાઈન ટાળવા માટે ઓળખાણનો ઉપયોગ કર્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "पोते ने दादाजी से कहा - 'दादाजी, अपनी बारी आने पर ही बिल भरना चाहिए' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળકે દાદાજીને નિયમનું પાલન કરવાનું યાદ અપાવ્યું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "किरायेदार ने मालिक को कहा कि वह घर पर नहीं है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે ભાડૂતના પુત્રએ બહાર આવીને કહ્યું હતું કે તેના પિતાએ તેને કહ્યું છે કે તેઓ ઘરે નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળકની માસૂમિયતે પિતાનું ખોટું પકડી પાડ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "कथनी और करनी एक समान रखने वाले को ही जग में सम्मान मिलता है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેવું બોલો તેવું કરો, તો જ દુનિયા માન આપશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "मनुष्य की कथनी और करनी में अंतर होने पर लोग उस पर हंसते हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કથની અને કરણી અલગ હોય તો વ્યક્તિ 'હાસી કા પાત્ર' બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "फूल तोड़ने वाले सज्जन ने झूठ बोला कि वह पूजा के लिए फूल तोड़ रहे हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પોતાની ભૂલ છુપાવવા માટે સજ્જને પૂજાનું બહાનું કાઢ્યું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "एक व्यक्ति ने अपने बेटे को मना किया था कि वह कभी झूठ न बोले।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાડૂત પિતાએ જ બાળકને શીખવ્યું હતું કે જૂઠું ન બોલવું, પણ પોતે જ જૂઠું બોલાવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "आदर्श की बातें करना कठिन है, पर उन पर चलना सरल है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું - કારણ કે આદર્શની વાતો કરવી સરળ છે, પણ તેના પર ચાલવું (અમલ કરવો) ખૂબ કઠિન છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બોલવું સહેલું છે, કરી બતાવવું અઘરું છે.</p></div>"
+    }
+  ]
+}
