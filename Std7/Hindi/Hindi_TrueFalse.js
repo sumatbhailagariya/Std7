@@ -746,3 +746,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "ढूँढते रह जाओगे (पहेलियाँ)",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સોને કી વહ ચીઝ હૈ, પર બેચે નહીં સુનાર - આ પંક્તિમાં 'સોના' શબ્દના બે અર્થ થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં 'સોના' એટલે ધાતુ (Gold) અને 'સોના' એટલે નિદ્રા (Sleep) એમ બંને અર્થ થાય છે માટે આ વિધાન સાચું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ચારપાઈ (ખાટલો) બનાવવા માટે સોનીની જરૂર પડે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: ચારપાઈ સુથાર અથવા વણકર બનાવે છે, સોની તો સોનાના દાગીના બનાવે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંક્તિમાં સ્પષ્ટ છે કે 'બેચે નહીં સુનાર' એટલે કે સોની તેને વેચતો નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પહેલી પહેલી (ઉખાણા) મુજબ ચારપાઈનું વજન ઓછું હોય છે પણ તેની કિંમત બહુ વધારે હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: પહેલી મુજબ ચારપાઈનું વજન (ભાર) વધારે છે પણ તેની કિંમત (મોલ) વધારે નથી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંક્તિ યાદ કરો: 'મોલ તો ઉસકા જ્યાદા નહીં, બહુત હૈ ઉસકા ભાર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "એક એવી વસ્તુ છે જેને આંખ હોવા છતાં તે જોઈ શકતી નથી, તે 'સોય' (સુઈ) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સોયમાં દોરો પરોવવા માટે જે છિદ્ર હોય છે તેને તેની 'આંખ' કહેવામાં આવે છે, પણ તે નિર્જીવ હોવાથી જોઈ શકતી નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ટેબલ (મેજ) ને ચાર પગ હોવાથી તે હરી-ફરી શકે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: ટેબલને ચાર પગ હોવા છતાં તે ચાલી શકતું નથી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચાર પાંવ હૈ પર ચલ નહીં સકતી' - આ ટેબલની ઓળખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ઓસ (ઝાકળ) ના બિંદુઓ સવારે લીલા ઘાસ પર જોવા મળે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'હરી ઘાસ પર સોતી હૂં' - આ પંક્તિ ઝાકળના અસ્તિત્વને દર્શાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ઝાકળ (ઓસ) પોતાને 'બાદલ કી પોતી' (વાદળની પૌત્રી) કહે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાદળમાંથી વરસાદ પડે અને તેમાંથી ભેજ દ્વારા ઝાકળ બને, એટલે જ તેને 'બાદલ કી પોતી' કહેવાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "તરબૂચ બહારથી લાલ અને અંદરથી લીલું હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: તરબૂચ બહારથી લીલું અને અંદરથી લાલ હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંક્તિ મુજબ 'તન હૈ મેરા હરા, ભીતર સે મેં લાલ' - એટલે કે શરીર લીલું અને અંદર લાલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "તરબૂચ ગરમીના દિવસોમાં લોકોની તરસ છિપાવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્યાસ બુઝાકર પૂછતા હૂં હાલ' - આ તરબૂચની ખાસિયત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પહેલીઓ દ્વારા આપણી તર્કશક્તિ અને વિચારવાની શક્તિનો વિકાસ થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલીઓ (રહસ્ય) ઉકેલવાથી મગજની કસરત થાય છે, જે આ પ્રકરણનો મુખ્ય ઉદ્દેશ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "તરબૂચનું શરીર (બહારનો ભાગ) કાળા રંગનું હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: તરબૂચનો બહારનો ભાગ લીલો હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાવ્ય પંક્તિ યાદ રાખો: 'તન હૈ મેરા હરા'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ઓસ (ઝાકળ) ની મૂર્તિ મોતી જેવી લાગે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મોતી જૈસી સૂરત મેરી' - ઝાકળના બિંદુઓ સૂર્યના પ્રકાશમાં મોતીની જેમ ચમકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ચારપાઈનો ઉપયોગ સોવા (ઊંઘવા) માટે થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંક્તિમાં 'સોને કી વહ ચીઝ હૈ' માં 'સોના' નો અર્થ જ ઊંઘવું થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સોયને બે આંખો હોય છે જેની મદદથી તે કપડાં સીવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: સોયને માત્ર એક જ આંખ (છિદ્ર) હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એક આંખ હૈ પર દેખ નહીં સકતી' - એટલે કે માત્ર એક જ આંખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "ટેબલ અને ખુરશી બંને નિર્જીવ હોવા છતાં તેને 'પગ' (પાંવ) હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફર્નિચરના ટેકાને હિન્દીમાં 'પાંવ' અથવા 'પાયે' કહેવામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'મોલ' શબ્દનો અર્થ 'વજન' થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: 'મોલ' શબ્દનો અર્થ કિંમત કે મૂલ્ય થાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અનમોલ' એટલે જેની કોઈ 'કિંમત' ના હોય, તેના પરથી યાદ રાખો 'મોલ' એટલે કિંમત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ઝાકળ અંધારી રાતમાં જન્મે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: પહેલી મુજબ ઝાકળ 'ખુલ્લી રાત' (સાફ આકાશ) માં જન્મે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ખુલી રાત મેં મેં પૈદા હોતી' - આ પંક્તિ સ્પષ્ટતા કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'ભીતર' શબ્દનો વિરોધી શબ્દ 'બાહર' થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તરબૂચની પહેલીમાં 'ભીતર સે મેં લાલ' વપરાયું છે, જે અંદરના ભાગ માટે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ચૂલો એ એવી વસ્તુ છે જે સળગવા પર ધુમાડો કાઢે છે પણ તેને પગ નથી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય જ્ઞાન આધારિત ઉખાણું - ચૂલો અચલ છે પણ કામ કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "પહેલીઓ મનોરંજનની સાથે જ્ઞાન પણ આપે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પ્રકરણનો ઉદ્દેશ્ય જ વિદ્યાર્થીઓની બૌદ્ધિક ક્ષમતા વધારવાનો છે.</p></div>"
+    }
+  ]
+}
