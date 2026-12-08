@@ -962,3 +962,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "एक तिनका (कविता)",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "કવિ પોતાના ઘરની છતની મુંડર (કિનારી) પર ગર્વ સાથે ઉભા હતા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મુંડર' એટલે છતની કિનારી અને કવિ ત્યાં 'એંઠ' (અભિમાન) સાથે ઉભા હતા તે યાદ રાખવું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "કવિની આંખમાં અચાનક એક મોટું લાકડું આવી પડ્યું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: કવિની આંખમાં લાકડું નહીં પણ એક નાનું 'તિનખલું' એટલે કે 'તિનકા' પડ્યો હતો.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાનું નામ જ 'એક તિનકા' છે, એટલે મોટી વસ્તુ ન હોય! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "તિનખલું આંખમાં પડવાથી કવિ ખૂબ જ બેચેન થઈ ગયા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની અમથી વસ્તુ પણ જ્યારે આંખમાં જાય ત્યારે ગમે તેવો અભિમાની માણસ પણ બેચેન થઈ જાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "તિનખલું પડવાથી કવિની આંખ લાલ થઈ ગઈ અને દુખવા લાગી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંખમાં કંઈક પડે એટલે તે 'લાલ' જ થાય, આ કુદરતી પ્રક્રિયા છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "લોકોએ કવિની આંખમાંથી તિનખલું કાઢવા માટે લોખંડના સળિયાનો ઉપયોગ કર્યો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: લોકોએ કપડાની 'મૂંઠ' (ઘડી) બનાવીને તિનખલું કાઢવાનો પ્રયત્ન કર્યો હતો.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંખ નાજુક હોય, એટલે હંમેશા 'કપડું' વપરાય, લોખંડ નહીં! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જ્યારે કવિની આંખમાં તિનખલું હતું, ત્યારે તેમનું બધું જ અભિમાન ઉતરી ગયું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પીડા સામે અભિમાન ટકતું નથી, 'દબે પાવ ભાગી' એટલે કે છૂમંતર થઈ ગયું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "'એક તિનકા' કવિતાના લેખક અયોધ્યાસિંહ ઉપાધ્યાય 'હરિૌધ' છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તિનકા - હરિૌધ; આ જોડી યાદ રાખી લેવી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "કવિતામાં 'એઠ' શબ્દનો અર્થ 'આળસ' થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: 'એઠ' શબ્દનો અર્થ 'અભિમાન' અથવા 'અક્કડ' થાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એઠ = અકડના (અભિમાન કરવું). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "તિનખલું નીકળી ગયા પછી કવિની બુદ્ધિએ (સમજ) તેમને ટોણો માર્યો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમજ ને દી ચેતાવની' એટલે કે અંતરાત્માએ બોધ આપ્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "આ કવિતાનો મુખ્ય ઉદ્દેશ્ય મનુષ્યને અહંકાર ન કરવાની શિખામણ આપવાનો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાનું તિનખલું પણ અભિમાન તોડી શકે છે, માટે ગર્વ ન કરવો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "કવિની આંખમાં તિનખલું પવન દ્વારા ઉડીને આવ્યું હતું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉડતા હુઆ એક તિનકા' પંક્તિ યાદ કરો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "કવિ જ્યારે મુંડર પર હતા ત્યારે તેઓ ખૂબ જ દયાળુ ભાવમાં હતા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: કવિ તે સમયે ઘમંડ કે અહંકારથી ભરેલા હતા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મૈં ઘમંડો મેં ભરા' - કવિતાની શરૂઆતની લીટી જ આ છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "તિનખલું નીકળ્યા પછી કવિએ અનુભવ્યું કે એક નાનું તિનખલું પણ તેમને હરાવવા માટે કાફી છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એક તિનકા હૈ બહુત તેરે લિયે' - બુદ્ધિનો આ જ બોધ હતો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "આ કવિતામાં 'મૂંઠ' શબ્દનો ઉપયોગ મુક્કો મારવા માટે થયો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: અહીં 'મૂંઠ' એટલે કપડાને ગોળ વાળીને આંખ સેકવા કે તિનખલું કાઢવા માટે બનાવેલી પોટલી જેવું સાધન.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મૂંઠ = કપડાની ગડી (આંખ સાફ કરવા). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "કવિને જ્યારે તિનખલું વાગ્યું ત્યારે તેઓ હસવા લાગ્યા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: કવિ પીડાથી કરાહવા લાગ્યા અને બેચેન થઈ ગયા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પીડામાં કોઈ હસે નહીં, 'ઝિઝક' અને 'બેચેન' થાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "કવિતામાં 'પાવ' શબ્દનો અર્થ પગ થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દબે પાવ' એટલે કે કોઈને ખબર ન પડે તેમ પગે ચાલીને જવું (અહીં અર્થ અદ્રશ્ય થવાનો છે). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "તિનખલું કવિની આંખમાં પડ્યું ત્યારે તેઓ નીચે રસ્તા પર ચાલતા હતા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: કવિ તેમની છતની 'મુંડર' એટલે કે બાલ્કની કે છતની કિનારી પર ઉભા હતા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુંડર = છતનો ભાગ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'દબે પાવ ભાગના' રૂઢિપ્રયોગનો અર્થ 'ચૂપચાપ જતા રહેવું' થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કવિની પીડા વધી, ત્યારે તેમનું અભિમાન 'દબે પાવ' એટલે કે ચુપચાપ ભાગી ગયું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કવિની આંખ લાલ થવાનું કારણ ઈન્ફેક્શન હતું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (કારણ: કવિની આંખ લાલ થવાનું કારણ તેમાં પડેલું તિનખલું હતું.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાના સંદર્ભમાં 'તિનકા' જ વિલન છે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "તિનખલું નીકળ્યા પછી કવિને શાંતિ મળી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમસ્યા દૂર થાય એટલે શાંતિ મળે જ. (NJ Classes)</p></div>"
+    }
+  ]
+}
