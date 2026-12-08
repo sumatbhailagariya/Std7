@@ -854,3 +854,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "मुस्कान के मोती",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ચિન્ટૂએ તેનું હોમવર્ક (ગૃહકાર્ય) અંધારામાં કર્યું હતું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના પ્રથમ જોક્સમાં જ ચિન્ટૂ લાઈટ બંધ કરીને લેસન કરે છે કારણ કે તેને ભૂલો જોવી નહોતી. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ચિન્ટૂએ અંધારામાં હોમવર્ક કર્યું કારણ કે તે પોતાની ભૂલો જોવા માંગતો હતો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: ચિન્ટૂ અંધારામાં હોમવર્ક એટલે કરતો હતો જેથી તેને પોતાની ભૂલો દેખાય નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉંધો તર્ક: 'અંધારું = દેખાય નહીં', આ જ ચિન્ટૂનો લોજિક હતો. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "શિક્ષકે વિદ્યાર્થીને 'હાથી' શબ્દ પર વાક્ય બનાવવાનું કહ્યું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી વાળો જોક્સ યાદ રાખવો - 'હાથી પર વાક્ય બનાવો'. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિદ્યાર્થીએ હાથી પર જે વાક્ય બનાવ્યું તે હતું: 'હાથી ખૂબ મોટું પ્રાણી છે'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: વિદ્યાર્થીએ વાક્ય બનાવ્યું હતું - 'હાથી ગયા'.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આળસુ વિદ્યાર્થી હંમેશા ટૂંકું અને રમુજી વાક્ય બનાવે - 'હાથી ગયા'. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ગ્રાહકે દુકાનદાર પાસે એવું તાળું માંગ્યું જે કૂતરો તોડી ન શકે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૂતરો અને તાળાનો સંબંધ અહીં હાસ્ય પેદા કરવા વપરાયો છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "દુકાનદારે ગ્રાહકને કહ્યું કે તાળું એટલું મજબૂત છે કે કૂતરો તે ખોલી શકશે નહીં.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દુકાનદારનું હાસ્યસ્પદ આશ્વાસન યાદ રાખો. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એક વ્યક્તિએ ડૉક્ટરને કહ્યું કે તેનું ઓપરેશન સફળ રહ્યું પણ દર્દી મરી ગયો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઓપરેશન સફળ અને દર્દી ખતમ' એ મેડિકલ જોક્સનો ફેવરિટ ભાગ છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ચિન્ટૂએ તેના પિતાને કહ્યું કે મેં અંધારામાં હોમવર્ક એટલા માટે કર્યું કે બલ્બ ખરાબ હતો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: તેને ભૂલો જોવી નહોતી એટલે તેણે લાઈટ ચાલુ નહોતી કરી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિન્ટૂનું કારણ 'બલ્બ' નહીં પણ 'ભૂલો' છુપાવવાનું હતું. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "'મુસ્કાન કે મોતી' પાઠનો મુખ્ય ઉદ્દેશ્ય મનોરંજન અને હાસ્ય પીરસવાનો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું નામ જ સૂચવે છે - 'મુસ્કાન' એટલે કે સ્મિત. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પુત્રએ માતાને કહ્યું કે તે ઊંઘમાં વાત કરી રહ્યો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંઘમાં બોલવું અને જાગીને જવાબ આપવો એ વિરોધાભાસ છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ડોક્ટરે કહ્યું કે ઓપરેશન સફળ રહ્યું પણ દર્દી બચી શક્યો નહીં.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોક્સની પંચલાઈન જ એ હતી કે 'સફળ ઓપરેશન છતાં દર્દીની ગેરહાજરી'. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "શિક્ષકે જ્યારે પૂછ્યું કે 'હાથી ગયા' માં કયો કાળ છે, ત્યારે વિદ્યાર્થીએ સાચો વ્યાકરણનો જવાબ આપ્યો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: આ પાઠમાં વિદ્યાર્થીએ માત્ર વાક્ય બનાવ્યું હતું, વ્યાકરણની ચર્ચાનો આ જોક્સ નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠના જોક્સ પુસ્તકના લખાણ મુજબ જ યાદ રાખવા. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ચિન્ટૂએ લાઈટ બંધ રાખવા માટે વીજળી બચાવવાનું બહાનું કાઢ્યું હતું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: તેણે ભૂલો ન દેખાય તેવું રમુજી કારણ આપ્યું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિન્ટૂ 'કરકસરિયો' નહીં પણ 'ભૂલો છુપાવનારો' બતાવ્યો છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પાઠમાં આવેલો ડૉક્ટરનો જોક્સ મેડિકલ ક્ષેત્રની ભૂલભરેલી સફળતા પર કટાક્ષ કરે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હા, તે એક હળવો કટાક્ષ (Satire) છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શિક્ષકે વિદ્યાર્થીને હાથી વિશે નિબંધ લખવા કહ્યું હતું.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: શિક્ષકે માત્ર એક વાક્ય (Sentence) બનાવવાનું કહ્યું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વાક્ય' અને 'નિબંધ' વચ્ચેનો ફરક ધ્યાને લેવો. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "માતાએ પુત્રને પૂછ્યું કે 'તું કેમ બોલી રહ્યો છે?' ત્યારે પુત્રએ જવાબ આપ્યો કે 'હું સપનામાં છું'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સપનામાં વાત કરવી' - આ લોજિક જોક્સમાં વપરાયો છે. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ચિન્ટૂના પિતા તેને ગૃહકાર્ય કરવામાં મદદ કરી રહ્યા હતા.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: પિતા તેને પૂછી રહ્યા હતા કે તેણે ગૃહકાર્ય કેમ કર્યું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિતા અંધારામાં લેસન જોઈને આશ્ચર્યચકિત થાય છે, મદદ નથી કરતા. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "એક જોક્સમાં વ્યક્તિએ એવું તાળું માંગ્યું હતું જે ચોર ન તોડી શકે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: ગ્રાહકે ચોર નહીં પણ કૂતરો (Dog) તાળું ન ખોલી શકે તેવું માંગ્યું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચોર' અને 'કૂતરા' ના કન્ફ્યુઝનમાં ન પડવું. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "દુકાનદારે કહ્યું કે આ તાળું કૂતરો નહીં પણ તેની ચાવી ખોલી શકે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (True)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દુકાનદારનું લોજિક - કૂતરા પાસે ચાવી હોતી નથી. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "હાસ્ય સ્વાસ્થ્ય માટે હાનિકારક છે એવો સંદેશ આ પાઠમાં છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (False). કારણ: હાસ્ય સ્વાસ્થ્ય માટે લાભદાયક છે, એટલે જ આ પાઠ ભણાવવામાં આવ્યો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હસવું એ સૌથી ઉત્તમ દવા છે (Laughter is the best medicine). </p></div>"
+    }
+  ]
+}
