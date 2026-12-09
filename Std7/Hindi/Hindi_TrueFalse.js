@@ -1070,3 +1070,111 @@ var Std7_Hindi_TrueFalse = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "अंदाज अपना-अपना",
+  "questionType": "ખરાં ખોટાં જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘અંદાજ અપના-અપના’ પાઠનો મુખ્ય ઉદ્દેશ્ય વિદ્યાર્થીઓની તાર્કિક ક્ષમતા વધારવાનો છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના નામ મુજબ જ અહીં તમારી વિચારવાની શક્તિ એટલે કે 'અંદાજ' ને મહત્વ આપવામાં આવ્યું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "લાલી મુરગીને બચાવવા માટે કુતરો ટોકરી નીચે સંતાઈ ગયો હતો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). કારણ કે, લાલી મુરગી પોતે ટોકરી નીચે સંતાઈ ગઈ હતી અને કુતરો (શેરુ) તેને શોધી રહ્યો હતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંતાય એ જ જે ડરતું હોય! અહીં મુરગી ડરતી હતી એટલે તે સંતાઈ હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ભિખારીએ કહ્યું કે તેની પાસે 10 રૂપિયાની નોટ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). કારણ કે, ભિખારીએ શેઠને કહ્યું હતું કે મારી 5 રૂપિયાની નોટ ખોવાઈ ગઈ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના કિસ્સામાં પાંચ (5) નો આંકડો યાદ રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જો ભિખારી અંધ હોય, તો તે નોટનો રંગ જોઈ શકતો નથી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). કારણ કે, અંધ વ્યક્તિ જોઈ શકતી નથી, માટે તે નોટનો રંગ જણાવી શકે નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લોજીક લગાવો - અંધ = 0% દ્રષ્ટિ = રંગની ઓળખ અશક્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "‘નમન’ શબ્દ ઉલટો વાંચતા પણ ‘નમન’ જ વંચાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). આવા શબ્દોને પેલિન્ડ્રોમ (Palindrome) કહેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉલ્ટા-સીધા એક સમાન! ‘નમન’, ‘સરસ’, ‘કનક’ આ બધા જાદુઈ શબ્દો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શેરુ કુતરો મુરગીને ખાવા માંગતો હતો એટલે તેને શોધી રહ્યો હતો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलત). કારણ કે, શેરુ અને લાલી મિત્રો હતા, તેઓ સંતાકૂકડી રમી રહ્યા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠમાં હકારાત્મક વિચાર કરવાનો છે, એટલે તેઓ રમી રહ્યા હતા, લડતા નહોતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "‘સોને કી વહ ચીઝ હૈ, પર બેચે નહીં સુનાર’ – આ પહેલીનો જવાબ ‘ખાટલો’ (ચારપાઈ) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). કારણ કે, સોના (ઊંઘવા) માટે ખાટલો વપરાય છે પણ તે સોના (ગોલ્ડ) નો બનેલો હોતો નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં 'સોના' ના બે અર્થ થાય: ઊંઘવું અને કિંમતી ધાતુ. અહીં ઊંઘવાનો અર્થ લેવાનો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "જહાજ શબ્દને ઉલટો લખવાથી ‘જહાન’ વંચાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). કારણ કે, ‘જહાજ’ ને ઉલટું લખતા પણ ‘જહાજ’ જ રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ-હા-જ (1-2-1), છેલ્લે પણ ‘જ’ જ આવે એટલે ઉલટું પણ એજ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પાઠમાં આપેલ સમસ્યા મુજબ, પિતાજીએ પુત્રને 10 રૂપિયા આપીને એવી વસ્તુ લાવવા કહ્યું જેનાથી આખું ઘર ભરાઈ જાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). આ તાર્કિક પ્રશ્ન વિચાર શક્તિ વધારવા માટે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઓછી કિંમતમાં વધુ જગ્યા રોકનાર વસ્તુ એટલે 'પ્રકાશ' (મીણબત્તી) અથવા 'અગરબત્તી'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "‘કટોરે મેં કટોરા, બેટા બાપ સે ભી ગોરા’ – આ પહેલીનો સાચો જવાબ નારિયેળ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). કારણ કે નારિયેળની ઉપર કાચલું કથ્થઈ (બાપ) અને અંદરનું ટોપરું સફેદ (બેટા) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બહારથી કાળું/કથ્થઈ અને અંદરથી ધોળું દૂધ જેવું = નારિયેળ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "લાલી મુરગી અનાજની કોઠી પાછળ સંતાઈ હતી.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). કારણ કે, લાલી મુરગી પતરાની ટોકરી (ટોપલી) નીચે સંતાઈ હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના ચિત્રમાં ધ્યાનથી જુઓ, મુરગી ટોકરી નીચે જ જોવા મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "‘અંદાજ અપના-અપના’ પાઠમાં ફક્ત વાર્તાઓ જ આપવામાં આવી છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). આ પાઠમાં વાર્તાઓ ઉપરાંત ઉખાણાં, તાર્કિક પ્રશ્નો અને ભાષાકીય રમતો પણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું નામ 'અંદાજ' છે, એટલે એમાં મગજ કસવાની બધી જ પ્રવૃત્તિઓ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શેઠે ભિખારીને પૂછ્યું કે નોટ કયા રંગની હતી, જેથી તેની સચ્ચાઈ જાણી શકાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). આ શેઠની ચતુરઈ હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ જુઠું બોલે છે કે નહીં તે જાણવા માટે તેની વિરોધાભાસી વાતો પકડવી જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "‘તીન અક્ષર કા મેરા નામ, ઉલટા સીધા એક સમાન’ - આ પંક્તિ ‘નયન’ શબ્દ માટે લાગુ પડી શકે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). કારણ કે ‘ન-ય-ન’ ને ઉલટું વાંચતા પણ ‘નયન’ જ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વચ્ચેનો અક્ષર ગમે તે હોય, પણ પહેલો અને છેલ્લો અક્ષર સરખો હોવો જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જો તમે રસ્તા પર જઈ રહ્યા હોવ અને તમને 500 ની નોટ મળે, તો તે ખિસ્સામાં મૂકી દેવી જોઈએ.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). આ પાઠના નૈતિક મૂલ્યો મુજબ, તે નોટ પોલીસ સ્ટેશનમાં આપવી જોઈએ અથવા તેના સાચા માલિકને શોધવી જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રમાણિકતા એ સૌથી ઉત્તમ ગુણ છે, બીજાના પૈસા આપણા કામના નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સાયકલ ચલાવવાથી પેટ્રોલની બચત થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही). આ એક તાર્કિક સત્ય છે જે પર્યાવરણ માટે પણ સારું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાયકલ = સ્વાસ્થ્ય + પૈસાની બચત + પ્રદૂષણ મુક્ત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "પાઠમાં શેરુ નામ એક બિલાડીનું છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). શેરુ એક કુતરાનું નામ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય રીતે 'શેરુ' નામ કુતરાઓ માટે વધારે પ્રખ્યાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ઉખાણાં (પહેલિયાં) ઉકેલવાથી મગજની કસરત થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલી = મગજનું જિમ્નેશિયમ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "હિન્દી ભાષામાં ‘કલમ’ શબ્દ ઉલટો વાંચતા પણ ‘કલમ’ જ થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (गलत). કારણ કે, ‘કલમ’ ને ઉલટું વાંચતા ‘મલક’ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અક્ષરોને ઉલટાવીને તરત ચેક કરી લેવું. ક-લ-મ -> મ-લ-ક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "પાઠના શીર્ષક ‘અંદાજ અપના-અપના’ નો અર્થ ‘પોતપોતાની વિચારવાની રીત’ એવો થાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું (सही).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંદાજ એટલે સ્ટાઈલ અથવા વિચારવાની રીત.</p></div>"
+    }
+  ]
+}
