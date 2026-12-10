@@ -31,3 +31,61 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "हम भी बनें महान",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ':<br>1. નરેન્દ્ર<br>2. ગોપાલકૃષ્ણ ગોખલે<br>3. સચિન તેંડુલકર<br>4. હજરત અલી<br>વિભાગ 'બ':<br>A. સફળતાનું રહસ્ય<br>B. પ્રામાણિકતાના પ્રતીક<br>C. માનવતા અને કર્તવ્ય<br>D. નિયમ બધા માટે સમાન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-A), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પાત્ર અને તેમના ગુણ યાદ રાખવા: નરેન્દ્ર-કર્તવ્ય, ગોખલે-નિયમ, સચિન-સફળતા, હજરત અલી-પ્રામાણિકતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ 'અ' (શબ્દ) ને વિભાગ 'બ' (સમાનાર્થી) સાથે જોડો:<br>વિભાગ 'અ':<br>1. અતિથિ<br>2. નુકસાન<br>3. પ્રસિદ્ધ<br>4. હાથ<br>વિભાગ 'બ':<br>A. હાનિ<br>B. વિખ્યાત<br>C. કર<br>D. મહેમાન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-D), (2-A), (3-B), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હિન્દી વ્યાકરણમાં 'કર' એટલે ટેક્સ નહીં પણ 'હાથ' થાય અને 'અતિથિ' જેના આવવાની 'તિથિ' નક્કી ન હોય તે મહેમાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ઘટના સ્થળ અને પાત્રને યોગ્ય રીતે જોડો:<br>વિભાગ 'અ':<br>1. કાશીનો મેળો<br>2. પૂનાના ન્યૂ ઈંગ્લિશ હાઈસ્કૂલ<br>3. ક્રિકેટનું મેદાન<br>4. રાષ્ટ્રની તિજોરી<br>વિભાગ 'બ':<br>A. સચિન તેંડુલકર<br>B. હજરત અલી<br>C. નરેન્દ્ર<br>D. ગોપાલકૃષ્ણ ગોખલે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-A), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) મેળો એટલે નરેન્દ્ર, સ્કૂલ ગેટ એટલે ગોખલે, મેદાન એટલે સચિન અને તિજોરી એટલે હજરત અલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના યોગ્ય જોડકાં બનાવો:<br>વિભાગ 'અ':<br>1. સફળતા<br>2. સદગુણ<br>3. પ્રામાણિક<br>4. સાવધાન<br>વિભાગ 'બ':<br>A. અપ્રામાણિક<br>B. અસાવધાન<br>C. નિષ્ફળતા<br>D. દુર્ગુણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-A), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) મોટાભાગના વિરોધી શબ્દોમાં આગળ 'અ' અથવા 'નિ' લગાડવાથી વિરોધી બને છે (સફળ - નિષ્ફળ, ગુણ - દુર્ગુણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પાત્ર અને તેમના દ્વારા બોલાયેલા મુખ્ય વિચારને જોડો:<br>વિભાગ 'અ':<br>1. નરેન્દ્ર<br>2. સ્વાગત સમિતિના સભ્ય<br>3. રાનડે<br>4. સચિન<br>વિભાગ 'બ':<br>A. નિયમ બધા માટે સમાન છે.<br>B. જેની પાસે નિમંત્રણ પત્ર હોય તેને જ પ્રવેશ આપવો.<br>C. વસ્તુ કરતા માણસનું જીવન વધુ મહત્વનું છે.<br>D. મારે હજુ વધુ સારું રમવાનું છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-B), (3-A), (4-D)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) શિવલિંગ તૂટ્યું ત્યારે નરેન્દ્રએ કહ્યું - 'જીવન મહત્વનું છે', સચિન હંમેશા 'વધારે પ્રેક્ટિસ' માં માને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શબ્દાર્થ મુજબ જોડકાં જોડો:<br>વિભાગ 'અ':<br>1. દાયિત્વ<br>2. અલ્પાહાર<br>3. હરામખોર<br>4. ખજાના<br>વિભાગ 'બ':<br>A. નાસ્તો<br>B. તિજોરી<br>C. જવાબદારી<br>D. હરામનું ખાનાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-A), (3-D), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) અલ્પાહાર = અલ્પ (થોડો) + આહાર (ખોરાક) એટલે કે નાસ્તો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પાત્રના અન્ય પ્રચલિત નામ સાથે જોડો:<br>વિભાગ 'અ':<br>1. નરેન્દ્ર<br>2. ગોપાલકૃષ્ણ ગોખલે<br>3. હજરત અલી<br>4. સચિન તેંડુલકર<br>વિભાગ 'બ':<br>A. રન મશીન / લિટલ માસ્ટર<br>B. ખલીફા<br>C. સ્વામી વિવેકાનંદ<br>D. સ્વયંસેવક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-B), (4-A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) નરેન્દ્ર એ વિવેકાનંદનું નાનપણનું નામ હતું, તે ખાસ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પાઠના મુખ્ય મૂલ્યો (Values) ને પાત્રો સાથે જોડો:<br>વિભાગ 'અ':<br>1. માનવતા<br>2. નિષ્પક્ષપાત વ્યવહાર<br>3. કઠોર પરિશ્રમ<br>4. પ્રમાણિકતા<br>વિભાગ 'બ':<br>A. હજરત અલી<br>B. સચિન તેંડુલકર<br>C. ગોપાલકૃષ્ણ ગોખલે<br>D. નરેન્દ્ર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-D), (2-C), (3-B), (4-A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જે વ્યક્તિ પોતાની મહેનતથી આગળ વધે તે સચિન અને જે રાજ્યનું તેલ ન વાપરે તે પ્રમાણિક હજરત અલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ઘટના અને વસ્તુના જોડાણ કરો:<br>વિભાગ 'અ':<br>1. શિવલિંગ<br>2. તેલનો દીવો (મીણબત્તી)<br>3. ક્રિકેટ બોલ<br>4. નિમંત્રણ પત્ર<br>વિભાગ 'બ':<br>A. હજરત અલી (રાજ્યનું કામ)<br>B. નરેન્દ્ર (મેળો)<br>C. ગોપાલકૃષ્ણ ગોખલે (ગેટ પર)<br>D. સચિન (પ્રેક્ટિસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-A), (3-D), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) વસ્તુ અને પાત્રને વાર્તાના સંદર્ભમાં યાદ રાખો: શિવલિંગ-નરેન્દ્ર, મીણબત્તી-હજરત અલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિરોધી અર્થ ધરાવતા શબ્દો જોડો:<br>વિભાગ 'અ':<br>1. સ્વામી<br>2. સમાન<br>3. મુખ્ય<br>4. વિખ્યાત<br>વિભાગ 'બ':<br>A. ગૌણ<br>B. કુખ્યાત<br>C. સેવક<br>D. અસમાન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-A), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'વિખ્યાત' એટલે સારી રીતે જાણીતું અને 'કુખ્યાત' એટલે ખરાબ કામ માટે જાણીતું.</p></div>"
+    }
+  ]
+}
