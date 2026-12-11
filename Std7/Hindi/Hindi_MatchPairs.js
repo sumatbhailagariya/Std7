@@ -89,3 +89,61 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "कुत्ते की वफादारी",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો: <br> 1. લાખા (A) વફાદાર પ્રાણી <br> 2. શેઠ (B) એક શહેર <br> 3. કુત્તા (C) એક બંજારા <br> 4. રાધનપુર (D) ઉદાર વ્યક્તિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-A), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાત્ર અને તેના લક્ષણો યાદ રાખો. લાખા બંજારા હતો અને કુતરો હંમેશા વફાદાર જ હોય. રાધનપુર પાટણનું સ્થળ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શબ્દ અને તેના અર્થના સાચા જોડકાં બનાવો: <br> 1. પડાવ (A) સ્મારક <br> 2. મિસલ (B) યાત્રામાં રોકાવાની જગ્યા <br> 3. વફાદાર (C) સમાન/જેવું <br> 4. સમાધિ (D) સ્વામીભક્ત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-C), (3-D), (4-A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમાધિ' એટલે કોઈની યાદમાં બનાવેલું 'સ્મારક'. પડાવ એટલે રાત્રે જ્યાં 'રોકાણ' કરીએ તે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "મુહાવરા અને તેના અર્થના સાચા જોડકાં બનાવો: <br> 1. નૌ દો ગ્યારહ હોના (A) આશ્ચર્યચકિત થવું <br> 2. હક્કા-બક્કા રહ જાના (B) ભાગી જવું <br> 3. માર ખા જાના (C) ખૂબ જ રડવું <br> 4. ફૂટ-ફૂટકર રોના (D) નુકસાન થવું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-A), (3-D), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૯+૨=૧૧ એટલે ભાગી જવું. ફૂટ-ફૂટકર એટલે ડૂસકા ભરીને જોર જોરથી રડવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના સાચા જોડકાં બનાવો: <br> 1. વફાદાર (A) નુકસાન <br> 2. ઉદાર (B) દુર્ગુણ <br> 3. ગુણ (C) બેવફા <br> 4. ફાયદા (D) કંજૂસ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-C), (2-D), (3-B), (4-A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વ' થી વફાદાર અને 'બ' થી બેવફા. ફાયદો થાય તો સામે નુકસાન પણ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શબ્દ અને પર્યાયવાચી શબ્દોના જોડકાં બનાવો: <br> 1. જલદી (A) અમીર <br> 2. ધની (B) તુરંત <br> 3. સુદ (C) પ્યારા <br> 4. લાડલા (D) વ્યાજ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-A), (3-D), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શેઠ હંમેશા 'ધની' (અમીર) હોય અને પૈસા આપે તો 'સુદ' (વ્યાજ) લે જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "પાઠના ઘટનાક્રમ મુજબ પાત્ર અને ક્રિયાના જોડકાં બનાવો: <br> 1. લાખા ને (A) ચોરો કા પીછા કિયા <br> 2. કુત્તે ને (B) કુત્તે કો ગલે લગાયા <br> 3. શેઠ ને (C) કુત્તે કો મુક્ત કર દિયા <br> 4. અંત મેં લાખા ને (D) કુત્તે કો ગિરવી રખા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-D), (2-A), (3-C), (4-B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાર્તાની શરૂઆતમાં 'ગિરવી' રાખ્યો અને અંતમાં પસ્તાવો થયો ત્યારે 'ગલે લગાયા'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સ્થાન અને તેની સાથે જોડાયેલી વિગતો જોડો: <br> 1. ઉત્તર ગુજરાત (A) કુત્તે કી સમાધિ <br> 2. પાટણ જિલ્લો (B) રાધનપુર <br> 3. રાધનપુર કા તાલાબ (C) લાખા કા પડા પડતા થા <br> 4. બંજારે કા પડા (D) વ્યાપાર કા કેન્દ્ર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-D), (3-A), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાધનપુરના તળાવ કિનારે જ કુતરાની સમાધિ આજે પણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિષયવસ્તુ મુજબ સાચા જોડકાં બનાવો: <br> 1. લાખો કા વ્યાપાર (A) ચિઠ્ઠી લટકાયી <br> 2. કુત્તે કે ગલે મેં (B) લાખો કા લેન-દેન <br> 3. શેઠ કે યહાં (C) લાઠી કા પ્રહાર કિયા <br> 4. કુત્તે કે માથે પર (D) ચોરી હુઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-A), (3-D), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાખાનું નામ જ તેના વ્યાપાર (લાખોનો વેપાર) પરથી પડ્યું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શબ્દ સમૂહ માટે એક શબ્દના જોડકાં બનાવો: <br> 1. ઘૂમને વાલી જાતિ (A) પડા <br> 2. રાત મેં રુકને કા સ્થાન (B) બંજારા <br> 3. સ્વામી કે પ્રતિ નિષ્ઠા (C) સ્મારક <br> 4. કિસી કી યાદ મેં બનાયા ગયા (D) વફાદારી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-A), (3-D), (4-C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે રખડતી જાતિ હોય તેને બંજારા કહેવાય, અને નિષ્ઠા એટલે વફાદારી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "કહેવત અને મુહાવરાના સાચા અર્થ જોડો: <br> 1. અબ પછતાયે હોત ક્યા.. (A) બહુત ખુશ હોના <br> 2. હૃદય હિલા દેના (B) સમય નિકલ જાને પર પછતાના બેકાર હૈ <br> 3. ફૂલા ન સમાના (C) હૃદય દ્રવિત હો જાના <br> 4. તેવર બદલના (D) ક્રોધિત હોના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1-B), (2-C), (3-A), (4-D)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાખાએ કુતરાને માર્યો પછી પસ્તાવો કર્યો ત્યારે આ કહેવત (અબ પછતાયે..) વપરાય છે.</p></div>"
+    }
+  ]
+}
