@@ -205,3 +205,61 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "ધરતી કી શાન",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ':<br>1. મનુષ્યની વાણી<br>2. મનુષ્યની છાતી<br>3. મનુષ્યની ભ્રુકુટી<br>4. મનુષ્યની આંખો<br><br>વિભાગ 'બ':<br>A. તાંડવનો તાલ<br>B. યુગનું આહ્વાન<br>C. અગ્નિની જ્વાળા<br>D. મહાકાલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-D, 3-A, 4-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>કવિતાની પંક્તિઓ યાદ રાખો: 'વાણી મેં યુગ કા આહ્વાન', 'છાતી મેં મહાકાલ', 'ભ્રુકુટી મેં તાંડવ' અને 'આંખો મેં જ્વાલ'. બસ આ કી-વર્ડ્સ યાદ રાખશો એટલે જોડકું ક્યારેય ખોટું નહીં પડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય જોડકાં જોડો (શબ્દ અને તેના અર્થ):<br>વિભાગ 'અ':<br>1. હિમગિરિ<br>2. મુખ<br>3. ધરતી<br>4. અંબર<br><br>વિભાગ 'બ':<br>A. આકાશ<br>B. પૃથ્વી<br>C. હિમાલય<br>D. ચહેરો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-D, 3-B, 4-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>પર્યાયવાચી શબ્દો યાદ રાખવાની રીત: 'હિમ' એટલે બરફ અને 'ગિરિ' એટલે પર્વત = હિમાલય. અંબર એટલે આકાશ (આકાશી વાદળી રંગના વસ્ત્રો), આ રીતે કનેક્ટ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "મનુષ્યની શક્તિ અને તેની અસરને જોડો:<br>વિભાગ 'અ':<br>1. પર્વતોને<br>2. નદીઓના પ્રવાહને<br>3. માટીમાંથી<br>4. ધરતી અને આકાશને<br><br>વિભાગ 'બ':<br>A. મોડી શકે છે<br>B. અમૃત કાઢી શકે છે<br>C. એક કરી શકે છે<br>D. ફોડી શકે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-D, 2-A, 3-B, 4-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>યાદ રાખવાની ટ્રીક: પર્વત - ફોડના, નદી - મોડના, માટી - અમૃત, ધરતી-અંબર - જોડના. આ એક્શન વર્ડ્સ પરથી જોડકાં સરળતાથી બની જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના જોડકાં જોડો:<br>વિભાગ 'અ':<br>1. ધરતી<br>2. અમૃત<br>3. વરદાન<br>4. પાપ<br><br>વિભાગ 'બ':<br>A. પુણ્ય<br>B. અંબર (આકાશ)<br>C. વિષ (ઝેર)<br>D. અભિશાપ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-C, 3-D, 4-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>વિરોધી શબ્દમાં 'અ' કે 'નિ' લાગે અથવા તદ્દન ઉલટો અર્થ હોય તે જુઓ. જેમ કે, વરદાનનું ઉલટું શ્રાપ (અભિશાપ) અને અમૃતનું ઉલટું વિષ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "કાવ્ય પંક્તિના વિશેષણોને યોગ્ય સંજ્ઞા સાથે જોડો:<br>વિભાગ 'અ':<br>1. મહાન<br>2. પવન સા<br>3. ગુરુ સા<br>4. નિત્ય<br><br>વિભાગ 'બ':<br>A. ગતિમાન<br>B. મતિમાન<br>C. તું હૈ<br>D. અમર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-A, 3-B, 4-D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>'પવન' હંમેશા ગતિમાં હોય એટલે 'ગતિમાન', 'ગુરુ' પાસે બુદ્ધિ (મતિ) હોય એટલે 'મતિમાન'. આ રીતથી યાદ રાખવું સહેલું પડશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શબ્દાર્થ અને ગુજરાતી અર્થના જોડકાં જોડો:<br>વિભાગ 'અ':<br>1. ભ્રુકુટી<br>2. આહ્વાન<br>3. શાન<br>4. જ્વાલ<br><br>વિભાગ 'બ':<br>A. ગૌરવ / પ્રતિષ્ઠા<br>B. અગ્નિની જ્વાળા<br>C. કરચલી (ક્રોધમાં ભમર ચડાવવી)<br>D. પડકાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-D, 3-A, 4-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>'શાન' એટલે ઈજ્જત કે ગૌરવ, 'આહ્વાન' એટલે કોઈને બોલાવવા કે ચેલેન્જ (પડકાર) આપવો. હિન્દીના અઘરા શબ્દોના ગુજરાતી અર્થ કવિતાના સંદર્ભમાં યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "મનુષ્યની વિશેષતાઓને જોડો:<br>વિભાગ 'અ':<br>1. મનુષ્યના પ્રાણ<br>2. મનુષ્યનો આત્મા<br>3. મનુષ્યનું ગૌરવ<br>4. મનુષ્યની શક્તિ<br><br>વિભાગ 'બ':<br>A. ધરતી<br>B. અમર<br>C. અજેય<br>D. પરમાત્મા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-D, 3-A, 4-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>કવિતા મુજબ 'તેરી આત્મા મેં સ્વયં ભગવાન (પરમાત્મા) હૈ' અને 'પ્રાણ તેરે અમર હૈ'. આ મુખ્ય વાક્યો મનમાં બેસાડી લો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પર્યાયવાચી શબ્દોના વધુ એક જોડકાં:<br>વિભાગ 'અ':<br>1. પર્વત<br>2. નીજ<br>3. ભૂચાલ<br>4. મતિ<br><br>વિભાગ 'બ':<br>A. ભૂકંપ<br>B. બુદ્ધિ<br>C. પહાડ<br>D. પોતાનું (અપના)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-D, 3-A, 4-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>'ભૂ' એટલે જમીન અને 'ચાલ' એટલે હલવું = જમીનનું હલવું એટલે ભૂકંપ. 'મતિ' એટલે મગજ કે બુદ્ધિ. આ રીતે શબ્દો ફોડીને યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "કાવ્ય પંક્તિ પૂર્ણ કરવા માટે જોડકાં જોડો:<br>વિભાગ 'અ':<br>1. તું જો ચાહે તો<br>2. ધરતી કી શાન<br>3. અમર તેરે પ્રાણ<br>4. નભ મેં ઉડાન<br><br>વિભાગ 'બ':<br>A. તું હૈ મનુષ્ય મહાન<br>B. મિલી તુઝકો વરદાન<br>C. કાલ કો ભી થામ લે<br>D. તેરે પાંખો મેં હૈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-A, 3-B, 4-D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>કવિતાને લયમાં યાદ કરો. 'ધરતી કી શાન, તું હૈ મનુષ્ય મહાન' - આ પ્રાસ (Rhyming) બેસે છે, જે જવાબ શોધવામાં મદદરૂપ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "શબ્દોની પ્રકૃતિ સાથે જોડકાં જોડો:<br>વિભાગ 'અ':<br>1. જલધારા<br>2. અગ્નિ<br>3. ગગન<br>4. ધરતી<br><br>વિભાગ 'બ':<br>A. આકાશ<br>B. પૃથ્વી<br>C. પાની કા પ્રવાહ<br>D. જ્વાલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-C, 2-D, 3-A, 4-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>પ્રકૃતિના તત્વોને તેમના પર્યાય સાથે જોડો. હિન્દીમાં 'જલ' એટલે પાણી અને 'ધારા' એટલે પ્રવાહ. ગગન અને આકાશ એકબીજાના જોડીદાર છે.</p></div>"
+    }
+  ]
+}
