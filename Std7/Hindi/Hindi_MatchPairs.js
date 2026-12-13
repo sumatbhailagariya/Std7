@@ -346,3 +346,86 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "ढूँढते रह जाओगे (પહેલિયાં)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>વિભાગ 'અ': (૧) સોને કી ચીજ, પર નહીં સુનાર કી (૨) એક નગર મેં ઢેર સે ચોર<br>વિભાગ 'બ': (અ) માચીસ (બ) ચારપાઈ/પલંગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સુનાર કી નહીં' એટલે સોના માટે નહીં પણ ઉંઘવા માટે વપરાતો પલંગ અને 'નગર મેં ચોર' એટલે માચીસની સળીઓ જેના માથા કાળા હોય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય સમાનાર્થી શબ્દોના જોડકાં બનાવો:<br>વિભાગ 'અ': (૧) કાયા (૨) નિશા<br>વિભાગ 'બ': (અ) રાત્રિ (બ) શરીર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કાયા' એટલે આપણું દેહ/શરીર અને 'નિશા' એટલે અંધકારવાળી રાત. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પહેલી અને તેના ઉત્તરનું સાચું જોડકું જોડો:<br>વિભાગ 'અ': (૧) પાની સે જૈસી પેદા હોતી (૨) ઇધર કી બાત ઉધર કરના<br>વિભાગ 'બ': (અ) ટેલીફોન (બ) નમક (મીઠું)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાણીમાંથી મીઠું બને એટલે 'નમક' અને વાતોની આપ-લે કરે તે 'ટેલીફોન'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના જોડકાં જોડો:<br>વિભાગ 'અ': (૧) સુબહ (૨) દોસ્ત<br>વિભાગ 'બ': (અ) દુશ્મન (બ) શામ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સવારનું ઊલટું સાંજ (સુબહ-શામ) અને મિત્રનું ઊલટું શત્રુ (દોસ્ત-દુશ્મન). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પહેલીની વિશેષતા અને વસ્તુ જોડો:<br>વિભાગ 'અ': (૧) દો સખિયાં દોનો ચંચલ (૨) ખુલી રાત મેં પેદા હોતી<br>વિભાગ 'બ': (અ) ઓસ (ઝાકળ) (બ) આંખેં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે ચંચળ બહેનપણીઓ એટલે આપણી 'આંખ' અને રાત્રે ઘાસ પર જોવા મળે તે 'ઓસ' (ઝાકળ). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શબ્દ અને અર્થના જોડકાં જોડો:<br>વિભાગ 'અ': (૧) મોલ (૨) ઢેર<br>વિભાગ 'બ': (અ) બહુત જ્યાદા (બ) કિંમત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અનમોલ' પરથી યાદ રાખો 'મોલ' એટલે કિંમત, અને ઢગલો એટલે 'ઢેર'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પહેલીના પાત્રો અને સ્વભાવ જોડો:<br>વિભાગ 'અ': (૧) ચોરોં કા મુંહ (૨) ઇધર-ઉધર કી બાતેં<br>વિભાગ 'બ': (અ) ચુગલખોર (બ) કાલા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માચીસની સળીનું મોઢું 'કાળું' હોય છે અને વાતો ફેલાવે તેને 'ચુગલખોર' કહેવાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વસ્તુ અને તેના ગુણધર્મ જોડો:<br>વિભાગ 'અ': (૧) બાદલ કી પોતી (૨) ઉજાલા કરના<br>વિભાગ 'બ': (અ) દીપક (બ) ઓસ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાદળમાંથી વરસાદ અને વરસાદનું ટીપું એટલે ઓસ. અંધારું દૂર કરે તે દીપક. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સાચો અર્થ શોધો:<br>વિભાગ 'અ': (૧) પોતી (૨) સુનાર<br>વિભાગ 'બ': (અ) સોના કા કામ કરને વાલા (બ) બેટે કી લડકી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં પુત્રની પુત્રીને 'પોતી' કહેવાય અને ઘરેણાં બનાવે તેને 'સુનાર'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પર્યાયવાચી શબ્દો જોડો:<br>વિભાગ 'અ': (૧) જગ (૨) પાની<br>વિભાગ 'બ': (અ) જલ (બ) દુનિયા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જગ' એટલે આખું વિશ્વ/દુનિયા અને 'પાની' એટલે જળ/નીર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "પહેલી અને સંદર્ભ જોડો:<br>વિભાગ 'અ': (૧) બહુત હૈ ઉસકા મોલ (૨) પાની મેં પેદા હોના<br>વિભાગ 'બ': (અ) નમક (બ) પલંગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પલંગની કિંમત સોનાના ઘરેણાં જેટલી હોઈ શકે, અને નમક હંમેશા સમુદ્રના પાણીમાં બને. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિરોધી શબ્દોનો સાચો ક્રમ જોડો:<br>વિભાગ 'અ': (૧) ઉજાલા (૨) ઇધર<br>વિભાગ 'બ': (અ) ઉધર (બ) અંધેરા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંજવાળું તો અંધારું અને અહીં (ઇધર) તો ત્યાં (ઉધર). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શબ્દાર્થ જોડો:<br>વિભાગ 'અ': (૧) ચંચલ (૨) નગર<br>વિભાગ 'બ': (અ) શહેર (બ) અસ્થિર/તેજ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંખો બહુ 'ચંચળ' હોય છે એટલે કે સ્થિર રહેતી નથી. નગર એટલે મોટું શહેર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પહેલીના મુખ્ય શબ્દ જોડો:<br>વિભાગ 'અ': (૧) પાની કા બાપ (૨) સોને કી ચીજ<br>વિભાગ 'બ': (અ) પલંગ (બ) બાદલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાદળ (બાદલ) પાણી આપે એટલે તેનો બાપ કહેવાય અને સુવાની વસ્તુ એટલે પલંગ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "પહેલી અને સંકેત જોડો:<br>વિભાગ 'અ': (૧) ચાર પાંવ (૨) કાલા મુંહ<br>વિભાગ 'બ': (અ) માચીસ કી તીલી (બ) ચારપાઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) - (બ), (૨) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચારપાઈ (ખાટલા) ને ચાર પાયા હોય અને માચીસની સળીનું માથું કાળું હોય. (NJ Classes)</p></div>"
+    }
+  ]
+}
