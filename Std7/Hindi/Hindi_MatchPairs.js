@@ -263,3 +263,86 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "मालवजी फौजदार",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br><b>વિભાગ 'અ'</b><br>1. શિવાજી<br>2. માલવજી<br>3. તાનાજી<br><b>વિભાગ 'બ'</b><br>અ. સૂરવીર બાલક<br>બ. છત્રપતિ મહારાજ<br>ક. શિવાજીનો સેનાનાયક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-અ, 3-ક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) શિવાજી 'મહારાજ' હતા, માલવજી 'બાલક' હતો અને તાનાજી 'સેનાનાયક' હતા તેવું યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શબ્દાર્થ મુજબ યોગ્ય જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. કષ્ટ<br>2. કર્તવ્ય<br>3. મુગ્ધ<br><b>વિભાગ 'બ'</b><br>અ. ફરજ (Farz)<br>બ. દુઃખ (Dukh)<br>ક. મોહિત (Mohit)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-અ, 3-ક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) કષ્ટ એટલે પીડા (દુઃખ), કર્તવ્ય એટલે આપણી ફરજ અને કોઈને જોઈને આપણે 'મુગ્ધ' (મોહિત) થઈ જઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિરુદ્ધાર્થી શબ્દોના યોગ્ય જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. સ્વીકાર<br>2. દંડ<br>3. સત્ય<br><b>વિભાગ 'બ'</b><br>અ. પુરસ્કાર<br>બ. અસત્ય<br>ક. અસ્વીકાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) સ્વીકારમાં 'અ' લગાડવાથી વિરોધી બને, દંડનો વિરોધી હંમેશા ઈનામ (પુરસ્કાર) જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "રૂઢિપ્રયોગના અર્થ મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. પ્રાણો કી બાજી લગાના<br>2. મૌત કે મુઁહ મેં જાના<br>3. આંખે ખોલ દેના<br><b>વિભાગ 'બ'</b><br>અ. સચ્ચાઈ કા જ્ઞાન કરાના<br>બ. જાન કી પરવાહ ન કરના<br>ક. બહુત બડે ખતરે મેં પડના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-ક, 3-અ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'બાજી લગાના' એટલે રિસ્ક લેવું (જાનની પરવાહ ન કરવી) અને 'આંખ ખોલવી' એટલે ભ્રમ દૂર કરી સત્ય સમજાવવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પાત્ર અને તેમના ગુણના આધારે જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. માલવજી<br>2. તાનાજી<br>3. શિવાજી<br><b>વિભાગ 'બ'</b><br>અ. સ્વામીભક્તિ<br>બ. ક્ષમાશીલતા<br>ક. નિર્ભયતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) માલવજી નિડર (નિર્ભય) હતો, તાનાજી શિવાજી પ્રત્યે વફાદાર (સ્વામીભક્ત) હતા અને શિવાજીએ માફી આપી (ક્ષમાશીલ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સમાનાર્થી શબ્દોના યોગ્ય જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. જનની<br>2. સૈન્ય<br>3. વધ<br><b>વિભાગ 'બ'</b><br>અ. સેના<br>બ. હત્યા<br>ક. માતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'જનની' જન્મ આપે એટલે માતા, 'વધ' એટલે મારવું (હત્યા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "કોણ કોને કહે છે તે મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. 'તુમ્હારા નામ ક્યા હૈ?'<br>2. 'તુમ્હે ફાંસી કી સજા દી જાયેગી.'<br>3. 'યહ તુમ્હારે હી લિએ અચ્છા હૈ.'<br><b>વિભાગ 'બ'</b><br>અ. શિવાજી માલવજીને<br>બ. શિવાજી તાનાજીને<br>ક. શિવાજી માલવજીને (પ્રશ્ન રૂપે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) આ પાઠમાં મોટાભાગના સંવાદો શિવાજી દ્વારા બોલાયા છે, માત્ર સાંભળનાર પાત્ર બદલાય છે તે ધ્યાન રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શબ્દાર્થ - ભાગ 2 મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. પ્રસ્થાન<br>2. ધમકી<br>3. તત્પર<br><b>વિભાગ 'બ'</b><br>અ. રવાના હોના<br>બ. તૈયાર<br>ક. ડરાના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-અ, 2-ક, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'પ્રસ્થાન' એટલે જવું, 'તત્પર' એટલે રેડી (તૈયાર) રહેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિરુદ્ધાર્થી શબ્દો - ભાગ 2 મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. ભક્ત<br>2. મરણ<br>3. પાપ<br><b>વિભાગ 'બ'</b><br>અ. જીવન<br>બ. પુણ્ય<br>ક. દ્રોહી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) દેશભક્તનો વિરોધી દેશદ્રોહી થાય, મરણનો વિરોધી જીવન થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પાઠના ઘટનાક્રમ મુજબ પાત્ર અને સ્થળ જોડો:<br><b>વિભાગ 'અ'</b><br>1. શિવાજીનું શયનકક્ષ<br>2. માલવજીનું ઘર<br>3. યુદ્ધનું મેદાન<br><b>વિભાગ 'બ'</b><br>અ. શિવાજીની સેના<br>બ. હથિયાર સાથે બાલક<br>ક. વૃદ્ધ માતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-ક, 3-અ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) શયનકક્ષમાં માલવજી તલવાર સાથે હતો અને માલવજીના ઘરે તેની બીમાર માતા હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "શબ્દાર્થ - ભાગ 3 મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. અગાધ<br>2. નિર્ભય<br>3. હૃદય<br><b>વિભાગ 'બ'</b><br>અ. જિસમે ભય ન હો<br>બ. છાતી<br>ક. બહુત ગહરા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) નિ+ભય એટલે જેમાં ડર ન હોય તે, અગાધ એટલે ખુબ જ ઊંડું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિશેષણ અને સંજ્ઞાના જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. વીર<br>2. ગંભીર<br>3. અકેલી<br><b>વિભાગ 'બ'</b><br>અ. માતા<br>બ. બાલક<br>ક. સ્વર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-ક, 3-અ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પાઠમાં માલવજીને 'વીર' બાલક અને શિવાજીના અવાજને 'ગંભીર' સ્વર કહ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શબ્દાર્થ - ભાગ 4 મુજબ જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. ચેતાવની<br>2. આશ્રય<br>3. આદેશ<br><b>વિભાગ 'બ'</b><br>અ. આજ્ઞા<br>બ. સહારો<br>ક. સૂચના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-બ, 3-અ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) આદેશ એટલે ઓર્ડર (આજ્ઞા) અને આશ્રય એટલે આશરો (સહારો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સંવાદ પૂર્ણતા માટે જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. અપરાધ કી સજા...<br>2. સત્ય બોલને વાલે કો...<br>3. મુઝે ફાંસી સે...<br><b>વિભાગ 'બ'</b><br>અ. ડર નહીં લગતા<br>બ. મૃત્યુદંડ હૈ<br>ક. દંડ નહીં મિલના ચાહિયે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-બ, 2-ક, 3-અ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) અપરાધની સજા તો મોત જ હોય એટલે મૃત્યુદંડ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શબ્દસમૂહ માટે એક શબ્દના જોડકાં જોડો:<br><b>વિભાગ 'અ'</b><br>1. જો ભયભીત ન હો<br>2. જો સત્ય બોલતા હો<br>3. જિસને ઉપકાર કિયા હો<br><b>વિભાગ 'બ'</b><br>અ. સત્યવાદી<br>બ. ઉપકારી<br>ક. નિર્ભય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-ક, 2-અ, 3-બ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) શબ્દોની સંધિ છૂટી પાડો: સત્ય+વાદી, નિર+ભય, ઉપકાર+ઈ.</p></div>"
+    }
+  ]
+}
