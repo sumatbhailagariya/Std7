@@ -429,3 +429,86 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "मुस्कान के मोती",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે સાચી રીતે જોડો: <br> 1. મુસ્કાન --- (અ) સમય <br> 2. વક્ત --- (બ) હંસી <br> 3. દોસ્ત --- (ક) માલિક <br> 4. સાહબ --- (ડ) મિત્ર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) હંસી <br>2 - (અ) સમય <br>3 - (ડ) મિત્ર <br>4 - (ક) માલિક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મુસ્કાન' એટલે હાસ્ય અને 'વક્ત' એટલે ટાઈમ (સમય) - આ બે શબ્દો પાઠના પાયાના શબ્દો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય જોડકાં જોડો (શબ્દાર્થ): <br> 1. કિરાયેદાર --- (અ) ઘરમાલિક <br> 2. માલિક --- (બ) ભાડુઆત <br> 3. ચિત્રકાર --- (ક) હસવું <br> 4. હસના --- (ડ) ચિત્ર બનાવનાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) ભાડુઆત <br>2 - (અ) ઘરમાલિક <br>3 - (ડ) ચિત્ર બનાવનાર <br>4 - (ક) હસવું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કિરાયા' એટલે ભાડું, તો 'કિરાયેદાર' એટલે ભાડુઆત. માલિક અને કિરાયેદાર એકબીજાના વિરોધી પાત્રો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પાત્ર અને તેની ક્રિયાઓને જોડો: <br> 1. ચિંટુ --- (અ) નોકર પાસે લાઈટ કરાવવી <br> 2. પપ્પુ --- (બ) પિતાની ભૂલ પકડવી <br> 3. સાહબ --- (ક) ગાય ઘાસ ખાઈ ગઈ તેવું કહેવું <br> 4. ચિત્રકાર --- (ડ) કાગળ પર પેન્ટિંગ ન બનાવવું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) પિતાની ભૂલ પકડવી <br>2 - (ડ) કાગળ પર પેન્ટિંગ ન બનાવવું <br>3 - (અ) નોકર પાસે લાઈટ કરાવવી <br>4 - (ક) ગાય ઘાસ ખાઈ ગઈ તેવું કહેવું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટુચકાઓના મુખ્ય પાત્રો અને તેમની રમુજી વાતો યાદ રાખો, જેમ કે ચિત્રકાર અને ગાય વાળો કિસ્સો સૌથી ફેમસ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના જોડકાં જોડો: <br> 1. ગલત --- (અ) અંધેરા <br> 2. નયા --- (બ) સહી <br> 3. પ્રકાશ --- (ક) પુરાના <br> 4. મૂર્ખ --- (ડ) ચતુર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) સહી <br>2 - (ક) પુરાના <br>3 - (અ) અંધેરા <br>4 - (ડ) ચતુર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચું-ખોટું (સહી-ગલત) અને નવું-જૂનું (નયા-પુરાના) વિરોધીઓની જોડી હંમેશા યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ટુચકાઓના સંદર્ભમાં જોડો: <br> 1. રામુ --- (અ) સોનુ કા દોસ્ત <br> 2. શ્યામુ --- (બ) ઘરનું ભાડું માંગનાર <br> 3. કિરાયેદાર --- (ક) ઘોડાને ખવડાવનાર <br> 4. પિતાજી --- (ડ) પપ્પુના હોમવર્ક માં મદદ કરનાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (ક) ઘોડાને ખવડાવનાર <br>2 - (અ) સોનુ કા દોસ્ત <br>3 - (બ) ઘરનું ભાડું માંગનાર <br>4 - (ડ) પપ્પુના હોમવર્ક માં મદદ કરનાર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટુચકાઓમાં પાત્રોના સંબંધો યાદ રાખવાથી જોડકાં સેકન્ડોમાં સોલ્વ થઈ જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શબ્દ અને તેના અર્થ (ગુજરાતીમાં): <br> 1. સિર્ફ --- (અ) દીવાલ <br> 2. દીવાર --- (બ) માત્ર/ફક્ત <br> 3. ઝૂઠ --- (ક) હમેશા/કાયમ <br> 4. હમેશા --- (ડ) જૂઠું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) માત્ર/ફક્ત <br>2 - (અ) દીવાલ <br>3 - (ડ) જૂઠું <br>4 - (ક) હમેશા/કાયમ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દી શબ્દોને રોજીંદા જીવનમાં વાપરશો તો અર્થ જલ્દી યાદ રહેશે, જેમ કે 'સિર્ફ દો રૂપયે'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સંવાદ પૂર્ણ કરો: <br> 1. નોકર --- (અ) મેં દીપક જલાકર ક્યું લાઉં? <br> 2. ચિત્રકાર --- (બ) મુજે 200 રૂપયે દીજીયે <br> 3. માલિક --- (ક) ગાય ઘાસ ખાકર ચલી ગઈ <br> 4. લડકા --- (ડ) અભી તો અંધેરા હૈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (અ) મેં દીપક જલાકર ક્યું લાઉં? <br>2 - (ક) ગાય ઘાસ ખાકર ચલી ગઈ <br>3 - (બ) મુજે 200 રૂપયે દીજીયે <br>4 - (ડ) અભી તો અંધેરા હૈ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠમાં 'તાર્કિક રમુજ' છે. ચિત્રકાર અને નોકરના સંવાદો વારંવાર પૂછાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શબ્દોની જોડ બનાવો: <br> 1. ગાય --- (અ) પેન્ટિંગ <br> 2. પિતાજી --- (બ) હોમવર્ક <br> 3. નોકર --- (ક) ઘાસ <br> 4. ચિત્ર --- (ડ) માલિક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (ક) ઘાસ <br>2 - (બ) હોમવર્ક <br>3 - (ડ) માલિક <br>4 - (અ) પેન્ટિંગ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વસ્તુ અને તેની સાથે જોડાયેલ વ્યક્તિને જોડો (ગાય-ઘાસ, નોકર-માલિક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સમાનાર્થી શબ્દો જોડો: <br> 1. પુત્ર --- (અ) અંબિકા <br> 2. માતા --- (બ) બેટા <br> 3. રાત --- (ક) રાત્રિ <br> 4. સૂરજ --- (ડ) સૂર્ય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) બેટા <br>2 - (અ) અંબિકા <br>3 - (ક) રાત્રિ <br>4 - (ડ) સૂર્ય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યાકરણના પાયાના સમાનાર્થી શબ્દો ટુચકાઓમાં પણ છુપાયેલા હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ક્રિયાપદના જોડકાં જોડો: <br> 1. હસના --- (અ) સોના <br> 2. દેખના --- (બ) રોના <br> 3. જાગના --- (ક) છૂપના <br> 4. દિખના --- (ડ) અંધેરા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) રોના <br>2 - (ડ) અંધેરા (સંદર્ભમાં) <br>3 - (અ) સોના <br>4 - (ક) છૂપના</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિરોધી ક્રિયાઓ યાદ રાખો, જેમ કે હસવું-રડવું (હસના-રોના).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જોડકાં જોડો (ટૂચકાના અંત): <br> 1. ચિત્ર મેં ઘાસ કહાં હૈ? --- (અ) વહ તો ચલી ગઈ <br> 2. ગાય કહાં ગઈ? --- (બ) ગાય ખા ગઈ <br> 3. હોમવર્ક કિસને કિયા? --- (ક) મૂર્ખ નોકર <br> 4. લાઈટ જલાવો --- (ડ) પિતાજી ને",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) ગાય ખા ગઈ <br>2 - (અ) વહ તો ચલી ગઈ <br>3 - (ડ) પિતાજી ને <br>4 - (ક) મૂર્ખ નોકર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્રશ્ન-ઉત્તર' ની જોડી જે ટુચકામાં વપરાઈ હોય તેને યાદ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "હિન્દી-ગુજરાતી અનુવાદ જોડો: <br> 1. મૂર્ખ --- (અ) મિત્ર <br> 2. દોસ્ત --- (બ) અણસમજુ <br> 3. કલ --- (ક) ભાડું <br> 4. કિરાયા --- (ડ) ગઈકાલ/આવતીકાલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) અણસમજુ <br>2 - (અ) મિત્ર <br>3 - (ડ) ગઈકાલ/આવતીકાલ <br>4 - (ક) ભાડું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કિરાયા = ભાડું, આ આખા પાઠનો મુખ્ય કીવર્ડ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પાત્ર અને સંવાદ જોડો: <br> 1. બેટા --- (અ) દીવાર પર ખીલા ક્યોં ઠોકે? <br> 2. પિતા --- (બ) મેં પિતાજી કી મદદ કરતા હૂં <br> 3. પડોસી --- (ક) કલ આપ હી તો કહ રહે થે <br> 4. ચતુર લડકા --- (ડ) આજ નયા ઘર દેખને જાના હૈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (ક) કલ આપ હી તો કહ રહે થે <br>2 - (અ) દીવાર પર ખીલા ક્યોં ઠોકે? <br>3 - (ડ) આજ નયા ઘર દેખને જાના હૈ <br>4 - (બ) મેં પિતાજી કી મદદ કરતા હૂં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંવાદ કોણ બોલે છે તેના પર ધ્યાન આપશો તો જોડકાં સાચા જ પડશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "જોડકાં જોડો (સંખ્યાવાચક): <br> 1. સો --- (અ) 200 <br> 2. દો સો --- (બ) 100 <br> 3. પચીસ --- (ક) 50 <br> 4. પચાસ --- (ડ) 25",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) 100 <br>2 - (અ) 200 <br>3 - (ડ) 25 <br>4 - (ક) 50</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠમાં 'દો સો રૂપયે કિરાયા' નો ઉલ્લેખ છે, એટલે સંખ્યાવાચક શબ્દો પણ જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શબ્દો અને અર્થ જોડો: <br> 1. અજીબ --- (અ) ખરાબ <br> 2. બુરા --- (બ) વિચિત્ર <br> 3. શરારત --- (ક) નમૂનો <br> 4. નમૂના --- (ડ) મસ્તી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (બ) વિચિત્ર <br>2 - (અ) ખરાબ <br>3 - (ડ) મસ્તી <br>4 - (ક) નમૂનો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠના ટુચકાઓ 'અજીબ' (વિચિત્ર) પરિસ્થિતિઓ પર આધારિત છે.</p></div>"
+    }
+  ]
+}
