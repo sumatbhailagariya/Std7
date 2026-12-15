@@ -512,3 +512,86 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "समय सारिणी (સમય સારિણી)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>વિભાગ 'અ': (1) आगमन, (2) प्रस्थान, (3) आरक्षित<br>વિભાગ 'બ': (A) जाने का समय, (B) पहले से बुक किया हुआ, (C) आने का समय",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આ' ગમન એટલે 'આ'વવાનો સમય અને 'પ્ર'સ્થાન એટલે 'પ'યાણ (જવાનો) સમય. આ યાદ રાખશો તો ક્યારેય ભૂલ નહીં પડે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય જોડકાં બનાવો (સ્થળ અને સેવા):<br>વિભાગ 'અ': (1) बैंक, (2) डाकघर, (3) अस्पताल<br>વિભાગ 'બ': (A) उपचार, (B) चिट्ठी-पत्री, (C) मुद्रा का लेनदेन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - B, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બેંક = પૈસા (મુદ્રા), ડાક = ટપાલ (ચિઠ્ઠી). કી-વર્ડ્સ પકડી રાખવાના! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "રેલવે સમય સારિણી મુજબ સમયના જોડકાં જોડો:<br>વિભાગ 'અ': (1) 13:00, (2) 20:00, (3) 00:00<br>વિભાગ 'બ': (A) रात के 12 बजे, (B) दोपहर 1:00 बजे, (C) रात के 8:00 बजे",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 12 પછીનો આંકડો એટલે બપોરનો સમય (13-12=1) અને 00 એટલે રાતના 12! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "માપન એકમોને વસ્તુ સાથે જોડો:<br>વિભાગ 'અ': (1) लीटर, (2) किलोग्राम, (3) दर्जन<br>વિભાગ 'બ': (A) चीनी / दाल, (B) केले, (C) दूध / तेल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રવાહી હંમેશા 'લીટર' માં, વજનદાર વસ્તુ 'કિલો' માં અને કેળા 'ડઝન' માં મપાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "સાચો અર્થ શોધો (હિન્દી - ગુજરાતી):<br>વિભાગ 'અ': (1) विभाग, (2) सूचना, (3) सूची<br>વિભાગ 'બ': (A) માહિતી, (B) યાદી, (C) વિભાગ / શાખા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂચિ (List) એટલે યાદી અને સૂચના (Information) એટલે માહિતી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જાહેર સ્થળો અને તેમના કાર્યો જોડો:<br>વિભાગ 'અ': (1) पाठशाला, (2) न्यायालय, (3) बस स्टेशन<br>વિભાગ 'બ': (A) न्याय, (B) यात्रा, (C) शिक्षा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠશાળામાં 'પાઠ' (ભણવું), ન્યાયાલયમાં 'ન્યાય' અને બસ સ્ટેશન પર 'યાત્રા' માટે જવાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સમય ગાળાને હિન્દી શબ્દો સાથે જોડો:<br>વિભાગ 'અ': (1) प्रातः, (2) सायं, (3) मध्याह्न<br>વિભાગ 'બ': (A) शाम, (B) दोपहर, (C) सुबह",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાત:કાળ એટલે સવાર અને સંધ્યાકાળ (સાયં) એટલે સાંજ. મધ્ય એટલે વચ્ચેનો બપોરનો સમય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "દૂધની ડેરીના ઉત્પાદનો અને ભાવ (અંદાજિત) ના આધારે જોડો:<br>વિભાગ 'અ': (1) शक्ति दूध, (2) ताज़ा दूध, (3) गाय का दूध<br>વિભાગ 'બ': (A) 500 मिली - 26 रु., (B) 500 मिली - 22 रु., (C) 500 मिली - 20 रु.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ્યપુસ્તકની સારિણી મુજબ શક્તિ દૂધ મોંઘું (26), તાજું વચમાં (22) અને ગાયનું સસ્તું (20). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પરિવહન ના સાધનો અને તેમના રસ્તા જોડો:<br>વિભાગ 'અ': (1) रेलगाड़ी, (2) हवाई जहाज़, (3) बस<br>વિભાગ 'બ': (A) सड़क मार्ग, (B) पटरी, (C) हवाई मार्ग",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રેલ = પાટા (પટરી), હવાઈ = હવા અને બસ = રસ્તો (સડક). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "દૈનિક ક્રિયાઓ અને સમય જોડો (પાઠ મુજબ):<br>વિભાગ 'અ': (1) दाँत साफ करना, (2) स्कूल जाना, (3) गृहकार्य करना<br>વિભાગ 'બ': (A) 10:45 बजे, (B) 6:00 से 6:30 बजे, (C) 7:00 से 8:00 बजे",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સવારે વહેલા બ્રશ, પછી લેસન અને પછી નિશાળ. ક્રમ યાદ રાખો! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "શબ્દસમૂહ માટે એક શબ્દના જોડકાં:<br>વિભાગ 'અ': (1) समय दर्शाने वाली सूची, (2) स्थान जहाँ रेल रुकती है, (3) जहाँ से पत्र भेजे जाते हैं<br>વિભાગ 'બ': (A) डाकघर, (B) समय सारिणी, (C) रेलवे स्टेशन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે નામમાં કામ છુપાયેલું હોય તે જ સાચો જવાબ! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ટૂંકાક્ષરો ને પૂર્ણ નામ સાથે જોડો:<br>વિભાગ 'અ': (1) कि.मी., (2) प्र., (3) आ.<br>વિભાગ 'બ': (A) प्रस्थान, (B) किलोमीटर, (C) आगमन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટૂંકાક્ષરનો પહેલો અક્ષર જ પૂર્ણ નામનો પણ પહેલો અક્ષર હશે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "રેલવે સેવાઓને જોડો:<br>વિભાગ 'અ': (1) लोकल ट्रेन, (2) एक्सप्रेस, (3) पैसेंजर<br>વિભાગ 'બ': (A) लंबी दूरी के लिए, (B) छोटे स्टेशनों पर रुकने वाली, (C) शहर के पास की",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક્સપ્રેસ = ફાસ્ટ (લાંબી દૂરી), પેસેન્જર = ધીમી (દરેક સ્ટેશને ઉભી રહે). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ઘર વપરાશની વસ્તુઓ અને તેમની કિંમત (પુસ્તક મુજબ):<br>વિભાગ 'અ': (1) नहाने का साबुन, (2) मूंगफली तेल (1 ली.), (3) चायपत्ती (250 ग्रा.)<br>વિભાગ 'બ': (A) 110 रुपये, (B) 15 रुपये, (C) 70 रुपये",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તેલ સૌથી મોંઘું, ચા પત્તી તેનાથી ઓછી અને સાબુ સૌથી સસ્તો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "રવિવાર અને તેના કાર્યો જોડો:<br>વિભાગ 'અ': (1) रविवार, (2) सोमवार, (3) शनिवार<br>વિભાગ 'બ': (A) सप्ताह का अंतिम कार्यदिवस, (B) छुट्टी का दिन, (C) स्कूल का पहला दिन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રવિવાર = મોજ-મસ્તી (રજા), સોમવાર = ફરી કામ શરૂ! (NJ Classes)</p></div>"
+    }
+  ]
+}
