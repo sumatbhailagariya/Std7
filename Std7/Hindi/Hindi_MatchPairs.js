@@ -595,3 +595,111 @@ var Std7_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "અંદાજ અપના અપના (अंदाज़ अपना अपना)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>વિભાગ 'અ':<br>1. બુદ્ધિમાન બકરી<br>2. મૂર્ખ બકરી<br>વિભાગ 'બ':<br>A. એકબીજા સાથે લડી<br>B. નીચે બેસી ગઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બ' થી બુદ્ધિમાન અને 'બ' થી બેસી ગઈ - જે બેસી જાય એ રસ્તો આપે, જે લડે એ મૂર્ખ! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય રીતે જોડો:<br>વિભાગ 'અ':<br>1. તેલ કા વ્યાપારી<br>2. કસાઈ<br>વિભાગ 'બ':<br>A. ગાય કા માંસ બેચને વાલા<br>B. તેલ બેચને વાલા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યાપારી જે તેલ વેચે એ તેલવાળો અને કસાઈ શબ્દ 'માંસ' સાથે જોડાયેલો છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "શબ્દાર્થ મુજબ જોડો:<br>વિભાગ 'અ':<br>1. ઝઘડા<br>2. ન્યાય<br>વિભાગ 'બ':<br>A. ફેંસલા (ઇન્સાફ)<br>B. વિવાદ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઝ' થી ઝઘડા અને 'વ' થી વિવાદ (ઝ-વ ની જોડી), ન્યાય હંમેશા ફેંસલો કરે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "તર્ક અને પરિસ્થિતિ જોડો:<br>વિભાગ 'અ':<br>1. તેલિયોં કે સિક્કે<br>2. કસાઈ કે સિક્કે<br>વિભાગ 'બ':<br>A. સાફ-સુથરે સિક્કે<br>B. તેલ લગે હુએ સિક્કે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેના હાથમાં જે વસ્તુ હોય તે સિક્કા પર ચોંટે, તેલવાળા પાસે તેલવાળા જ સિક્કા હોય! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિરોધી શબ્દો જોડો:<br>વિભાગ 'અ':<br>1. બુદ્ધિમાન<br>2. ન્યાય<br>વિભાગ 'બ':<br>A. અન્યાય<br>B. મૂર્ખ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યાયમાં 'અ' લગાડો એટલે વિરોધી બની જાય, બુદ્ધિશાળીનું ઉલટું મૂર્ખ થાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "પહેલી (ઉખાણા) જોડો:<br>વિભાગ 'અ':<br>1. પર હૈ પર ઉડતી નહીં<br>2. પેર હૈ પર ચલતી નહીં<br>વિભાગ 'બ':<br>A. કુરસી / મેજ<br>B. પતંગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પતંગને પાંખો (પર) હોય પણ તે જાતે નથી ઉડતી, ટેબલ-ખુરશીને પાયા (પેર) હોય પણ ચાલી શકતા નથી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પાત્ર અને લાક્ષણિકતા જોડો:<br>વિભાગ 'અ':<br>1. શેઠ (વાર્તા મુજબ)<br>2. સેવક<br>વિભાગ 'બ':<br>A. સૂઝબૂઝ વાલા<br>B. ભોલા (સીધા-સાદા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - A, 2 - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિક હંમેશા ચતુર (સૂઝબૂઝ) હોય અને નોકર આજ્ઞાંકિત ભોળો હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિચારાત્મક પ્રશ્નો જોડો:<br>વિભાગ 'અ':<br>1. અંધેરી નગરી<br>2. અંદાજ અપના અપના<br>વિભાગ 'બ':<br>A. અપની સોચ કા તરીકા<br>B. અન્યાયી શાસન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અંદાજ' એટલે વિચારવાની પદ્ધતિ (Style) અને 'અંધેરી' એટલે જ્યાં કશું દેખાય નહીં તે અન્યાયી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શબ્દોના ગુજરાતી અર્થ જોડો:<br>વિભાગ 'અ':<br>1. પુલ<br>2. રાસ્તા<br>વિભાગ 'બ':<br>A. રસ્તો (માર્ગ)<br>B. સેતુ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુલ (Hindi) = સેતુ (Gujarati). રાસ્તા (Hindi) = રસ્તો (Gujarati). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ન્યાયની રીત જોડો:<br>વિભાગ 'અ':<br>1. સિક્કો કો પાની મેં ડાલા<br>2. ગવાહ બુલાના<br>વિભાગ 'બ':<br>A. સાક્ષી કી તપાસ<br>B. તેલ કી પહચાન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાણીમાં સિક્કા નાખવાથી તેલ ઉપર તરે, આનાથી ખબર પડે કે સિક્કા તેલીના છે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સંવાદ જોડો:<br>વિભાગ 'અ':<br>1. 'યહ મેરે સિક્કે હૈ'<br>2. 'નહીં, યહ મેરે હૈ'<br>વિભાગ 'બ':<br>A. કસાઈ કી જીદ<br>B. તેલી કા સચ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાર્તામાં બંને પોતાનો હક જમાવે છે પણ જીદ કસાઈની હોય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિશેષણ જોડો:<br>વિભાગ 'અ':<br>1. સંકરા (તંગ)<br>2. ચતુર<br>વિભાગ 'બ':<br>A. બાલક<br>B. રાસ્તા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસ્તો હંમેશા સાંકડો (સંકરા) હોય અને મનુષ્ય કે બાળક ચતુર હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ચિત્ર વાર્તાના આધારે જોડો:<br>વિભાગ 'અ':<br>1. પહેલી બકરી<br>2. દૂસરી બકરી<br>વિભાગ 'બ':<br>A. ઉપર સે ગુજર ગઈ<br>B. નીચે લેટ ગઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સહકારથી કામ લેવા માટે એકનું નીચે બેસવું જરૂરી છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "શબ્દ સમૂહ માટે એક શબ્દ:<br>વિભાગ 'અ':<br>1. જિસમેં અક્કલ હો<br>2. જિસમેં બુદ્ધિ ન હો<br>વિભાગ 'બ':<br>A. બેવકૂફ<br>B. અક્કલમંદ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અક્કલ + મંદ (વાળું) = અક્કલમંદ. બે (વગરનું) + વકૂફ = મૂર્ખ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "સમાનાર્થી શબ્દો જોડો:<br>વિભાગ 'અ':<br>1. રાસ્તા<br>2. હાર<br>વિભાગ 'બ':<br>A. પરાજય<br>B. માર્ગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાસ્તા એટલે માર્ગ અને રમતમાં જે હારે તેને પરાજય કહેવાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ન્યાયાધીશની તપાસ પદ્ધતિ:<br>વિભાગ 'અ':<br>1. સિક્કો કા તેલ<br>2. કસાઈ કા હાથ<br>વિભાગ 'બ':<br>A. ખૂન સે સના હુઆ<br>B. પાની પર તૈરના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તેલ હમેશા પાણી પર તરે, આ સાયન્સનો નિયમ ન્યાય અપાવે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "પાઠનો મુખ્ય ઉદ્દેશ્ય જોડો:<br>વિભાગ 'અ':<br>1. સમસ્યા<br>2. સમાધાન<br>વિભાગ 'બ':<br>A. સોચ-વિચાર (તર્ક)<br>B. ઉલઝન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમસ્યા એટલે ગૂંચવણ (ઉલઝન) અને સમાધાન માટે તર્ક (Logic) જોઈએ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "તર્ક સંગત જોડો:<br>વિભાગ 'અ':<br>1. નદી પર પુલ<br>2. તેલિયોં કી દુકાન<br>વિભાગ 'બ':<br>A. તેલ કી ગંધ<br>B. આવન-જાવન કા સાધન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુલ આવવા-જવા માટે હોય અને દુકાને જે વસ્તુ હોય તેની સુગંધ આવે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "પરિણામ જોડો:<br>વિભાગ 'અ':<br>1. મૂર્ખ બકરિયાં<br>2. સમજદાર બકરિયાં<br>વિભાગ 'બ':<br>A. સુરક્ષિત પાર ઉતરી ગઈ<br>B. નદી મેં ગિર ગઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે લડે એ પડે, જે સમજે એ તરે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "હિન્દી મુહાવરા/શબ્દ જોડો:<br>વિભાગ 'અ':<br>1. સૂઝ-બૂઝ<br>2. અંદાજ<br>વિભાગ 'બ':<br>A. તરીકા (Style)<br>B. સમજદારી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - B, 2 - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂઝ-બૂઝ એટલે બુદ્ધિ વાપરવી અને અંદાજ એટલે પોતાની રીત. (NJ Classes)</p></div>"
+    }
+  ]
+}
