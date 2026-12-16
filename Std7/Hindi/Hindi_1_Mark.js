@@ -131,3 +131,136 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "हम भी बनें महान",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નરેન્દ્રએ મેળામાંથી શું ખરીદ્યું હતું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નરેન્દ્રએ મેળામાંથી એક શિવલિંગ ખરીદ્યું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> મેળામાં ભક્તિભાવ -> શિવલિંગ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નરેન્દ્રએ ખરીદેલા શિવલિંગની કિંમત કેટલી હતી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નરેન્દ્રએ ખરીદેલા શિવલિંગની કિંમત બે આના હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> શિવલિંગ = 2 આના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બાળક કેમ રડી રહ્યો હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાળકનું ચવન્ની (પાવલી) ખોવાઈ ગઈ હતી, તેથી તે રડી રહ્યો હતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> પાવલી ખોવાઈ -> રડવાનું આવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નરેન્દ્રએ રડતા બાળકને શું આપ્યું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નરેન્દ્રએ રડતા બાળકને પોતાનું નવું ખરીદેલું શિવલિંગ આપી દીધું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> દયા + મદદ = પોતાનું શિવલિંગ અર્પણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નરેન્દ્રના મતે કઈ વસ્તુ સૌથી મોટી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નરેન્દ્રના મતે માનવતા (ઇન્સાનિયત) એ કોઈપણ વસ્તુ કરતાં મોટી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> માનવતા > શિવલિંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "નરેન્દ્ર મોટા થઈને કયા નામે પ્રસિદ્ધ થયા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નરેન્દ્ર મોટા થઈને 'સ્વામી વિવેકાનંદ' નામે પ્રસિદ્ધ થયા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> નરેન્દ્ર = સ્વામી વિવેકાનંદ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સ્વયંસેવક ક્યાં ઊભો હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વયંસેવક સભાના મુખ્ય દ્વાર પર ઊભો હતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ગેટ પર ચેકિંગ -> મુખ્ય દ્વાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સ્વયંસેવકને કયું કામ સોંપવામાં આવ્યું હતું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વયંસેવકને અતિથિઓના નિમંત્રણ પત્ર જોઈને તેમને યોગ્ય સ્થાને બેસાડવાનું કામ સોંપાયું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ચેક પત્ર -> બેસાડો પત્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "મુખ્ય અતિથિ તરીકે કોણ આવ્યું હતું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મુખ્ય અતિથિ તરીકે ન્યાયમૂર્તિ મહાદેવ ગોવિંદ રાનડે આવ્યા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ગેસ્ટ = રાનડે સાહેબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સ્વયંસેવકે રાનડેને કેમ રોક્યા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રાનડે પાસે નિમંત્રણ પત્ર ન હોવાથી સ્વયંસેવકે તેમને રોક્યા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> નો કાર્ડ -> નો એન્ટ્રી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સ્વયંસેવકનું નામ શું હતું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે સ્વયંસેવકનું નામ ગોપાલકૃષ્ણ ગોખલે હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> કર્તવ્યનિષ્ઠ બાળક = ગોખલે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ગોપાલકૃષ્ણ ગોખલે આગળ જઈને શું બન્યા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગોપાલકૃષ્ણ ગોખલે આગળ જઈને મહાત્મા ગાંધીના રાજકીય ગુરુ બન્યા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ગોખલે -> ગાંધીજીના ગુરુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ક્રિકેટ ટીમ ક્યાં રોકાઈ હતી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંડર-14 ક્રિકેટ ટીમ અમદાવાદમાં એક ફાઇવ સ્ટાર હોટલમાં રોકાઈ હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> અમદાવાદ + 5 સ્ટાર હોટલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સવારના નાસ્તા માટે કોણ હાજર નહોતું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સવારના નાસ્તા માટે ટીમનો કેપ્ટન (સચિન) હાજર નહોતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> નાસ્તો મિસ -> કેપ્ટન ગાયબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "કેપ્ટન પોતાના રૂમમાં શું કરી રહ્યો હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેપ્ટન પોતાના રૂમમાં એકલો જ બેટિંગનો અભ્યાસ કરી રહ્યો હતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> રૂમમાં પણ પ્રેક્ટિસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સફળતાનું રહસ્ય શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકાગ્રતા, અવિરત અભ્યાસ, કઠોર પરિશ્રમ અને લગન એ જ સફળતાનું રહસ્ય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> મહેનત + લગન = સફળતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ક્રિકેટ જગતમાં કયો ખેલાડી વિક્રમો સ્થાપવા માટે જાણીતો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્રિકેટ જગતમાં સચિન તેંડુલકર દુનિયાના અનેક વિક્રમો સ્થાપવા માટે જાણીતો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> રેકોર્ડ બ્રેકર = સચિન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "હજરત અલી કોના દરબારમાં કામ કરતા હતા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હજરત અલી રાજ્યના ખજાનાની તપાસનું કામ કરતા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ખજાનાના રક્ષક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "હજરત અલીએ દીવો કેમ ઓલવી નાખ્યો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કારણ કે રાજ્યનું કામ પૂરું થઈ ગયું હતું અને હવે તેમને પોતાનું અંગત કામ કરવાનું હતું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સરકારી કામ પૂરું -> સરકારી દીવો બંધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "હજરત અલીએ પોતાનું કામ કરવા માટે કયો દીવો સળગાવ્યો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હજરત અલીએ પોતાનું કામ કરવા માટે પોતાની અંગત માલિકીનો દીવો સળગાવ્યો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> પર્સનલ કામ -> પર્સનલ દીવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "હજરત અલીના મતે કઈ વાત ચોરી અને હરામખોરી ગણાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રાજ્યની વસ્તુનો પોતાના અંગત ઉપયોગ માટે વાપરવી તે ચોરી અને હરામખોરી ગણાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સરકારી ચીજ + પર્સનલ વપરાશ = હરામખોરી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "આ પ્રકરણમાં 'નિયમ સબકે લિએ એક હૈ' એ પ્રસંગ કોના જીવનનો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પ્રસંગ ગોપાલકૃષ્ણ ગોખલેના જીવનનો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> નિયમપાલન = ગોખલે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "સ્વામી વિવેકાનંદે બાળકને બચાવવા માટે કોની પરવા ન કરી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વામી વિવેકાનંદે બાળકને બચાવવા માટે પોતાના જીવની અને નવી વસ્તુની પરવા ન કરી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> પરોપકાર > સ્વાર્થ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "લોકો નરેન્દ્રને શું સમજાવતા હતા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લોકો નરેન્દ્રને સમજાવતા હતા કે તારું કિંમતી શિવલિંગ તૂટી ગયું અને તારા પૈસા વ્યર્થ ગયા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> લોકોની નજર વસ્તુ પર, નરેન્દ્રની નજર માનવતા પર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "આ પ્રકરણના આધારે મહાનતાના પાયામાં શું હોવું જોઈએ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મહાનતાના પાયામાં કર્તવ્યપાલન, પ્રામાણિકતા અને માનવતા હોવી જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> કર્તવ્ય + સચ્ચાઈ = મહાનતા.</p></div>"
+    }
+  ]
+}
