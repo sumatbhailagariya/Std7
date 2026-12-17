@@ -447,3 +447,111 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "कथनी और करनी",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ईश्वर ने मनुष्य को अन्य प्राणियों से किस प्रकार श्रेष्ठ बनाया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ईश्वर ने मनुष्य को सोचने-समझने के लिए बुद्धि और व्यक्त करने के लिए वाणी देकर अन्य प्राणियों से श्रेष्ठ बनाया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બુદ્ધિ + વાણી = મનુષ્ય શ્રેષ્ઠ'. આ સૂત્ર યાદ રાખશો એટલે જવાબ તરત આવડી જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "पार्क में तख्ती पर क्या लिखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पार्क में तख्ती पर लिखा था - 'फूल तोड़ना मना है' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તખ્તી = મનાઈ'. પાર્કમાં હંમેશા ફૂલ તોડવાની જ મનાઈ હોય તે યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "सज्जन ने पार्क में तख्ती क्यों लगाई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सज्जन ने पार्क में तख्ती इसलिए लगाई थी ताकि लोग फूल न तोड़ें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તખ્તી હંમેશા 'સૂચના' આપવા માટે હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "सुबह-सुबह सज्जन को फूल तोड़ते देखकर लोगों ने क्या सोचा होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लोगों ने सोचा होगा कि इस व्यक्ति की कथनी और करनी में अंतर है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કથની' (બોલવું) અને 'કરની' (કરવું) વચ્ચેનો વિરોધ એટલે પાઠનો મુખ્ય સાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "बस में क्या निर्देश लिखा होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बस में लिखा होता है - 'धूम्रपान करना वर्जित है' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બસ અને ટ્રેનમાં હંમેશા 'સ્મોકિંગ' (ધૂમ્રપાન) ની જ મનાઈ હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "कंडक्टर ने यात्री को क्या करने से रोका?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कंडक्टर ने यात्री को बीड़ी पीने से रोका।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુસાફર = બીડી પીવી, કંડક્ટર = રોકવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "यात्री को मना करने के बाद कंडक्टर ने स्वयं क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कंडक्टर ने ड्राइवर के केबिन में जाकर स्वयं सिगरेट जला ली और पीने लगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કંડક્ટરે બીજાને રોક્યા પણ પોતે નિયમ તોડ્યો (Self Contradiction).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "दुकानदार ने अपने बेटे को क्या कहकर अंदर भेज दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दुकानदार ने अपने बेटे से कहा कि तुम अंदर जाओ और जब कोई पूछे तो कह देना पिताजी घर पर नहीं हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જૂઠું બોલાવવાની ટ્રેનિંગ એટલે આ કિસ્સો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "किराया मांगने आए व्यक्ति को बच्चे ने क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बच्चे ने कहा - 'पिताजी ने कहा है कि वे घर पर नहीं हैं' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકની માસૂમિયત અને પિતાનું જૂઠાણું એક જ વાક્યમાં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "बिजली का बिल जमा करने के लिए दादाजी के साथ कौन गया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बिजली का बिल जमा करने के लिए दादाजी के साथ उनका आठ वर्षीय पोता 'कानु' गया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાત્રનું નામ યાદ રાખો: 'દાદા + કાનુ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "दादाजी ने बिल जमा करने के लिए कौन-सा शॉर्टकट अपनाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दादाजी ने कतार में खड़े होने के बजाय अपने परिचित कर्मचारी को सीधे बिल और पैसे थमा दिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પરિચિતનો ફાયદો' એટલે જ કથની અને કરનીમાં અંતર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "पोते ने दादाजी से क्या कहा जब वे सीधे बिल जमा करने गए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पोते ने कहा - 'दादाजी, लाइन में लगिये ना' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળક હંમેશા તે જ બોલે છે જે તેને શીખવવામાં આવ્યું હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "समाज में सम्मान किसे नहीं मिलता?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जिनकी कथनी और करनी में अंतर होता है, उन्हें समाज में सम्मान नहीं मिलता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અંતર = અપમાન, સમાનતા = સન્માન'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "आदर्शों की बातें करने वाले लोग क्या करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> आदर्शों की बातें करने वाले लोग अक्सर स्वयं उन पर अमल नहीं करते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાતો મોટી અને કામ ખોટા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "जग में हँसी के पात्र कौन बनते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जिनकी कथनी और करनी एक समान नहीं होती, वे जग में हँसी के पात्र बनते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેખાવ અલગ અને વાસ્તવિકતા અલગ એટલે લોકો હસે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "फूलों के पौधे लगाने वाले सज्जन ने पूजा के लिए फूल कब तोड़े?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सज्जन ने सुबह-सुबह जल्दी उठकर पूजा के लिए फूल तोड़े।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સવારે વહેલા કોઈ જોશે નહીં એ વિચારે ફૂલ તોડ્યા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "मकान मालिक और किरायेदार के प्रसंग में कौन झूठ बोल रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> किरायेदार (बच्चे का पिता) झूठ बोल रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાડું ન આપવું પડે એટલે છુપાવાની કોશિશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कंडक्टर ने यात्री की बीड़ी खिड़की से बाहर क्यों फेंकवा दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> क्योंकि बस में धूम्रपान करना वर्जित था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાયદો બધા માટે સમાન હોવો જોઈએ, જે કંડક્ટરે ન પાળ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "इस पाठ का मुख्य उद्देश्य क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ का मुख्य उद्देश्य लोगों को उनकी कथनी और करनी में समानता रखने की प्रेरणा देना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જેવું બોલો, તેવું કરો' - આ પાઠનો બોધ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "सज्जन ने फूल तोड़ने का क्या बहाना बनाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सज्जन ने बहाना बनाया कि वे 'पूजा के लिए' फूल तोड़ रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પૂજા' ના નામે નિયમ તોડવાની કોશિશ.</p></div>"
+    }
+  ]
+}
