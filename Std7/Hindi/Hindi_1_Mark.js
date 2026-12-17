@@ -264,3 +264,186 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "कुत्ते की वफ़ादारी",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'कुत्ते की वफ़ादारी' कहानी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'कुत्ते की वफ़ादारी' कहानी के लेखक लल्लूभाई रबारी हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'લ' થી લેખક અને 'લ' થી લલ્લુભાઈ યાદ રાખવું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "पुराने ज़माने में व्यापार का सामान लाने-ले जाने का काम कौन करते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पुराने ज़माने में व्यापार का सामान लाने-ले जाने का काम बंजारे करते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંજારે એટલે કે જે 'બંજ' (વેપાર) કરે તે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लाखा बंजारा कहाँ का रहनेवाला था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा बंजारा उत्तर गुजरात के राधनपुर का रहनेवाला था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉત્તર ગુજરાતનું 'રાધનપુર' લાખાનું ઘર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बंजारे को 'लाखा' क्यों कहते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बंजारे का व्यापार लाखों का था, इसलिए लोग उसे 'लाखा' कहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાખોનો વેપાર = લાખા બણઝારા. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "लाखा बंजारा सामान ढोने के लिए किन प्राणियों का उपयोग करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा बंजारा सामान ढोने के लिए ऊँटों का उपयोग करता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રણનું જહાજ ઊંટ, બણઝારાનો સંગાથ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "लाखा बंजारा सेठ के पास क्यों गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> व्यापार में मार खा जाने के कारण रुपयों की ज़रूरत पड़ने पर लाखा सेठ के पास गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુશ્કેલીમાં મદદગાર એટલે રાધનપુરના શેઠ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "सेठ ने लाखा से ज़मानत के रूप में क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सेठ ने लाखा से ज़मानत के रूप में उसका वफ़ादार कुत्ता माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગીરો રાખવા માટે વફાદાર કુતરો પસંદ કર્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "लाखा बंजारा कुत्ते को सेठ के पास गिरवी रखकर दुखी क्यों हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा अपने कुत्ते से बहुत प्यार करता था, इसलिए उसे गिरवी रखकर वह दुखी हुआ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રેમ અને મજબૂરી વચ્ચે લાખાનું દુઃખ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "एक रात सेठ के यहाँ क्या हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> एक रात सेठ के यहाँ चोरों ने डाका डाला।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાત્રિના અંધારામાં ચોરોનો હુમલો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "चोरों का पीछा किसने किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चोरों का पीछा सेठ के वफ़ादार कुत्ते ने किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વફાદારી નિભાવવા કુતરો પાછળ પડ્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "चोरों ने चोरी का माल-सामान कहाँ छिपाया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चोरों ने चोरी का माल-सामાન जंगल में ज़मीन खोदकर गाड़ दिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જંગલમાં ખાડો ખોદીને માલ છુપાવ્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "कुत्ते ने सेठ को माल-सामान मिलने का संकेत कैसे दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ते ने सेठ की धोती पकड़कर खींचते हुए और भौंककर माल मिलने का संकेत दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધોતી ખેંચીને માર્ગ બતાવ્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सेठ ने कुत्ते को क्यों मुक्त कर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ते ने चोरी हुआ सारा माल वापस दिलवा दिया था, उसकी वफ़ादारी से खुश होकर सेठ ने उसे मुक्त कर दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વફાદારીનું ઇનામ એટલે આઝાદી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "सेठ ने कुत्ते के गले में क्या बाँधा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सेठ ने कुत्ते के गले में एक चिट्ठी (पत्र) बाँधी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિઠ્ઠી એટલે આઝાદીનો પુરાવો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "सामने से कुत्ते को आते देख लाखा ने क्या सोचा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा ने सोचा कि कुत्ते ने उसकी ज़बान काट ली है और वह भागकर आ गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગેરસમજણનો પહેલો વિચાર - 'વફાદારી તૂટી'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "लाखा ने क्रोध में आकर क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा ने क्रोध में आकर कुत्ते के माथे पर लाठी का ज़ोरदार प्रहार किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રોધમાં હોશ ગુમાવી લાઠી ચલાવી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "कुत्ते की मृत्यु कैसे हुई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा की लाठी के प्रहार से कुत्ता बेदम होकर गिर पड़ा और मर गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માથાનો ઘા એટલે પ્રાણઘાતક ઈજા. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "लाखा क्यों फूट-फूटकर रोने लगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ते के गले में बँधी चिट्ठी पढ़कर और अपनी गलती का अहसास होने पर लाखा फूट-फूटकर रोने लगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોડેથી થયેલો પસ્તાવો અને ચિઠ્ઠીનું સત્ય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "लाखा ने कुत्ते की याद में क्या बनवाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा ने कुत्ते की याद में एक सुंदर समाधि बनवाई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વફાદારીનું સ્મારક એટલે સમાધિ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "कुत्ते की समाधि कहाँ स्थित है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ते की समाधि पाटन ज़िले के राधनपुर के तालाब के किनारे स्थित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાટણ - રાધનપુર - તળાવનો કિનારો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'नेक' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'नेक' शब्द का अर्थ है - ईमानदार या भला।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનું દિલ સાફ તે 'નેક'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "'सूद' शब्द का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'सूद' शब्द का अर्थ है - ब्याज (Interest)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રૂપિયા પર મળતું વધારાનું વળતર એટલે વ્યાજ (સૂદ). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "सेठ ने चिट्ठी में क्या लिखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सेठ ने लिखा था कि कुत्ते ने सूद समेत सारे रुपये लौटा दिए हैं, क्योंकि उसने चोरी का माल वापस दिला दिया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વફાદારી = દેવાની ચુકવણી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "लाखा बंजारा क्या माल लेकर गाँव में आता-जाता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा बंजारा मिश्री, गुड़, मसाले आदि माल लेकर आता-जाता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠી વસ્તુઓ અને મસાલાનો વેપારી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "इस कहानी से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस कहानी से सीख मिलती है कि कोई भी काम जल्दबाजी में या बिना सोचे-समझे नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉતાવળે આંબા ન પાકે, ઉતાવળમાં પસ્તાવો જ મળે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "कुत्ता रात को पड़ाव की रखवाली कैसे करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अगर कोई चोर-लुटेरा पड़ाव की तरफ आता दिखाई देता था, तो कुत्ता भौंक-भौंककर उन्हें भगा देता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભસીને ભગાડવું એટલે ચોકીદારી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "लाखा ने सेठ से रुपये कितने समय के लिए माँगे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा ने एक साल की अवधि के लिए सेठ से रुपये माँगे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વચન આપ્યું - એક વર્ષમાં દેવું પૂરું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "सेठ ने कुत्ते को क्यों थपथपाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चोरी गया माल वापस मिल जाने के कारण सेठ ने खुशी में कुत्ते की पीठ थपथपाई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શાબાશી એટલે 'પીઠ થપથપાવવી'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "'बेदम' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'बेदम' शब्द का अर्थ है - बिना दम के या प्राणहीन (मर जाना)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે + દમ = જેમાં હવે જીવ નથી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "लाखा को अपनी किस भूल पर पश्चाताप हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बिना सोचे-समझे वफ़ादार कुत्ते को मारने की भूल पर लाखा को पश्चाताप हुआ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વગર વિચારે કરેલું કામ પસ્તાવો લાવે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "'जमानत' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'जमानत' का अर्थ है - किसी चीज़ या व्यक्ति को गिरवी रखना या गारंटी देना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખાતરી માટે આપેલો પુરાવો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "कुत्ते ने सेठ के घर की रखवाली कैसे की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कुत्ते ने अपनी तेज़ सुनने की शक्ति और भौंकने की आदत से चोरों को भगाकर सेठ के घर की रखवाली की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુતરો એટલે ઘરનો સાચો ચોકીદાર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "पड़व का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> यात्रा के दौरान बीच में रुकने का स्थान जहाँ बंजारे अपना सामान और डेरा डालते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વણઝારાનો આરામનો અડ્ડો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "लाखा ने समाधि कहाँ बनवाई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा ने समाधि राधनपुर के तालाब के किनारे बनवाई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાધનપુર + તળાવ + સ્મારક. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "लाखा के कुत्ते की सबसे बड़ी विशेषता क्या थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लाखा के कुत्ते की सबसे बड़ी विशेषता उसकी अद्भुत वफ़ादारी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુતરો અને વફાદારી એક સિક્કાની બે બાજુ. (NJ Classes)</p></div>"
+    }
+  ]
+}
