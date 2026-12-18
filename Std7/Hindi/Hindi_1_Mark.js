@@ -1270,3 +1270,111 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "अंदाज अपना-अपना (અંદાજ અપના-અપના)",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'अंदाज अपना-अपना' किस प्रकार का पाठ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'अंदाज अपना-अपना' एक तार्किक और दिमागी कसरत वाला (दिमागी दौड़) पाठ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંદાજ એટલે વિચારવાની રીત, આ પાઠ વિચારોની કસરત કરાવે છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "इस पाठ का मुख्य उद्देश्य क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ का मुख्य उद्देश्य विद्यार्थियों की तार्किक शक्ति (Logical Power) और निर्णय लेने की क्षमता का विकास करना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુખ્ય ઉદ્દેશ્ય = વિચારશક્તિમાં વધારો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "पाठ में दिए गए 'दिमागी दौड़' विभाग का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'दिमागी दौड़' का अर्थ है किसी समस्या या पहेली को सुलझाने के लिए बुद्धि का तीव्रता से उपयोग करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દિમાગી દૌડ = મગજ કસવાની પ્રવૃત્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "'दूध का दूध और पानी का पानी' मुहावरे का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस मुहावरे का अर्थ है - 'उचित न्याय करना' या 'सच्चाई का पता लगाना' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ અને પાણી અલગ કરવું એટલે કે સાચું અને ખોટું અલગ કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "अगर किसी समस्या का समाधान न मिले, तो हमें क्या करना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हमें शांत मन से अलग-अलग नजरियों से सोचना चाहिए और अपना तर्क लगाना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શાંત મન + અલગ વિચાર = પાક્કું સોલ્યુશન!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "भावेशभाई की दुकान में पेंसिल की कीमत 5 रुपये थी, फिर उन्होंने 10 रुपये क्यों लिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> क्योंकि खरीदार ने दो पेंसिलें खरीदी होंगी या पेंसिल के साथ कोई अन्य वस्तु भी ली होगी (पाठ के तर्क अनुसार)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જવાબ હંમેશા સંખ્યા અને વસ્તુના જથ્થા પર નિર્ભર હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "पहेलियों को सुलझाने से हमें क्या लाभ होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पहेलियों को सुलझाने से हमारी सोचने की कल्पना शक्ति और एकाग्रता बढ़ती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પઝલ્સ = મગજનું જીમ (Exercise)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "क्या हर व्यक्ति का सोचने का 'अंदाज' एक जैसा होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नहीं, हर व्यक्ति की परिस्थिति, ज्ञान और बुद्धि के अनुसार सोचने का अंदाज अलग-अलग होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યક્તિ અલગ, તો વિચાર પણ અલગ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "तर्कपूर्ण बात का क्या महत्व है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तर्कपूर्ण बात से सत्य को साबित करना आसान हो जाता है और लोग आपकी बात पर विश्वास करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિધાઉટ લોજિક વાત નકામી, વિથ લોજિક વાત દમદાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "चोर को पकड़ने के लिए बीरबल ने किस गुण का उपयोग किया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चोर को पकड़ने के लिए बीरबल ने अपनी चतुराई और मनोवैज्ञानिक तर्क (Psychological logic) का उपयोग किया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીરબલ એટલે 'બુદ્ધિનો બાદશાહ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "'अंदाज अपना-अपना' पाठ में किस पर ज्यादा जोर दिया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ में रटने के बजाय स्वयं सोचकर उत्तर देने पर जोर दिया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નો ગોખણપટ્ટી, ઓન્લી સમઝણપટ્ટી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "पाठ में 'सोचिए और बताइए' का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इसका अर्थ है कि दी गई घटना पर अपने निजी विचार और तर्क प्रस्तुत करें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તમારી પોતાની રીતે વિચારીને જવાબ આપો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "बुद्धि का सही उपयोग कब माना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जब हम किसी समस्या का सरल और तर्कसंगत हल निकाल लेते हैं, तब बुद्धि का सही उपयोग माना जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુશ્કેલીમાં જે રસ્તો કાઢે તે જ બુદ્ધિશાળી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'हाथ पाँव फूलना' मुहावरे का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस मुहावरे का अर्थ है - 'बहुत डर जाना' या 'घबरा जाना' ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથ-પગ ફૂલી જવા એટલે ગભરાઈ જવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "घटनाओं का विश्लेषण करने के लिए क्या आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> घटनाओं का विश्लेषण करने के लिए सूक्ष्म निरीक्षण (Observation) और तर्कशक्ति आवश्यक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જીણવટભર્યું નિરીક્ષણ = પરફેક્ટ વિશ્લેષણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "इस पाठ के माध्यम से लेखक बच्चों में क्या जगाना चाहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लेखक बच्चों में जिज्ञासा, तर्क और मौलिक चिंतन (Original thinking) की भावना जगाना चाहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવી વસ્તુ જાણવાની ઈચ્છા એટલે જ જિજ્ઞાસા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "क्या हर सवाल का केवल एक ही सही जवाब होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नहीं, तार्किक प्रश्नों में व्यक्ति के सोचने के तरीके के आधार पर अलग-अलग उत्तर हो सकते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંદાજ પોતાનો તો જવાબ પણ પોતાનો હોઈ શકે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'अंदाज अपना-अपना' पाठ में विद्यार्थी को क्या बनने की प्रेरणा मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> विद्यार्थी को बुद्धिमान, जागरूक और हाजिरजवाब (Witty) बनने की प्रेरणा मिलती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાજરજવાબી એટલે તરત ઉત્તર આપવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "किसी व्यक्ति की चतुराई किसमें झलकती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> व्यक्ति की चतुराई उसके बोलने के ढंग और समस्याओं को सुलझाने के तरीके में झलकती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામ કરવાની રીત જ તમારી હોશિયારી બતાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "तर्क के आधार पर उत्तर देना क्यों जरूरी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> क्योंकि बिना तर्क के दी गई बात का कोई ठोस आधार नहीं होता और वह अविश्वसनीय लगती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લોજિક હોય તો જ વાતમાં વજન પડે!</p></div>"
+    }
+  ]
+}
