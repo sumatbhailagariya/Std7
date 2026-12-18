@@ -954,3 +954,161 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "मुस्कान के बिंदु",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'मुस्कान के बिंदु' पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'मुस्कान के बिंदु' पाठ का साहित्य प्रकार 'चुटकुले' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુસ્કાન એટલે હસવું અને હસવા માટે 'ચુટકુલે' (જોક્સ) જ હોય. </p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "जीवन में हास्य का क्या महत्त्व है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हास्य जीवन के दुःख को भगाकर स्वास्थ्य और आनंद देता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાસ્ય = દુઃખની રજા + સ્વાસ્થ્યની મજા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "चिंटू ने राजू को पत्र क्यों नहीं लिखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चिंटू ने पत्र नहीं लिखा क्योंकि उसे राजू का पता मालूम नहीं था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પતા' (એડ્રેસ) વગર પત્ર પહોંચી શકે નહીં, એ જ લોજિક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "पिंटू ने चिंटू को राजू का पता पूछने के लिए क्या सलाह दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पिंटू ने कहा कि राजू को पत्र लिखकर उसका पता पूछ लो।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એડ્રેસ જાણવા માટે એડ્રેસ વગરનો પત્ર લખવાની સલાહ આપવી એ જ આ ચુટકુલાનું હાસ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "किराएदार ने मालिक से घर के बारे में क्या शिकायत की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> किराएदार ने कहा कि इस घर में बहुत चूहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કિરાયેદાર (ભાડુઆત) vs માલિકની વાતમાં મુખ્ય પાત્ર 'ચૂહે' (ઉંદર) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "मालिक ने किराएदार को चूहों के बारे में क्या उत्तर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मालिक ने कहा कि चूहे हैं तो क्या हुआ, वे किराया तो नहीं माँगते ना!</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિક માટે 'કિરાયા' (ભાડું) સૌથી મહત્વનું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "डॉक्टर ने मरीज से क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> डॉक्टर ने मरीज से कहा कि अब घबराने की कोई बात नहीं, तुम्हारा ऑपरेशन सफल रहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડોક્ટર હંમેશા ઓપરેશન સફળ થયાનું આશ્વાસન આપે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मरीज ने डॉक्टर को अपनी चिंता का क्या कारण बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मरीज ने कहा कि वह तो ठीक है, पर आपने जो मेरा पेट सिया है, उसमें आपकी कैंची रह गई है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કૈંચી' (કાતર) પેટમાં રહી જવી એ જ મોટું હાસ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "साहब ने नौकर से क्या लाने को कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> साहब ने नौकर से पानी लाने को कहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાહેબ-નોકરના સંવાદમાં 'પાણી' લાવવાની વાત મુખ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "नौकर ने पानी लाने में देरी क्यों की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नौकर ने कहा कि वह पानी को धो रहा था ताकि साफ़ हो जाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાણીને ધોવું (વોશ કરવું) એ મૂર્ખામીભર્યું હાસ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "सोनू ने शिक्षक से पेंसिल के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सोनू ने कहा कि मेरी पेंसिल खो गई है, क्या आप मुझे आपकी पेंसिल देंगे?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સોનુ અને શિક્ષક વચ્ચે પેન્સિલ માંગવાની વાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "शिक्षक ने सोनू को पेंसिल देने के बाद क्या शर्त रखी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शिक्षक ने कहा कि इसे चबाना मत।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચબાના' (ચાવવું) શબ્દ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सोनू ने शिक्षक की शर्त पर क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सोनू ने कहा कि ठीक है, पर क्या आप मुझे थोड़ा नमक देंगे?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેન્સિલ ચાવવા માટે 'નમક' (મીઠું) માંગવું એ જોક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ग्राहक ने दुकानदार से क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ग्राहक ने दुकानदार से हाथी का दाँत माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગ્રાહક અને હાથીના દાંતની વાત યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "दुकानदार ने ग्राहक को हाथी का दाँत न होने पर क्या विकल्प दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दुकानदार ने कहा कि हाथी का दाँत तो नहीं है, पर कुत्ते का दाँत चलेगा?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથીના બદલે કૂતરાના દાંતની ઓફર હાસ્યાસ્પદ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "पिता ने बेटे से परीक्षा के परिणाम के बारे में क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पिता ने पूछा, 'बेटा, तुम्हारा रिज़ल्ट क्या रहा?'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિતા-પુત્રના સંવાદમાં હંમેશા 'રિઝલ્ટ' ની વાત આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "बेटे ने पिता को परीक्षा फल के बारे में क्या उत्तर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बेटे ने कहा कि हेडमास्टर का बेटा फेल हो गया और डॉक्टर का बेटा भी फेल हो गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુત્ર પોતાનું રિઝલ્ટ છુપાવવા બીજાના નામ લે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "पिता ने फिर से अपना सवाल दोहराते हुए क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पिता ने पूछा, 'अरे, मैं तुम्हारा रिज़ल्ट पूछ रहा हूँ।'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિતાને માત્ર પોતાના પુત્રના માર્કસમાં રસ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "अंत में बेटे ने अपने फेल होने को किस प्रकार बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बेटे ने कहा कि क्या मैं उनसे अलग हो सकता हूँ? मैं भी फेल हो गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સબ કે સાથ' ફેલ થવાની વાતમાં હાસ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "मुस्कान हमारे मन को कैसा बनाती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मुस्कान हमारे मन को प्रसन्न और हल्का बनाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુસ્કાન = મન પ્રસન્ન + હળવું (Light).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शिक्षक ने छात्र से 'गंगा कहाँ से निकलती है' पूछने पर क्या जवाब मिला?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> छात्र ने कहा कि गंगा घर के पीछे वाली नाली से निकलती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગંગા નદી અને ઘરની 'નાલી' (ગટર) વચ્ચેનું હાસ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "माँ ने बेटे से कुत्ते को रोटी देने के लिए क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ ने कहा कि कुत्ते को रोटी मत देना, वह काट लेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મા-દીકરાના સંવાદમાં 'રોટી અને કુતરા' ની વાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "बेटे ने माँ को कुत्ते और रोटी के बारे में क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बेटे ने कहा कि मैं रोटी कुत्ते को नहीं, कुत्ते की पूँछ को दे रहा हूँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પૂંછ' (પૂંછડી) ને રોટલી આપવી એ મૂર્ખામીભર્યું હાસ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "रामू ने श्यामू से क्या सवाल किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रामू ने पूछा कि तुम अपनी आँखें बंद करके क्यों लिख रहे हो?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંખો બંધ કરીને લખવું એ જ પ્રશ્ન છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "श्यामू ने आँखें बंद करके लिखने का क्या कारण बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> श्यामू ने कहा कि मैं सोते हुए आदमी को पत्र लिख रहा हूँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સોતે હુએ' (સૂતેલા) માણસને પત્ર લખવા માટે આંખો બંધ કરવી પડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "हँसने से स्वास्थ्य पर क्या प्रभाव पड़ता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसने से पाचन तंत्र सुधरता है और चेहरे पर चमक आती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાસ્ય = બેસ્ટ મેડિસિન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "नौकर ने मालिक से आईने के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नौकर ने कहा कि आईना टूट गया है, पर चिंता न करें, चेहरा तो सलामत है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અરીસો તૂટવો અને ચહેરાની સલામતીની રમુજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "इस पाठ का मुख्य उद्देश्य क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ का मुख्य उद्देश्य छात्रों का मनोरंजन करना और उन्हें हँसाना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હસવું અને હસાવવું (મનોરંજન) એ જ મુખ્ય હેતુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "एक चुटकुले में भिखारी और सेठ के बीच क्या बात हुई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भिखारी ने कहा कि एक रुपया दे दो, सेठ ने कहा कि कल आना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભિખારી અને શેઠના સંવાદમાં 'કલ આના' (કાલે આવજો) કોમન છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "भिखारी ने 'कल आना' सुनकर सेठ को क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भिखारी ने कहा कि इस 'कल-कल' के चक्कर में ही मेरा लाखों का नुकसान हो रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભિખારીનું 'લાખોનું નુકસાન' એ સૌથી મોટું હાસ્ય છે.</p></div>"
+    }
+  ]
+}
