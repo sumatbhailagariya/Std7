@@ -1112,3 +1112,161 @@ var Std7_Hindi_1_Mark = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "मुस्कान के फूल (चुटकुलें)",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'मुस्कान के फूल' पाठ का साहित्यिक प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'मुस्कान के फूल' पाठ का साहित्यिक प्रकार 'चुटकुले' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes ટ્રીક: પાઠના નામમાં જ 'મુસ્કાન' (હાસ્ય) છે, એટલે તેનો પ્રકાર 'ચુટકુલે' (જોક્સ) જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "चुटकुले हमारे जीवन में क्या दूर करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चुटकुले हमारे जीवन के तनाव और दुःख को दूर करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાસ્ય એ તણાવ (Stress) ની દવા છે - યાદ રાખો: હસવું = નો ટેન્શન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "पुत्र ने पिता को पत्र के बारे में क्या उत्तर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पुत्र ने कहा कि वह नहीं जानता कि पत्र में क्या लिखा है क्योंकि पत्र अभी उसे मिला नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ જોક્સમાં 'પુત્રની માસૂમિયત' જ હાસ્યનું કારણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "मालिक ने किरायेदार से क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मालिक ने किरायेदार से कहा कि तुम मुझे किराया क्यों नहीं देते?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિક અને કિરાયેદાર વચ્ચેનો સંબંધ હંમેશા 'ભાડા' (Rent) આસપાસ ફરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "किरायेदार ने मालिक को क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> किरायेदार ने कहा कि आपने ही तो कहा था कि इसे अपना ही घर समझना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અપના ઘર' શબ્દનો અહીં ભાડૂતે ખોટો (પણ રમુજી) ફાયદો ઉઠાવ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "सोनू का सिर कैसे फट गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सोनू का सिर इसलिए फट गया क्योंकि वह पत्थर से कील ठोक रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પથ્થર + દીવાલ + ખોટી રીત = ઈજા. સોનુએ હથોડીને બદલે પથ્થર વાપર્યો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "सोनू के दोस्त ने उसे क्या सलाह दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दोस्त ने सलाह दी कि गधे, हथौड़ी का इस्तेमाल कर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં 'ગધે' શબ્દ મિત્રતામાં વપરાતો રમુજી સંબોધન છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "राहुल को स्कूल में देरी क्यों हुई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राहुल को देरी हुई क्योंकि वह सपने में क्रिकेट मैच देख रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રિકેટ વેલ્યુ = રમત પૂરી ન થાય ત્યાં સુધી 'ખેલાડી' (રાહુલ) જાગે નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "पप्पू ने अपनी माँ से क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पप्पू ने पूछा कि क्या भगवान भी बीमार पड़ते हैं?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકની જિજ્ઞાસા જ અહીં રમુજ પેદા કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "माँ ने पप्पू को भगवान के बीमार होने के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ ने कहा कि नहीं, भगवान कभी बीमार नहीं पड़ते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય સમજ મુજબ ઈશ્વર સર્વશક્તિમાન છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "पप्पू ने भगवान के बीमार होने का सबूत क्या दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पप्पू ने कहा कि फिर पिताजी सुबह क्यों कह रहे थे कि हे भगवान आज भी तू टपक गया!</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ટપક ગયા' શબ્દનો બેવડો અર્થ (મૃત્યુ કે આવવું) અહીં રમુજ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "डॉक्टर ने मरीज से क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> डॉक्टर ने मरीज से कहा कि अब तुम्हारी तबीयत कैसी है?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડોક્ટરનું કામ જ ખબર-અંતર પૂછવાનું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मरीज ने डॉक्टर को क्या उत्तर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मरीज ने कहा कि पहले से बहुत खराब है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય રીતે લોકો 'સારું છે' કહે, પણ જોક્સમાં 'ખરાબ છે' કહીને ટ્વિસ્ટ અપાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "इस पाठ के माध्यम से बच्चों में किसका विकास होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ के माध्यम से बच्चों में हास्य वृत्ति और कल्पना शक्ति का विकास होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes મંત્ર: હાસ્ય + કલ્પના = માનસિક વિકાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "नौकर ने मालिक से क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नौकर ने मालिक से पूछा कि क्या मैं एक दिन की छुट्टी ले सकता हूँ?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રજા માંગવી એ નોકરનો પ્રિય વિષય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "मालिक ने छुट्टी देने के लिए क्या शर्त रखी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मालिक ने कहा कि अगर तुम आज का काम कल कर दो तो छुट्टी मिलेगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિક હંમેશા કામનો લોજિકલ સોદો કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "नौकर ने काम के बदले क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नौकर ने कहा कि आप मेरी कल की छुट्टी आज ही दे दीजिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં સમયની અદલા-બદલી દ્વારા રમુજ પેદા થઈ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शिक्षक ने छात्र से 'गंगा' के बारे में क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> शिक्षक ने पूछा कि गंगा कहाँ से निकलती है और कहाँ गिरती है?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નદીનું ઉદગમ અને અંત - ભૂગોળનો આ પ્રશ્ન હાસ્યમાં ફેરવાયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "छात्र ने गंगा के बारे में क्या मजेदार उत्तर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> छात्र ने कहा कि गंगा घर से निकलती है और मैदान में गिरती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિદ્યાર્થીએ ભૌગોલિક સ્થાનને બદલે શાબ્દિક સ્થાન કહ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "भिखारी ने राहगीर से क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भिखारी ने राहगीर से एक रुपया माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભિખારી અને રાહગીર વચ્ચેનો સંવાદ હંમેશા પૈસાની આસપાસ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "राहगीर ने भिखारी को क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राहगीर ने कहा कि कल आना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કલ આના' એ મદદ ટાળવા માટેનું સૌથી કોમન વાક્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "भिखारी ने 'कल आना' सुनकर क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भिखारी ने कहा कि इस 'कल-कल' के चक्कर में मेरे लाखों रुपये बाजार में फँसे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભિખારી પોતાને કરોડપતિની જેમ રજૂ કરે છે એટલે હસવું આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "हँसना हमारे स्वास्थ्य के लिए कैसा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसना हमारे स्वास्थ्य के लिए बहुत लाभदायक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Laughter is the best medicine!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "पप्पू को अपनी परीक्षा में कितने अंक मिले?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पप्पू को शून्य (0) अंक मिले।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોક્સમાં વિદ્યાર્થીઓ અવારનવાર શૂન્ય માર્ક્સ જ લાવતા હોય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "जब पिता ने शून्य अंक का कारण पूछा, तो पप्पू ने क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पप्पू ने कहा कि शिक्षक के पास शून्य के अलावा और कोई अंक बचा ही नहीं था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોતાની ભૂલ શિક્ષક પર ઢોળવી એ રમુજી તર્ક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "इस पाठ में 'खिलखिलाना' शब्द का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'खिलखिलाना' शब्द का अर्थ है ज़ोर से हँसना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખીલવું = ફૂલ, ખિલખિલાના = હાસ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "ग्राहक ने दुकानदार से क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ग्राहक ने दुकानदार से कुत्ते को खिलाने वाला बिस्कुट माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગ્રાહક અને દુકાનદાર વચ્ચેના સંવાદમાં હમેશા માલ-સામાનની વાત હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "દુકાનદારે ગ્રાહકને શું પૂછ્યું? (દુકાનદાર ને ગ્રાહક સે ક્યા પૂછા?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दुकानदार ने पूछा कि यहाँ खाओगे या घर ले जाओगे?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દુકાનદારે ગ્રાહકને જ 'કુતરો' સમજી લીધો, જે હાસ્યનું કારણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "'मुस्कान के फूल' शीर्षक का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इसका अर्थ है ऐसी बातें जो चेहरे पर मुस्कान ला दे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુસ્કાન = સ્મિત, ફૂલ = ખીલવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "हँसने से शरीर के किस अंग का व्यायाम होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसने से चेहरे और फेफड़ों का व्यायाम होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હસતી વખતે આખું મોઢું અને શ્વાસ વપરાય છે.</p></div>"
+    }
+  ]
+}
