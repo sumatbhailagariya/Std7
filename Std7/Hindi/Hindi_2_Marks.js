@@ -346,3 +346,61 @@ var Std7_Hindi_2_Marks = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "ढूँढते रह जाओगे (पहेलियाँ)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "પહેલિયાં (પહેલીઓ) આપણા જીવનમાં કઈ રીતે ઉપયોગી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પહેલીઓ મનોરંજનની સાથે સાથે આપણી વિચારવાની શક્તિનો વિકાસ કરે છે. તે આપણી કલ્પનાશક્તિ અને તર્કશક્તિને તેજ બનાવે છે, જેનાથી જ્ઞાનમાં પણ વધારો થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ = પહેલી, પ = પ્રગતિ (વિચાર અને બુદ્ધિની પ્રગતિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'सोने की वह चीज़ है, पर बेचे नहीं सुनार' - આ પંક્તિ દ્વારા કઈ વસ્તુની વાત કરવામાં આવી છે અને કેમ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પંક્તિ દ્વારા 'ચારપાઈ' (ખાટલો/પલંગ) ની વાત કરવામાં આવી છે. અહીં 'સોના' શબ્દના બે અર્થ થાય છે: એક સોનું (ધાતુ) અને બીજું સૂઈ જવું. ખાટલો ઊંઘવા (સોના) માટે છે, પણ તે સોની વેચતો નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સોના' (ઊંઘવું) + ખાટલો = ચારપાઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "'एक नगर में चालीस चोर, सबका मुँह काला' - આ પહેલીનો અર્થ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પહેલીનો ઉત્તર 'માચીસ' (બાકસ) છે. માચીસના બોક્સને નગર, તેની અંદરની સળીઓને ચોર અને સળીના ઉપરના ગંધકવાળા ભાગને કાળું મોં કહેવામાં આવ્યું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માચીસનું બોક્સ = જેલ, સળી = કાળા મોં વાળા ચોર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પહેલીમાં 'પાણી' માટે કયાં કયાં વિશેષણો વાપરવામાં આવ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પહેલીમાં પાણી માટે 'બાદલ કા બેટા' (વાદળનો પુત્ર) અને 'ધરતી પર રહેવાવાળો' જેવા વિશેષણો વાપરવામાં આવ્યા છે. કારણ કે પાણી વાદળમાંથી વરસે છે અને અંતે ધરતી પર જ રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાદળમાંથી જન્મ + ધરતી પર વાસ = પાણી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નકશા (Map) વિશેની પહેલીમાં કઈ વિશેષતા બતાવવામાં આવી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નકશા વિશેની પહેલીમાં કહેવાયું છે કે તેમાં શહેર છે પણ ઘર નથી, નદી છે પણ પાણી નથી અને પર્વતો છે પણ ઝાડ નથી. એટલે કે તે માત્ર ચિત્ર સ્વરૂપે બધું દર્શાવે છે, વાસ્તવમાં ત્યાં કંઈ હોતું નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધું જ છે પણ કશું જીવંત નથી = નકશો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "'काजल' શબ્દ પરની પહેલીમાં કયા ફેરફાર સૂચવવામાં આવ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'કાજલ' શબ્દનો છેલ્લો અક્ષર 'લ' કાઢવાથી 'કાજ' (કામ) બને છે અને વચ્ચેનો અક્ષર 'જ' કાઢવાથી 'કાલ' (સમય) બને છે. આ રીતે અક્ષરો બદલાતા અર્થ પણ બદલાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કા-જ-લ: 'લ' ગયો તો કામ, 'જ' ગયો તો સમય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "'આંખ' માટેની પહેલીમાં 'દો સખિયાં' એવું કેમ કહેવામાં આવ્યું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આંખોને 'બે સખીઓ' એટલે કહેવામાં આવી છે કારણ કે તે હંમેશા સાથે રહે છે, સાથે જ ખુલે છે અને બંધ થાય છે, છતાં પણ તે ક્યારેય એકબીજાને જોઈ શકતી નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાથે રહેવું પણ મળવું નહીં = આંખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ચિઠ્ઠી (પત્ર) વગર પગે કેવી રીતે ચાલે છે અને મોં વગર કેવી રીતે બોલે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પત્ર પોતે ચાલતો નથી પણ ટપાલ દ્વારા એક ગામથી બીજે ગામ પહોંચે છે (વગર પગે મુસાફરી). તેમાં લખેલા શબ્દો વાંચવાથી તે આપણને સંદેશો આપે છે, તેથી તે મોં વગર બોલે છે તેમ કહેવાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાગળની સફર + લખાણની વાણી = પત્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પહેલીઓને ઉકેલવા માટે કઈ બાબતો જરૂરી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પહેલીઓને ઉકેલવા માટે તીવ્ર બુદ્ધિ, એકાગ્રતા અને શબ્દોના વિવિધ અર્થોની જાણકારી હોવી જરૂરી છે. તેમાં છુપાયેલા સંકેતોને સમજવાની આવડત હોવી જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધ્યાન + જ્ઞાન = પહેલીનો ઉકેલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "'ધોતિયા' (Dhoti) માટેની પહેલીમાં કઈ અનોખી વાત છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પહેલીમાં કહેવાયું છે કે તે પથ્થર ખાય છે પણ તેને દાંત નથી, અને તે સવાર-સાંજ અવાજ કરે છે. વાસ્તવમાં તે 'ધોતી' નથી પણ 'ચક્કી' (ઘંટી) ની વાત છે જે અનાજ દળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પથ્થરનું ભોજન + અવાજ = લોટની ઘંટી.</p></div>"
+    }
+  ]
+}
