@@ -206,3 +206,161 @@ var Std7_Sanskrit_MCQs = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "મેઘો વર્ષતિ (વાદળ વરસે છે)",
+  "questionType": "બહુવિકલ્પી પ્રશ્નો (MCQs)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સંસ્કૃતમાં 'વાદળ વરસે છે' ને શું કહેવાય? \n(A) મેઘો ગર્જતિ \n(B) મેઘો વર્ષતિ \n(C) મેઘો ચલતિ \n(D) મેઘો પતતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) મેઘો વર્ષતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મેઘ = વાદળ અને વર્ષતિ = વરસે છે. આ શીર્ષક જ આખા કાવ્યનો મુખ્ય આધાર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'પ્રવહતિ નીરમ્' વાક્યમાં 'નીરમ્' શબ્દનો અર્થ શું થાય? \n(A) દૂધ \n(B) તેલ \n(C) પાણી \n(D) નદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) પાણી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નીર' એટલે પાણી. આપણે 'નીર તીરે' કહીએ છીએ, તેના પરથી યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વાદળ વરસવાથી કોણ સંતુષ્ટ થાય છે? \n(A) પક્ષી \n(B) રાજા \n(C) કૃષિક: (ખેડૂત) \n(D) બાલક:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) કૃષિક:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કૃષિ' એટલે ખેતી, અને ખેતી કરનાર 'કૃષિક'. વરસાદથી સૌથી વધુ ખુશ ખેડૂત જ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "'તુષ્યતિ કૃષિક:' માં 'તુષ્યતિ' એટલે શું? \n(A) રડે છે \n(B) સંતોષ પામે છે \n(C) દોડે છે \n(D) ખાય છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) સંતોષ પામે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તુષ્યતિ' શબ્દ 'સંતોષ' (Tushti) સાથે જોડાયેલો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ખેડૂત સંતુષ્ટ થઈને ક્યાં જાય છે? \n(A) વનમ્ \n(B) ગૃહમ્ \n(C) ગોષ્ઠમ્ \n(D) નગરમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ગોષ્ઠમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખેડૂત અને પશુઓનો સંબંધ ગાઢ હોય, એટલે તે 'ગોષ્ઠ' (પશુશાળા/કોઢ) માં જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "'ગોષ્ઠમ્' શબ્દનો સાચો અર્થ જણાવો. \n(A) બજાર \n(B) ગાયોનો કોઢ / પશુશાળા \n(C) બગીચો \n(D) ખેતર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ગાયોનો કોઢ / પશુશાળા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગો' એટલે ગાય, અને 'સ્થ' એટલે રહેવાની જગ્યા. ગો + સ્થ = ગોષ્ઠ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ખેડૂત પોતાની સાથે કોને લઈ જાય છે? \n(A) અશ્વમ્ \n(B) ગજમ્ \n(C) વૃષભમ્ \n(D) શુનકમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) વૃષભમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખેતી માટે બળદ જોઈએ, અને સંસ્કૃતમાં બળદને 'વૃષભ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "'નયતિ ચ વૃષભમ્' માં 'નયતિ' એટલે શું? \n(A) લઈ જાય છે \n(B) નાચે છે \n(C) નમે છે \n(D) નવો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) લઈ જાય છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નય' ધાતુનો અર્થ 'લઈ જવું' થાય (દા.ત. નયન - જે આપણને દ્રશ્ય સુધી લઈ જાય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ખેડૂત ખભા પર શું ઉપાડે છે? \n(A) છત્રમ્ \n(B) હલમ્ \n(C) પુસ્તકમ્ \n(D) ઘટમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) હલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખેડૂતનું મુખ્ય ઓજાર 'હળ' છે, જેને સંસ્કૃતમાં 'હલમ્' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "'હલમપિ વહતિ' માં 'વહતિ' એટલે શું? \n(A) વહે છે \n(B) ઉપાડી જાય છે \n(C) વદે છે \n(D) બેસે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ઉપાડી જાય છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં 'વહતિ' નો અર્થ 'વહન કરવું' એટલે કે ઊંચકીને જવું થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ખેડૂત ખેતરમાં શું કરે છે? \n(A) ક્રીડતિ \n(B) ક્ષેત્રં કર્ષતિ \n(C) શયનં કરોતિ \n(D) નૃત્યતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ક્ષેત્રં કર્ષતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ક્ષેત્ર' એટલે ખેતર અને 'કર્ષતિ' એટલે ખેડે છે. ખેડૂત ખેતર ખેડે તે યાદ રાખવું સરળ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "'કર્ષતિ ક્ષેત્રમ્' માં 'ક્ષેત્રમ્' એટલે શું? \n(A) મંદિર \n(B) ખેતર \n(C) રણ \n(D) બગીચો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ખેતર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગીતામાં પણ શરીરને 'ક્ષેત્ર' અને આત્માને 'ક્ષેત્રજ્ઞ' કહ્યો છે, જેનો મૂળ અર્થ જગ્યા કે ખેતર થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ખેડૂત ખેતરમાં શું વાવે છે? \n(A) ફલમ્ \n(B) બીજમ્ \n(C) પુષ્પમ્ \n(D) પત્રમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) બીજમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખેતીની શરૂઆત 'બીજ' વાવવાથી થાય. ગુજરાતી જેવો જ શબ્દ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'વપતિ ચ બીજમ્' માં 'વપતિ' એટલે શું? \n(A) વાવે છે \n(B) કાપે છે \n(C) જુએ છે \n(D) રડે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) વાવે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વપ્' ધાતુ એટલે વાવવું. યાદ રાખો: વાવે તે વપતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "ખેતરમાં શું ઉગે છે? \n(A) ધાસમ્ \n(B) સસ્યમ્ \n(C) કાષ્ઠમ્ \n(D) પાષાણમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) સસ્યમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સસ્ય' એટલે અનાજ અથવા ધાન્ય. ખેતરમાં અનાજ જ ઉગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'રોહતિ સસ્યમ્' માં 'રોહતિ' એટલે શું? \n(A) રડે છે \n(B) ઉગે છે \n(C) ચડે છે \n(D) ઉતરે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ઉગે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રુહ' ધાતુ એટલે ઉગવું કે વધવું. તેના પરથી 'રોહતિ' બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "અનાજ કેટલું ફળે છે? \n(A) અલ્પમ્ \n(B) પ્રકામમ્ \n(C) નૈવ \n(D) કિંચિત્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) પ્રકામમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્રકામમ્' એટલે પુષ્કળ કે ખૂબ જ. ખેડૂત હંમેશા પુષ્કળ પાકની આશા રાખે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'ફલતિ પ્રકામમ્' માં 'ફલતિ' એટલે શું? \n(A) ફળ ખાય છે \n(B) ફળ આપે છે / ફળે છે \n(C) ફરે છે \n(D) ફેંકે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ફળ આપે છે / ફળે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ફલ' એટલે ફળ અને 'તિ' એટલે ક્રિયાપદનો પ્રત્યય. એટલે કે ફળવાની ક્રિયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "સારો પાક થવાથી દેશમાં શું થાય છે? \n(A) વિનાશ: \n(B) સમૃદ્ધિ: \n(C) ક્લેશ: \n(D) ભયમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) સમૃદ્ધિ:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારત કૃષિપ્રધાન દેશ છે, જો ખેતી સારી થાય તો સમૃદ્ધિ ચોક્કસ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "'મનુકુલવૃદ્ધિ:' એટલે શું? \n(A) મનનો વિકાસ \n(B) મનુષ્યોની સંખ્યામાં વધારો / માનવજાતની વૃદ્ધિ \n(C) મનનું શાંત થવું \n(D) મનુ સ્મૃતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) મનુષ્યોની સંખ્યામાં વધારો / માનવજાતની વૃદ્ધિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મનુકુલ' એટલે મનુષ્યનું કુળ અને 'વૃદ્ધિ' એટલે વધારો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'ભવતિ સમૃદ્ધિ:' માં 'ભવતિ' એટલે શું? \n(A) થાય છે \n(B) ગાય છે \n(C) ખાય છે \n(D) ભમે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) થાય છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભૂ' ધાતુ પરથી 'ભવતિ' બને, જેનો અર્થ 'થવું' કે 'હોવું' થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "નીચેનામાંથી કયું જોડકું ખોટું છે? \n(A) મેઘ: - વાદળ \n(B) નીરમ્ - પાણી \n(C) કૃષિક: - ખેડૂત \n(D) સસ્યમ્ - સસલું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) સસ્યમ્ - સસલું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સસ્યમ્' એટલે અનાજ થાય, સસલું નહીં. સંસ્કૃતમાં સસલાને 'શશક:' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "'હલમપિ' શબ્દની સંધિ છૂટી પાડો. \n(A) હલ + અપિ \n(B) હલમ + અપિ \n(C) હલ + મપિ \n(D) હલા + અપિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) હલમ + અપિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે 'મ' ખોડો હોય અને પાછળ સ્વર 'અ' હોય, ત્યારે તે જોડાઈને આખો 'મ' બની જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "આ કાવ્યમાં કઈ ઋતુનું વર્ણન છે? \n(A) ગ્રીષ્મ \n(B) વર્ષા \n(C) શિશિર \n(D) વસંત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) વર્ષા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મેઘો વર્ષતિ' એટલે જ વાદળ વરસે છે, જે વર્ષાઋતુમાં જ શક્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "'પ્રવહતિ' માં કયો ઉપસર્ગ છે? \n(A) પ્ર \n(B) વહ \n(C) તિ \n(D) અતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) પ્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શબ્દની આગળ જે લાગે તેને ઉપસર્ગ કહેવાય. અહીં 'વહતિ' ની આગળ 'પ્ર' લાગેલો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "'કૃષિક: ગોષ્ઠં ગચ્છતિ' - આ વાક્યમાં ક્રિયાપદ કયું છે? \n(A) કૃષિક: \n(B) ગોષ્ઠમ્ \n(C) ગચ્છતિ \n(D) એકપણ નહીં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ગચ્છતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે શબ્દ ક્રિયા દર્શાવે (જવાની ક્રિયા) તેને ક્રિયાપદ કહેવાય. સંસ્કૃતમાં ક્રિયાપદ મોટેભાગે વાક્યના અંતે હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "'વૃષભમ્' શબ્દનું સમાનાર્થી શું થાય? \n(A) ગજ: \n(B) બલીવર્દ: \n(C) ઘોટક: \n(D) શશક:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) બલીવર્દ:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃષભ અને બલીવર્દ બંનેનો અર્થ બળદ થાય. બળવાન હોય તે બલીવર્દ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "'મેઘો વર્ષતિ' કાવ્યના રચયિતા કોણ છે? \n(A) મહાબલેશ્વર ભટ્ટ \n(B) કાલિદાસ \n(C) ભાસ \n(D) વાલ્મીકિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) મહાબલેશ્વર ભટ્ટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ્યપુસ્તકના અંતે કવિનું નામ આપેલું હોય છે, તે ખાસ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "'સસ્યમ્' એટલે ધાન્ય, તો 'ધાન્યમ્' નું વિરોધી શું હોઈ શકે (સંદર્ભ મુજબ)? \n(A) નીરમ્ \n(B) કૃષિક: \n(C) તૃણમ્ (ઘાસ) \n(D) ફલમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) તૃણમ્ (ઘાસ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અનાજ એ ઉપયોગી પાક છે જ્યારે નકામું ઘાસ (તૃણ) તેને નુકસાન કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "'વર્ષતિ' શબ્દમાં કયો ધાતુ છે? \n(A) વર્ષ \n(B) વૃષ્ \n(C) વૃષભ \n(D) વશ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) વૃષ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં 'વર્ષા' માટેનો મૂળ ધાતુ 'વૃષ્' (Vrush) છે.</p></div>"
+    }
+  ]
+}
