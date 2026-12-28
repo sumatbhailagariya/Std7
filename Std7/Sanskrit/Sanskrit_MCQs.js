@@ -730,3 +730,161 @@ var Std7_Sanskrit_MCQs = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "યોજકસ્તત્ર દુર્લભઃ (ત્યાં યોજક મળવો મુશ્કેલ છે)",
+  "questionType": "બહુવિકલ્પી પ્રશ્નો (MCQs)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ઉષ્ટ્રઃ સ્વભાવેન કીદૃશઃ અસ્તિ? \n(A) દયાળુઃ \n(B) વક્રઃ \n(C) ચતુરઃ \n(D) આળસુઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) વક્રઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠની પહેલી જ લીટી યાદ રાખો: 'ઉષ્ટ્રઃ સ્વભાવેન વક્રઃ અસ્તિ'. વક્ર એટલે વાંકો (સ્વભાવે દોષ જોનારો). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ઉષ્ટ્રઃ સર્વદા કિં પશ્યતિ? \n(A) ગુણમ્ \n(B) રૂપમ્ \n(C) દોષમ્ \n(D) આકાશમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) દોષમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે માણસ 'વક્ર' (વાંકો) હોય તેને હંમેશા બીજાના 'દોષ' જ દેખાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ઉષ્ટ્રઃ કસ્ય ચંચુઃ વક્રા અસ્તિ ઇતિ કથયતિ? \n(A) શુકસ્ય \n(B) બકસ્ય \n(C) કુકકુરસ્ય \n(D) શૃગાલસ્ય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) શુકસ્ય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શુક એટલે પોપટ. પોપટની ચાંચ (ચંચુ) વાંકી હોય છે, એમ ઊંટ કહે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કુકકુરસ્ય કિં વક્રમ્ અસ્તિ? \n(A) મુખમ્ \n(B) ચંચુઃ \n(C) ગ્રીવા \n(D) પુચ્છમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) પુચ્છમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુજરાતી કહેવત 'કુતરાની પૂંછડી વાંકી' પરથી યાદ રાખો. પુચ્છમ્ = પૂંછડું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "બકસ્ય કા વક્રા અસ્તિ? \n(A) ગ્રીવા \n(B) ચંચુઃ \n(C) પાદઃ \n(D) નાસિકા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) ગ્રીવા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બક એટલે બગલો. બગલાની ડોક (ગ્રીવા) વાંકી હોય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "માર્ગે ઉષ્ટ્રઃ કમ્ મિલતિ? \n(A) સિંહમ્ \n(B) વ્યાઘ્રમ્ \n(C) શૃગાલમ્ \n(D) ગજમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) શૃગાલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસ્તામાં શિયાળ (શૃગાલ) મળે છે જે ઊંટને જ્ઞાન આપે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "શુકઃ કસ્ય ભાષાં વક્તુમ્ શક્નોતિ? \n(A) પશૂનામ્ \n(B) મનુષ્યાણામ્ \n(C) દેવાનામ્ \n(D) વનસ્પતીનામ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) મનુષ્યાણામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શુક (પોપટ) માણસો જેવું બોલી શકે છે. 'શુકઃ મનુષ્યવાચાં વક્તુમ્ શક્નોતિ'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "કુકકુરઃ કીદૃશઃ અસ્તિ? \n(A) સ્વામીભક્તઃ \n(B) કૃતઘ્નઃ \n(C) ક્રોધી \n(D) નિદ્રાશીલઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) સ્વામીભક્તઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુતરો હંમેશા વફાદાર હોય છે, સંસ્કૃતમાં તેને 'સ્વામીભક્તઃ' કહેવાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "બકસ્ય કા પ્રચલિતા અસ્તિ? \n(A) ચપલતા \n(B) એકાગ્રતા \n(C) મૃદુતા \n(D) કઠોરતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) એકાગ્રતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બગલા જેવું ધ્યાન' (બકધ્યાનમ્) એટલે કે એકાગ્રતા. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "તત્ર કઃ દુર્લભઃ અસ્તિ? \n(A) લેખકઃ \n(B) ગાયકઃ \n(C) યોજકઃ \n(D) પાઠકઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) યોજકઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું શીર્ષક જ છે - 'યોજકસ્તત્ર દુર્લભઃ'. યોજક એટલે આયોજન કરનાર/જોડનાર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "અમન્ત્રમ્ અક્ષરં નાસ્તિ, નાસ્તિ મૂલમનૌષધમ્ | અયોગ્યઃ પુરુષો નાસ્તિ ____ તત્ર દુર્લભઃ || \n(A) લેખકઃ \n(B) શિક્ષકઃ \n(C) પાઠકઃ \n(D) યોજકઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) યોજકઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શ્લોકની છેલ્લી લીટી: 'યોજકસ્તત્ર દુર્લભઃ'. દુનિયામાં કોઈ વસ્તુ નકામી નથી, બસ તેને વાપરનાર (યોજક) જોઈએ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ઉષ્ટ્રઃ કુત્ર અટતિ? \n(A) વને \n(B) ગૃહે \n(C) નગરે \n(D) નદ્યામ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) વને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકદા સઃ 'વને' અટતિ. અટતિ એટલે રખડે છે/ફરે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શૃગાલઃ હસતિ - આ વાક્યમાં 'હસતિ' શું છે? \n(A) નામપદ \n(B) ક્રિયાપદ \n(C) વિશેષણ \n(D) અવ્યય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ક્રિયાપદ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈપણ શબ્દની પાછળ 'તિ, તઃ, ન્તિ' લાગે તે વર્તમાનકાળનું ક્રિયાપદ હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'ઉષ્ટ્રઃ' શબ્દનો ગુજરાતી અર્થ શું થાય? \n(A) શિયાળ \n(B) ઊંટ \n(C) પોપટ \n(D) કુતરો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ઊંટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉ' પરથી 'ઊંટ' યાદ રાખવું સરળ છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શૃગાલઃ ઉષ્ટ્રં પૃચ્છતિ - 'ભ્રાતઃ! કથમસ્તિ? સ્વાસ્થ્યં ____ ?' \n(A) રોગિણમ્ \n(B) સમીચીનમ્ \n(C) મધ્યમમ્ \n(D) કઠિનમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) સમીચીનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમીચીનમ્ એટલે 'બરાબર' અથવા 'સારું'. શિયાળ ઊંટને ખબર-અંતર પૂછે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "પાઠમાં 'ચંચુઃ' શબ્દ કોના માટે વપરાયો છે? \n(A) કુતરા માટે \n(B) બગલા માટે \n(C) પોપટ માટે \n(D) શિયાળ માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) પોપટ માટે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'શુકસ્ય ચંચુઃ વક્રા' - પાઠમાં શુક એટલે પોપટની ચાંચ વાંકી છે એમ કહ્યું છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "'મૂલમનૌષધમ્' સંધિ છૂટી પાડો. \n(A) મૂલમ્ + નૌષધમ્ \n(B) મૂલમ્ + અનૌષધમ્ \n(C) મૂલ + ઔષધમ્ \n(D) મૂલમ્ + ઔષધમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) મૂલમ્ + અનૌષધમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં 'મ' ખોડો થાય અને પછીનો સ્વર 'અ' તેમાં ભળી જાય ત્યારે સંધિ બને. મૂલમ્ (મૂળ) + અનૌષધમ્ (દવા ન હોય તેવું). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ઉષ્ટ્રઃ હસતિ અગ્રે ____ । \n(A) વદતિ \n(B) ચલતિ \n(C) પઠતિ \n(D) નૃત્યતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ચલતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંટ બીજાના દોષ જોઈને હસે છે અને આગળ 'ચાલે' છે (ચલતિ). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "પોપટની ચાંચ વાંકી છે પણ તે શું કરી શકે છે? \n(A) ઉડી શકે છે \n(B) ગાઈ શકે છે \n(C) મનુષ્યની વાણી બોલી શકે છે \n(D) નાચી શકે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) મનુષ્યની વાણી બોલી શકે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મનુષ્યવાચાં વક્તુમ્ શક્નોતિ' - પોપટનો આ ખાસ ગુણ છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શૃગાલઃ અનુસારમ્ 'અયોગ્યઃ ____ નાસ્તિ' । \n(A) પશુઃ \n(B) વૃક્ષઃ \n(C) પુરુષઃ \n(D) દેવઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) પુરુષઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શ્લોકની પંક્તિ: 'અયોગ્યઃ પુરુષો નાસ્તિ' - દુનિયામાં કોઈ માણસ નકામો નથી. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "શૃગાલઃ કીદૃશઃ અસ્તિ? \n(A) વક્રઃ \n(B) મૂર્ખઃ \n(C) ચતુરઃ \n(D) લજ્જિતઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ચતુરઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાર્તાઓમાં હંમેશા શિયાળને ચતુર અને બુદ્ધિશાળી બતાવવામાં આવે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "'કથમસ્તિ' શબ્દની સંધિ કઈ છે? \n(A) કથમ્ + અસ્તિ \n(B) કથ + મસ્તિ \n(C) કથા + અસ્તિ \n(D) કથમ્ + મસ્તિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) કથમ્ + અસ્તિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મ્' + 'અ' = 'મ'. કથમ્ એટલે કેમ, અસ્તિ એટલે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "ઉષ્ટ્રઃ શુકં કિં કથયતિ? \n(A) તવ પુચ્છં વક્રમ્ \n(B) તવ ગ્રીવા વક્રા \n(C) તવ ચંચુઃ વક્રા \n(D) તવ પાદઃ વક્રઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) તવ ચંચુઃ વક્રા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શુક (પોપટ) = ચંચુ (ચાંચ). (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "શુકઃ લજ્જામ્ ____ । \n(A) વદતિ \n(B) અનુભવતિ \n(C) હસતિ \n(D) ગચ્છતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) અનુભવતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ આપણી ખામી કાઢે ત્યારે આપણે શરમ (લજ્જા) 'અનુભવીએ'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "બગલાનું શું એકાગ્ર છે? \n(A) મુખ \n(B) આંખ \n(C) ધ્યાન \n(D) પગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ધ્યાન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બગલો માછલી પકડવા માટે જે એકાગ્રતા રાખે છે તેને 'બકધ્યાન' કહેવાય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "શૃગાલઃ વદતિ - 'કીટનાશકમ્' ના અર્થમાં શ્લોકમાં કયો શબ્દ છે? \n(A) અમન્ત્રમ્ \n(B) અનૌષધમ્ \n(C) દુર્લભઃ \n(D) અયોગ્યઃ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) અનૌષધમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઔષધ એટલે દવા. 'નાસ્તિ મૂલમનૌષધમ્' - એવી કોઈ જડ નથી જે દવા ન હોય. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "'એકાગ્રતા' શબ્દનો વિરોધી શબ્દ જણાવો. \n(A) લજ્જા \n(B) ચંચળતા \n(C) વક્રતા \n(D) મૃદુતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ચંચળતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકાગ્ર એટલે એક ચિત્તે રહેવું, ચંચળ એટલે વારંવાર બદલાવું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "શિયાળે ઊંટને શું કહીને સંબોધન કર્યું? \n(A) મિત્ર! \n(B) ભ્રાતઃ! \n(C) શિષ્ય! \n(D) રાજન!",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ભ્રાતઃ!</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભ્રાતઃ' એટલે ભાઈ. શિયાળે ઊંટને 'ઊંટભાઈ' (ઉષ્ટ્રભ્રાતઃ) કહીને બોલાવ્યો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "યોજકસ્તત્ર દુર્લભઃ - આ વાક્યમાં 'તત્ર' એટલે શું? \n(A) ત્યાં \n(B) ક્યાં \n(C) અહીં \n(D) ત્યારે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) ત્યાં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અત્ર = અહીં, તત્ર = ત્યાં, કુત્ર = ક્યાં. આ અવ્યયો યાદ રાખી લો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "ઊંટના શરીરમાં કેટલા અંગો વાંકા હતા? \n(A) એક \n(B) બે \n(C) બધા (અષ્ટાદશ) \n(D) ત્રણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) બધા (અષ્ટાદશ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તવ શરીરે અષ્ટાદશ અઙ્ગાનિ વક્રાણિ સન્તિ' - તારા શરીરમાં તો 18 (અષ્ટાદશ) અંગો વાંકા છે. (NJ Classes)</p></div>"
+    }
+  ]
+}
