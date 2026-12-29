@@ -1312,3 +1312,136 @@ var Std7_Sanskrit_MCQs = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "આમ્લં દ્રાક્ષાફલમ્ (દ્રાક્ષ ખાટી છે)",
+  "questionType": "બહુવિકલ્પી પ્રશ્નો (MCQs)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એક: શૃગાલ: કુત્ર ગચ્છતિ? \n(A) ગ્રામમ્ \n(B) નગરમ્ \n(C) વનમ્ \n(D) નદીતટમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) વનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જંગલી પ્રાણી 'શૃગાલ' (શિયાળ) હંમેશા 'વન' (જંગલ) માં જ જાય, યાદ રાખવું શૃગાલ = વન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શૃગાલસ્ય કિમભવત્? (શિયાળને શું લાગ્યું હતું?) \n(A) નિદ્રા \n(B) પિપાસા બુભુક્ષા ચ \n(C) ક્રોધ: \n(D) સંતોષ:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) પિપાસા બુભુક્ષા ચ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પ' થી પિપાસા (તરસ) અને 'બ' થી બુભુક્ષા (ભૂખ). શિયાળને પ-બ એટલે કે તરસ અને ભૂખ બંને લાગી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "શૃગાલ: વને કિં પશ્યતિ? \n(A) આમ્રફલમ્ \n(B) લતામ્ \n(C) દ્રાક્ષાફલમ્ \n(D) B અને C બંને",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) B અને C બંને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળ પહેલા 'લતા' (વેલો) જુએ છે અને પછી તેના પર લટકતા 'દ્રાક્ષાફલમ્' (દ્રાક્ષ) જુએ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "દ્રાક્ષાફલં દ્રષ્ટ્વા શૃગાલસ્ય મુખે કિં જાયતે? \n(A) રુધિરમ્ \n(B) લાલારસ: \n(C) જલમ્ \n(D) સ્વેદ:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) જલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાવતી વસ્તુ જોઈને મોઢામાં પાણી આવે, સંસ્કૃતમાં તેને 'મુખે જલં જાયતે' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શૃગાલ: દ્રાક્ષાફલં પ્રાપ્તુમ્ કતિવારં ઉત્પતતિ? \n(A) એકવારમ્ \n(B) દ્વિવારમ્ \n(C) ત્રિવારમ્ \n(D) વારંવારમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) વારંવારમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કવિતામાં શબ્દ છે 'પુન: પુન: ઉત્પતતિ' એટલે કે વારંવાર કૂદકા મારે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "'ઉત્પતતિ' શબ્દનો ગુજરાતી અર્થ શું થાય? \n(A) દોડે છે \n(B) કૂદકા મારે છે \n(C) બેસે છે \n(D) બોલે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) કૂદકા મારે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઉત્' એટલે ઉપર અને 'પતતિ' ના સંદર્ભમાં અહીં 'ઉપર કૂદવું' એટલે કૂદકા મારવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "શૃગાલ: અંતે કિં કથયિત્વા ગચ્છતિ? \n(A) દ્રાક્ષાફલં મધુરમ્ \n(B) દ્રાક્ષાફલં કટુ: \n(C) આમ્લં દ્રાક્ષાફલમ્ \n(D) દ્રાક્ષાફલં લવણમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) આમ્લં દ્રાક્ષાફલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ વસ્તુ ન મળે ત્યારે માણસ તેને 'આમ્લમ્' (ખાટી) કહીને મન મનાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "'બુભુક્ષા' શબ્દનો પર્યાય શબ્દ કયો છે? \n(A) પાનાર્થા \n(B) અશનાર્થા \n(C) શયનાર્થા \n(D) ભ્રમણાર્થા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) અશનાર્થા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંસ્કૃતમાં 'અશનમ્' એટલે ખાવું, તેથી ખાવાની ઈચ્છા (ભૂખ) એટલે અશનાર્થા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શૃગાલ: કુત્ર પશ્યતિ? (દિશા મુજબ) \n(A) વામત: દક્ષિણત: \n(B) અગ્રત: પૃષ્ઠત: \n(C) ઉપરિ અઘ: \n(D) ઉપરના તમામ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) ઉપરના તમામ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કવિતામાં ચારેય દિશાઓ છે: ડાબે (વામત:), જમણે (દક્ષિણત:), આગળ (અગ્રત:), પાછળ (પૃષ્ઠત:).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "'દક્ષિણત:' શબ્દનો વિરોધી શબ્દ કયો થાય? \n(A) પૃષ્ઠત: \n(B) વામત: \n(C) અગ્રત: \n(D) ઉપરિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) વામત:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દક્ષિણ' એટલે જમણો હાથ અને 'વામ' એટલે ડાબો હાથ. આમ દક્ષિણત: x વામત:.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "શૃગાલ: કિં ન લભતે? \n(A) જલમ્ \n(B) ભોજનમ્ \n(C) દ્રાક્ષાફલમ્ \n(D) આહારમ્",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) દ્રાક્ષાફલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આખા પ્રકરણનું કેન્દ્રબિંદુ 'દ્રાક્ષાફલમ્' છે, જે શિયાળને મળતું નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "શૃગાલસ્ય શરીરે કિં જાયતે? \n(A) શ્રમ: \n(B) સ્વેદ: \n(C) હર્ષ: \n(D) A અને B બંને",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) A અને B બંને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વારંવાર કૂદકા મારવાથી 'સ્વેદ:' (પરસેવો) વળે અને 'શ્રમ:' (થાક) લાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શૃગાલ: પશ્યતિ - 'પશ્યતિ' ક્રિયાપદનું મૂળ ધાતુ કયું છે? \n(A) પશ્ય \n(B) દ્રશ્ય/પશ્ય \n(C) પઠ \n(D) ચલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) દ્રશ્ય/પશ્ય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંસ્કૃતમાં 'દ્રશ્ય' ધાતુના રૂપો લટ્ લકારમાં 'પશ્ય' થી ચાલે છે. જોવું = પશ્યતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'સ: પશ્યતિ' - આ વાક્યમાં 'સ:' શબ્દ કોના માટે વપરાયો છે? \n(A) વન માટે \n(B) વેલા માટે \n(C) શિયાળ માટે \n(D) દ્રાક્ષ માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) શિયાળ માટે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સ:' એ પુલિંગ સર્વનામ છે અને આ વાર્તાનો નાયક શૃગાલ (પુ.) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'પૃષ્ઠત:' શબ્દનો અર્થ શું થાય? \n(A) આગળ \n(B) પાછળ \n(C) ઉપર \n(D) નીચે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) પાછળ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પૃષ્ઠ' એટલે પીઠ, અને પીઠ હંમેશા 'પાછળ' હોય. એટલે પૃષ્ઠત: = પાછળ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "શિયાળ શું કહીને નાસી જાય છે? \n(A) દ્રાક્ષ મીઠી છે \n(B) દ્રાક્ષ ખાટી છે \n(C) દ્રાક્ષ કડવી છે \n(D) દ્રાક્ષ લાલ છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) દ્રાક્ષ ખાટી છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આમ્લં દ્રાક્ષાફલમ્' - આમ્લં એટલે ખાટી. સફળતા ન મળે ત્યારે દોષ કાઢવો એ માનવ સ્વભાવ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "શૃગાલ: કિમર્થમિતસ્તત: ગચ્છતિ? \n(A) રમત માટે \n(B) આહારાર્થમ (ખોરાક માટે) \n(C) મિત્રને મળવા \n(D) નિદ્રા માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) આહારાર્થમ (ખોરાક માટે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળને ભૂખ લાગી હતી એટલે તે 'આહાર' (ખાવાનું) શોધવા આમ-તેમ (ઇતસ્તત:) જતો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'ઇતસ્તત:' શબ્દનો સંધિ વિચ્છેદ કરો. \n(A) ઇત: + તત: \n(B) ઇતસ + તત: \n(C) ઇત + સ્તત: \n(D) ઇતિ + તત:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) ઇત: + તત:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિસર્ગ (:) પછી જ્યારે 'ત' આવે ત્યારે વિસર્ગનો 'સ' થાય છે. (વિસર્ગ સંધિનો નિયમ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "'શ્રમ:' શબ્દનો અર્થ શું થાય? \n(A) આરામ \n(B) થાક \n(C) ગુસ્સો \n(D) ભૂખ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) થાક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પરિશ્રમ કરવાથી જે લાગે તેને 'શ્રમ' (થાક) કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શૃગાલ: દ્રાક્ષની વેલી ક્યાં જુએ છે? \n(A) જમીન પર \n(B) આકાશમાં \n(C) વેલાઓ પર (લતાસુ) \n(D) પાણીમાં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) વેલાઓ પર (લતાસુ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'લતા' એટલે વેલો. દ્રાક્ષ હંમેશા વેલા પર જ ઉગે, ઝાડ પર નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'કથયતિ' એટલે શું? \n(A) સાંભળે છે \n(B) બોલે છે/કહે છે \n(C) રડે છે \n(D) વિચારે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) બોલે છે/કહે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આપણે કહીએ છીએ ને કે 'કથા' સંભળાવો, કથા એટલે જે 'કહેવામાં' આવે તે. એટલે કથયતિ = કહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "'ઉપરિ-ઉપરિ' શબ્દનો અર્થ શું થાય? \n(A) નીચે-નીચે \n(B) અંદર-અંદર \n(C) ઉપરને ઉપર \n(D) બાજુ-બાજુ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ઉપરને ઉપર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ઉપરિ' એટલે ઉપર. બે વાર શબ્દ આવવાથી 'વધારે ઉપર' અથવા 'ઉપરને ઉપર' એવો અર્થ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "શૃગાલ: દ્રાક્ષાફલં ખાવા માટે શું કરે છે? \n(A) ઝાડ કાપે છે \n(B) કૂદકા મારે છે \n(C) નિસરણી લાવે છે \n(D) પથ્થર મારે છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) કૂદકા મારે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કવિતામાં શબ્દ છે 'ઉત્પતતિ', જેનો અર્થ જ કૂદકો મારવો થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "આ કવિતાનો મુખ્ય બોધ શું હોઈ શકે? \n(A) શિયાળ હોશિયાર છે \n(B) દ્રાક્ષ ખાટી જ હોય \n(C) અશક્ય કામ ન મળતા તેનો દોષ કાઢવો \n(D) વનમાં ન જવું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) અશક્ય કામ ન મળતા તેનો દોષ કાઢવો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આમ્લં દ્રાક્ષાફલમ્' એ કહેવત છે જે એવા લોકો માટે વપરાય છે જે પોતાની નિષ્ફળતા છુપાવવા વસ્તુમાં ખામી કાઢે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "'ગચ્છતિ' ક્રિયાપદનો વિરોધી શબ્દ કયો થાય? \n(A) પઠતિ \n(B) આગચ્છતિ \n(C) લિખતિ \n(D) ખાદતિ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) આગચ્છતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ગચ્છતિ' એટલે જવું, તેમાં 'આ' ઉપસર્ગ લાગે એટલે 'આગચ્છતિ' (આવવું) વિરોધી બની જાય.</p></div>"
+    }
+  ]
+}
