@@ -1021,3 +1021,136 @@ var Std7_Sanskrit_MCQs = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "વિશ્વાસઃ નૈવ કર્તવ્યઃ (વિશ્વાસ ન જ કરવો)",
+  "questionType": "બહુવિકલ્પી પ્રશ્નો (MCQs)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘વિશ્વાસઃ નૈવ કર્તવ્યઃ’ પાઠમાં મુખ્યત્વે કોની વાત કરવામાં આવી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) અજા અને તસ્ય શિશુઃ (બકરી અને તેનું બચ્ચું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes યાદ રાખો - પાઠની શરૂઆત જ 'એકા અજા અસ્તિ' થી થાય છે, એટલે બકરી અને બચ્ચું મુખ્ય પાત્રો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "અજા કુત્ર ગચ્છતિ? (બકરી ક્યાં જાય છે?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) વનમ્ (જંગલમાં)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અજા વનં ગચ્છતિ’ - બકરી ખોરાકની શોધમાં હંમેશા વનમાં (જંગલ) જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બકરી તેના બચ્ચાને શું કહીને જાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) અહં શીઘ્રં આગચ્છામિ (હું જલ્દી આવું છું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘શીઘ્રં’ એટલે જલ્દી. મમ્મી હંમેશા કહેતી હોય છે ને કે હું હમણાં આવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "‘વઞ્ચકઃ’ શબ્દનો અર્થ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) છેતરનાર / લુચ્ચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વઞ્ચકઃ = શૃગાલઃ. શિયાળ હંમેશા છેતરનાર હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શૃગાલઃ શિશુમ્ દૃષ્ટ્વા કિમ્ ઇચ્છતિ? (શિયાળ બચ્ચાને જોઈને શું ઈચ્છે છે?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) સુકોમલં માંસં ખાદિતુમ્ (કૂણું માંસ ખાવા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિયાળ માંસાહારી છે, તેને બચ્ચું જોઈને ભૂખ લાગે જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "કઃ વનૈ ભ્રમતિ? (કોણ વનમાં ભટકે છે?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) શિશુઃ (બચ્ચું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માતા પાછળ જતી વખતે બચ્ચું રસ્તો ભૂલી જાય છે અને ભટકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "‘નૈવ’ શબ્દની સંધિ છૂટી પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) ન + એવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ઐ’ ની માત્રા હોય ત્યારે સંધિમાં ‘અ + એ’ થાય. (વૃદ્ધિ સંધિ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શિશુઃ કિં ન જાનાતિ? (બચ્ચું શું નથી જાણતું?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) શૃગાલં (શિયાળને)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બચ્ચું નાનું છે, તે અજાણ્યા શિયાળને ઓળખતું નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શૃગાલઃ શિશુમ્ કિં વદતિ? (શિયાળ બચ્ચાને શું પૂછે છે?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ભવાન કઃ? (તમે કોણ છો?)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાતચીત શરૂ કરવા માટે શિયાળ પૂછે છે: ‘તમે કોણ?’</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "બકરીનું બચ્ચું શા માટે રડે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) માર્ગં વિસ્મરતિ (રસ્તો ભૂલી જાય છે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિસ્મરતિ = ભૂલી જવું. રસ્તો ભૂલે એટલે બાળક રડે જ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "શૃગાલઃ કોની સાથે મૈત્રી કરવા ઈચ્છે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) અજાશિશુના સહ (બકરીના બચ્ચા સાથે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લુચ્ચું શિયાળ મિત્ર બનીને બચ્ચાને છેતરવા માંગતું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "શિયાળ બચ્ચાને ક્યાં લઈ જવા માંગે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) પીપલ-વૃક્ષ સમીપમ્ (પીપળાના ઝાડ પાસે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠમાં ‘પીપલવૃક્ષઃ’ શબ્દ ખાસ યાદ રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "‘સમીપમ્’ શબ્દનો વિરોધી શબ્દ કયો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) દૂરમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમીપ = નજીક, દૂર = દૂર. આ તો ગુજરાતી જેવું જ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "બકરી ક્યારે ક્રોધિત થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) શિયાળને બચ્ચા સાથે જોઈને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માતા પોતાના સંતાનને અજાણ્યા સાથે જુએ ત્યારે ચિંતિત અને ક્રોધિત થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "અજા શૃગાલં કિં કરોતિ? (બકરી શિયાળને શું કરે છે?)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) પ્રહરતિ (મારે છે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રહાર કરવો = પ્રહરતિ. બકરીએ શિયાળને શિંગડાથી માર્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "આ પાઠમાંથી શું બોધ મળે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) અજાણ્યા માણસનો વિશ્વાસ ન કરવો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું શીર્ષક ‘વિશ્વાસઃ નૈવ કર્તવ્યઃ’ જ એનો બોધ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "‘અનુગચ્છતિ’ શબ્દનો અર્થ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) પાછળ જાય છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અનુ = પાછળ, ગચ્છતિ = જાય છે. અનુસરણ કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "બકરીનું બચ્ચું કોને અનુસરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) સ્વસ્ય માતરમ્ (પોતાની માતાને)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શરૂઆતમાં બચ્ચું માતાની પાછળ વનમાં જવા નીકળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "‘કુત્ર’ શબ્દનો ગુજરાતી અર્થ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) ક્યાં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં પ્રશ્ન પૂછવા ‘કુત્ર’ (Where) વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શૃગાલઃ કેવો હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) વઞ્ચકઃ અને લુચ્ચું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes Tip: વાર્તાઓમાં શિયાળ હંમેશા ચાલાક અને લુચ્ચું જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "‘ક્ષુધાર્તઃ’ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) ભૂખથી વ્યાકુળ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્ષુધા = ભૂખ. ક્ષુધાર્ત એટલે ભૂખથી પીડાતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "બકરીનું બચ્ચું કોની સાથે જાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (D) શૃગાલેન સહ (શિયાળ સાથે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બચ્ચું ભોળું હતું એટલે અજાણ્યા શિયાળની વાતોમાં આવી ગયું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "‘શીઘ્રમ્’ શબ્દનો વિરોધી શબ્દ કયો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (B) મન્દમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શીઘ્ર એટલે જલ્દી, મન્દ એટલે ધીમે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "બકરી પાછી આવીને શું જુએ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) સ્વપુત્રં શૃગાલેન સહ (પોતાના પુત્રને શિયાળ સાથે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માતા આવી ત્યારે બચ્ચું જોખમમાં હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "‘માતરમ્’ કઈ વિભક્તિનું રૂપ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (C) દ્વિતીયા વિભક્તિ (એકવચન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે શબ્દની પાછળ ‘મ્’ લાગે (જેમ કે રામમ્, માતરમ્), તે મોટેભાગે દ્વિતીયા વિભક્તિ હોય.</p></div>"
+    }
+  ]
+}
