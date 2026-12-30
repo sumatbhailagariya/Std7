@@ -314,3 +314,136 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "कोऽरुक् (કોઽરુક - કોણ નિરોગી છે?)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એકઃ પક્ષી અસ્તિ। સઃ આકાશે ........ અટતિ। (અત્ર-તત્ર, કુત્ર-કુત્ર, યત્ર-તત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અત્ર-તત્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી આકાશમાં 'અહીં-તહીં' ફરે છે, જેને સંસ્કૃતમાં 'અત્ર-તત્ર' કહેવાય. યાદ રાખો: અત્ર = અહીં, તત્ર = ત્યાં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "પક્ષી પુનઃ પુનઃ વદતિ - '........ ?' (કોરુક, કોઽરુક, કહરુક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઽરુક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંધિના નિયમ મુજબ 'કઃ + અરુક' ભેગું થતાં 'કોઽરુક' બને છે. વચમાં આવતો 'ઽ' (અવગ્રહ) અ-નો ઉચ્ચાર સૂચવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "'કોઽરુક' ઇત્યસ્ય અર્થઃ ........ અસ્તિ। (કોણ રોગી છે, કોણ પક્ષી છે, કોણ નિરોગી છે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોણ નિરોગી છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અરુક' = રુક (રોગ) વગરનો, એટલે કે નિરોગી. 'કો' એટલે કોણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પક્ષી ........ દ્વારં ગચ્છતિ। (ગૃહં-ગૃહં, દ્વારં-દ્વારં, વનં-વનં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વારં-દ્વારં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી પ્રશ્ન પૂછવા માટે ઘરે-ઘરે એટલે કે 'દ્વારે-દ્વારે' ભટકે છે. સંસ્કૃતમાં 'દ્વારં-દ્વારં' વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "એકં એવ ........ પૃચ્છતિ। (ઉત્તરં, પ્રશ્નં, કથામ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રશ્નં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૂછવામાં હંમેશા 'પ્રશ્ન' જ હોય, જવાબ (ઉત્તર) તો મેળવવાનો હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જનાઃ ........ કુર્વન્તિ। (ઉપહાસં, આદરં, સન્માનં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપહાસં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ પક્ષી બોલે ત્યારે લોકો તેની 'મજાક' ઉડાવે છે, જેને સંસ્કૃતમાં 'ઉપહાસ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "કઃ અપિ ........ ન દદાતિ। (પ્રશ્નં, ભોજનં, ઉત્તરં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉત્તરં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી પ્રશ્ન પૂછતું હતું, પણ તેને કોઈ 'જવાબ' (ઉત્તર) આપતું નહોતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પક્ષી ........ ભવતિ। (પ્રસન્નઃ, નિરાશઃ, ક્રોધિતઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિરાશઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે આપણને કોઈ પ્રશ્નનો જવાબ ન મળે, ત્યારે આપણે 'ઉદાસ' થઈએ. ઉદાસ એટલે 'નિરાશ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સઃ વનં ગચ્છતિ ........ ચ ઉપવિશતિ। (ગૃહે, વૃક્ષે, જલે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વૃક્ષે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી હંમેશા 'ઝાડ' પર બેસે. વૃક્ષ પર = વૃક્ષે (સપ્તમી વિભક્તિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વૃક્ષસ્ય ........ વૈદ્યર્ષિઃ વાગ્ભટ્ટઃ અસ્તિ। (ઉપરિ, સમીપે, અધઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અધઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઋષિમુનિઓ ઝાડની 'નીચે' બેસીને તપ કરતા. 'અધઃ' એટલે નીચે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ઋષિઃ પક્ષીણઃ ........ શ્રૃણોતિ। (રૂપં, વચનં, પાદં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વચનં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાંભળવાનું હંમેશા 'વચન' અથવા 'વાણી' (બોલેલું) જ હોય. શ્રૃણોતિ = સાંભળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સઃ વદતિ - 'યઃ ........ ભોજનં કરોતિ।' (હિતભુક, વિષભુક, મિષ્ટભુક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિતભુક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિતકારી ભોજન કરનારને 'હિતભુક' કહેવાય. હિત + ભુક (ખાનાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "યઃ ........ ભોજનં કરોતિ સઃ નિરોગઃ ભવતિ। (અધિકં, મિતભુક, લવણભુક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિતભુક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મિત' એટલે 'લિ-મિત' (Limit) માં ખાનાર. માપસરનું ભોજન એટલે મિતભુક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "યઃ ........ ભોજનં કરોતિ સઃ અરુક ભવતિ। (ઋતુભુક, રાત્રિભુક, શયનભુક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઋતુભુક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઋતુ અનુસાર ભોજન કરનાર એટલે 'ઋતુભુક'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "હિતભુક અર્થાત્ ........ ભોજનં કરોતિ। (હિતકારી, અહિતકારી, અલ્પં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિતકારી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શબ્દમાં જ જવાબ છે! હિત-ભુક = હિતકારી ભોજન કરનાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "મિતભુક અર્થાત્ ........ માત્રાયાં ભોજનં કરોતિ। (અધિક, અલ્પ, ઉચિત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉચિત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિતભુક એટલે યોગ્ય અથવા ઉચિત માત્રામાં ખાનાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ઋતુભુક અર્થાત્ ઋતુ અનુસારં ........ કરોતિ। (શયનં, ગમનં, ભોજનં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભોજનં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ આખો પાઠ ખાવા-પીવાની ટેવો પર આધારિત છે, એટલે જવાબ 'ભોજનં' જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સઃ એવ ........ અસ્તિ। (રોગી, નિરુગઃ, પક્ષી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિરુગઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે યોગ્ય ખાય છે તે 'નિરુગઃ' (રોગ વગરનો) રહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "સંતુષ્ટઃ પક્ષી ........ સમીપં આગચ્છતિ। (ગૃહસ્ય, ઋષેઃ, વનસ્ય)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઋષેઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષીને જવાબ ઋષિ પાસેથી મળ્યો, એટલે તે 'ઋષિની પાસે' (ઋષેઃ સમીપં) જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "પક્ષી ઋષિં ........। (નમતિ, ત્યજતિ, હસતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નમતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્ઞાન આપનાર ગુરુ કે ઋષિને હંમેશા 'નમન' કરાય. નમતિ = નમે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "અનન્તરં પક્ષી ........ ગચ્છતિ। (વનં, સ્વસ્થાનં, આકાશં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વસ્થાનં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામ પૂરું થયા પછી પક્ષી 'પોતાના સ્થાને' (સ્વ-સ્થાનં) પાછું ફરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "'અટતિ' શબ્દસ્ય અર્થઃ ........ અસ્તિ। (ફરે છે, બોલે છે, ખાય છે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફરે છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો, 'અટતિ' એટલે 'અટન કરવું' અથવા ભ્રમણ કરવું (ફરવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "પક્ષી ........ પશ્યતિ। (કિંચિત્, કમપિ, કોઽપિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઽપિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી 'કોઈને પણ' (કો+અપિ) જોતું નથી/જવાબ મળતો નથી તે અર્થમાં વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "'અરુક' શબ્દસ્ય વિરુદ્ધાર્થી શબ્દઃ ........ અસ્તિ। (નિરુગઃ, રોગી, સ્વસ્થઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોગી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અરુક = નિરોગી. તો તેનું ઉલટું (વિરુદ્ધાર્થી) થાય 'રોગી'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વાગ્ભટ્ટઃ ........ અસ્તિ। (વૈદ્યર્ષિઃ, રાજા, કવિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વૈદ્યર્ષિઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાગ્ભટ્ટ આયુર્વેદના જાણકાર હતા, માટે તેમને 'વૈદ્ય-ઋષિ' (વૈદ્યર્ષિઃ) કહેવામાં આવ્યા છે.</p></div>"
+    }
+  ]
+}
