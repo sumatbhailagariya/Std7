@@ -206,3 +206,111 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "વાર્તાલાપ: (Vartalapah)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ચેતન: _________ નમસ્કાર:। (ભાવિનિ, ભાવિની, ભાવિના)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભાવિનિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં સંબોધન કરતી વખતે 'ઇ' કારાંત સ્ત્રીલિંગમાં હ્રસ્વ 'િ' થઈ જાય છે. જેમ કે, ભાવિનીનું 'ભાવિનિ'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ભાવિની: ચેતન, _________! સર્વં કુશલં વા? (આગચ્છતુ, ગચ્છતુ, પઠતુ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આગચ્છતુ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ ઘરે આવે ત્યારે 'આગચ્છતુ' (આવો) કહેવાય, 'ગચ્છતુ' (જાઓ) નહીં! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ભાવિની: _________ સ્વીકરોતુ। (ભોજનમ્, જલમ્, દુગ્ધમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતીય સંસ્કૃતિમાં મહેમાન આવે ત્યારે સૌથી પહેલા 'જલમ્' (પાણી) ધરવામાં આવે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "ભોજનં _________ એવ અસ્તિ। (સિદ્ધમ્, અસિદ્ધમ્, પક્વમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સિદ્ધમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સિદ્ધમ્' એટલે તૈયાર (Ready). ભોજન તૈયાર હોય ત્યારે આ શબ્દ વપરાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "કૃપયા _________ કરોતુ। (પરિવેષણમ્, ઉપવેશનમ્, લેખનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પરિવેષણમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભોજન તૈયાર હોય ત્યારે તેને પીરસવા માટે 'પરિવેષણમ્' શબ્દ વપરાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ભોજને _________ અપિ અસ્તિ। (વ્યજનમ્, પુસ્તકમ્, લેખની)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યજનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વ્યજનમ્' એટલે શાક. યાદ રાખજો, જો 'વ્યજન' (હલંત વગર) હોય તો પંખો પણ થાય, પણ અહીં ભોજનની વાત છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ભાવિની: _________ અપિ અસ્તિ। (મોદક:, લવણમ્, કટું)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોદક:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગણપતિજીનો પ્રિય 'મોદક:' એટલે લાડુ. ભોજનમાં મીઠાઈ તરીકે મોદક છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "તક્રમ્ _________ વા? (આવશ્યકં, અનાવશ્યકં, સિદ્ધમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આવશ્યકં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ વસ્તુની જરૂરિયાત પૂછવા માટે 'આવશ્યકં' (જરૂરી) વપરાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "એકાં _________ દદાતુ। (રોટિકામ્, મોદકમ્, તક્રમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોટિકામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એકાં' સ્ત્રીલિંગ વિશેષણ છે, તેથી તેની સાથે સ્ત્રીલિંગી નામ 'રોટિકામ્' જ આવે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "અવલેહ: _________ અસ્તિ। (આવશ્યક:, આવશ્યકમ્, આવશ્યકા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આવશ્યક:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અવલેહ:' પુલ્લિંગ શબ્દ છે, તેથી તેની સાથે 'આવશ્યક:' (વિસર્ગ વાળું) વપરાશે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ઈદાનીં _________ દદાતુ। (ઓદનમ્, રોટિકામ્, વ્યજનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઓદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોટલી પછી સામાન્ય રીતે ભાત લેવામાં આવે છે. સંસ્કૃતમાં ભાતને 'ઓદનમ્' કહે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સ્વીકરોતુ। _________ અપિ અસ્તિ। (દાલમ્, તક્રમ્, જલમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દાલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાત (ઓદનમ્) ની સાથે હંમેશા 'દાલમ્' (દાળ) હોય જ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ભોજનં _________ અસ્તિ। (રુચિકરમ્, અરોચકમ્, દીર્ઘમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રુચિકરમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભોજન ભાવ્યું હોય ત્યારે તેને 'રુચિકરમ્' (સ્વાદિષ્ટ) કહેવામાં આવે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ચતુર્થં પદમ્ 'તક્રમ્' એટલે _________। (છાશ, દહીં, દૂધ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> છાશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: તક્રમ્ = છાશ. જમ્યા પછી છાશ પીવી સ્વાસ્થ્ય માટે સારી છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "ચેતન: ભાવિન્યા: _________ અસ્તિ। (ભ્રાતા, પિતા, પુત્ર:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભ્રાતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પ્રકરણમાં ચેતન અને ભાવિની ભાઈ-બહેન છે. 'ભ્રાતા' એટલે ભાઈ. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'અવલેહ:' શબ્દનો અર્થ _________ થાય છે। (અથાણું, પાપડ, શાક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અથાણું</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અ - અ એટલે 'અ'વલેહ: અને 'અ'થાણું. આ રીતે જોડી બનાવી યાદ રાખો! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ભાવિની ચેતનને _________ કરવાનું કહે છે। (ઉપવેશનમ્, શયનમ્, ધાવનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપવેશનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉપવિશતુ' ક્રિયાપદ પરથી 'ઉપવેશનમ્' એટલે બેસવું. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'સિદ્ધમ્ એવ અસ્તિ' એટલે _________। (તૈયાર જ છે, તૈયાર નથી, તૈયાર થશે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તૈયાર જ છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એવ' એટલે 'જ'. સિદ્ધમ્ એટલે તૈયાર. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ચાયં _________ વા? (શર્કરા, જલમ્, કૌફી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કૌફી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ પૂછે 'ચા કે કોફી?' ત્યારે સંસ્કૃતમાં 'ચાયં કૌફી વા?' વપરાય છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ચેતન: 'કિમપિ માસ્તુ' - આ વાક્યમાં 'કિમપિ' એટલે _________। (કંઈ પણ, ક્યારેય, કેવી રીતે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કંઈ પણ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કિમ્ + અપિ = કંઈ પણ. માસ્તુ એટલે રહેવા દો/નથી જોઈતું. (NJ Classes)</p></div>"
+    }
+  ]
+}
