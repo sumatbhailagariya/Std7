@@ -580,3 +580,111 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "ચટક! ચટક! (ચકલી! ચકલી!)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ચટક! ચટક! રે .......! (ચટક, કાક, મયૂર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચટક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ કાવ્યનું મુખ્ય પાત્ર ચકલી છે, જેને સંસ્કૃતમાં 'ચટક' કહેવાય છે. શરૂઆતની પંક્તિ જ યાદ રાખો: ચટક! ચટક! રે ચટક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ત્વં ....... નિવસસિ. (આકાશે, નીડે, જલે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નીડે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષીઓ હંમેશા માળામાં રહે છે. સંસ્કૃતમાં 'નીડ' એટલે માળો અને 'નીડે' એટલે માળામાં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ત્વં ....... ડયસે. (કષ્ટેન, સુખેન, ભયેન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સુખેન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાવ્યની પંક્તિ મુજબ ચકલી માળામાં રહીને સુખપૂર્વક ઊડે છે. 'સુખેન' એટલે આનંદથી/સુખથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "....... વિમલે વિપુલે ગગને. (વિહરસિ, ગચ્છસિ, પઠસિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિહરસિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આકાશમાં ફરવા માટે સંસ્કૃતમાં 'વિહરસિ' ક્રિયાપદ વપરાય છે, જેનો અર્થ વિહાર કરવો અથવા વિહરવું થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નાસ્તિ ....... વારયિતા. (પુસ્તકમ્, ભોજનમ્, જનયિતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જનયિતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વારયિતા' એટલે રોકનાર. વિશાળ આકાશમાં ચકલીને રોકનાર કોઈ માણસ (જનયિતા) નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ત્વં ....... ફલાનિ ખાદસિ. (કટુનિ, મધુરાણિ, લવણમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મધુરાણિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષીઓ હંમેશા મીઠાં ફળ ખાવાનું પસંદ કરે છે. 'મધુર' એટલે મીઠું, અને તેના ફળ માટે 'મધુરાણિ' વપરાયું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "માતાપિતરાવિહ ....... (અસ્તિ, સન્તિ, ન સ્તઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ન સ્તઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ્તઃ' એ દ્વિવચન છે (માતા-પિતા બે છે). 'ન સ્તઃ' એટલે કે તેઓ અહીં નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "એકાકી ખલુ ....... અહમ્. (ખિન્નો, પ્રસન્નઃ, બાલકઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખિન્નો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માતા-પિતા ઘરે ન હોવાથી બાળક એકલો (એકાકી) હોવાથી 'ખિન્ન' (દુઃખી) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "એહિ સમીપં ....... ચટક! (ચિંચિવં, કૂજસિ, ગાયસિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચિંચિવં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચિંચિવં' એ ચકલીનો અવાજ (ચીં-ચીં) દર્શાવે છે. બાળક તેને પાસે બોલાવવા આ શબ્દ વાપરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "તુભ્યં ....... દદામિ. (દુગ્ધમ્, બહુધાન્યમ્, જલમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બહુધાન્યમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચકલીને ખાવા માટે બાળક 'ધાન્ય' (ચણ) આપવાની વાત કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "....... સ્વીકુરુ પીબ રે વારિ. (ભોજનમ્, ફલમ્, ચણકં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચણકં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચણકં' એટલે ચણ અથવા અનાજના દાણા. કાવ્ય પંક્તિ છે: 'ચણકં સ્વીકુરુ પીબ રે વારિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ત્વં પુનરપિ ....... ચિંચિવં ચિંચિવં. (ગાય, રટ, કુરુ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રટ' એટલે વારંવાર બોલવું. બાળક ચકલીને ફરીથી ચીં-ચીં રટણ કરવાનું કહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "તોષય માં કુરુ ....... (મોદમ્, કોપમ્, રોદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોદમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તોષય' એટલે સંતોષ આપવો અથવા ખુશ કરવું. 'મોદમ્' એટલે આનંદ. મને આનંદ આપ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પાઠય મામપિ ....... ભાષામ્. (સંસ્કૃત, તવ, મમ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળક ચકલીની બોલી શીખવા માંગે છે. 'તવ' એટલે તારી (ચકલીની).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિમલે વિપુલે ....... ત્વં વિહરસિ. (આકાશે, ગગને, ભૂમૌ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગગને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુસ્તકની પંક્તિ મુજબ આકાશ માટે 'ગગને' શબ્દ વપરાયો છે. ત્રણેય શબ્દો (વિમલે, વિપુલે, ગગને) સપ્તમી વિભક્તિમાં છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ચટકઃ ....... કૂજતિ. (મીનમ્, ચિંચિવં, કલરવમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચિંચિવં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં ચકલીના અવાજને 'ચિંચિવં' (ચીં-ચીં) તરીકે ઓળખવામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "મા કુરુ ....... (મોદમ્, કોપમ્, હાસ્યમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોપમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મા' એટલે નહીં અને 'કોપમ્' એટલે ગુસ્સો. ચકલીને ગુસ્સો ન કરવા બાળક વિનંતી કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "નીડે ....... ત્વં નિવસસિ. (દુઃખેન, કષ્ટેન, સુખેન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સુખેન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાવ્યની બીજી પંક્તિમાં 'નીડે નિવસસિ સુખેન ડયસે' આવે છે, જેનો અર્થ સુખથી રહેવું થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "બાલકઃ ચટકાય ....... દદાતિ. (જલમ્, ધાન્યમ્, ફલમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધાન્યમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બહુધાન્યમ્' શબ્દ પરથી 'ધાન્યમ્' યાદ રાખવું, જે બાળક ચકલીને ચણ તરીકે આપે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ચટક! રે ચટક! ત્વં ....... અસિ. (વિહગ, મૃગ, જલચર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિહગ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વિહગ' એટલે પક્ષી. આકાશમાં વિહાર કરનારને પક્ષી/વિહગ કહેવામાં આવે છે.</p></div>"
+    }
+  ]
+}
