@@ -447,3 +447,136 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "હાસ્યયોગઃ (રમુજી ટુચકાઓ)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "આપણિકઃ ______ પ્રતિ વદતિ - 'એતત્ યન્ત્રં ક્રીણાતુ' । (ગ્રાહકં / મિત્રં / છાત્રં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગ્રાહકં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘આપણિકઃ’ એટલે વેપારી, અને વેપારી હંમેશા ‘ગ્રાહક’ સાથે જ વાત કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એતસ્ય યન્ત્રસ્ય કા ______ અસ્તિ? (મૂલ્યમ્ / વિશેષતા / ગતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિશેષતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવી વસ્તુ લેતી વખતે આપણે તેની ‘ખાસિયત’ એટલે કે ‘વિશેષતા’ પૂછીએ છીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "એતત્ યન્ત્રં ભવતઃ ______ પ્રતિશતમ્ કાર્યભારં અલ્પં કરિષ્યતિ। (પશ્ચાશત્ / વિંશતિઃ / એકાદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પશ્ચાશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘પશ્ચાશત્’ એટલે 50. યંત્ર કામ અડધું (50%) કરી નાખે છે તેવો ટુચકો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "ગ્રાહકઃ વદતિ - 'તર્હિ કૃપયા ______ યન્ત્રે દદાતુ' । (એકમ્ / દ્વે / ત્રીણિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગ્રાહક વિચારે છે કે જો એક યંત્ર 50% કામ ઘટાડે, તો બે (દ્વે) યંત્ર લેવાથી 100% કામ પતી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શિક્ષકઃ છાત્રસ્ય ______ દૃષ્ટ્વા વદતિ। (ગૃહકાર્યમ્ / મુખમ્ / હસ્તમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગૃહકાર્યમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હોમવર્કને સંસ્કૃતમાં ‘ગૃહકાર્યમ્’ કહેવાય, જે શિક્ષક તપાસે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ભવતઃ ગૃહકાર્યે બહવઃ ______ । (ગુણાઃ / દોષાઃ / લેખાઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દોષાઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભૂલોને સંસ્કૃતમાં ‘દોષાઃ’ કહેવામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એતાન દોષાન ભવાન ______ એવ કરોતિ। (એકઃ / સહ / તૌ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિક્ષક કહે છે કે આ બધી ભૂલો તમે ‘એકલા’ જ કરો છો (એકઃ એવ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "મમ ______ અપિ ગૃહકાર્યે સહાયતામ્ કરોતિ। (માતા / ભગિની / પિતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પિતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિદ્યાર્થીના પિતા હોમવર્ક કરી આપતા હતા એટલે જ ઘણી બધી ભૂલો હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "______ વિત્તકોષે લુણ્ઠનં કરોતિ। (ચૌરદ્વયમ્ / જનસમૂહઃ / સૈનિકઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચૌરદ્વયમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘ચૌર’ એટલે ચોર અને ‘દ્વયમ્’ એટલે બે. બે ચોરો બેંક લૂંટે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ચૌરદ્વયમ્ ______ લુણ્ઠનં કરોતિ। (ગૃહે / વિત્તકોષે / મંદિરે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિત્તકોષે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘વિત્ત’ એટલે નાણું (પૈસા) અને ‘કોષ’ એટલે ભંડાર, એટલે કે બેંક (Bank).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ગૃહમ્ આગત્ય દ્વિતીયઃ ચૌરઃ વદતિ - 'કિયત્ ______ પ્રાપ્તમ્?' (ધનમ્ / ભોજનમ્ / જલમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચોરી કર્યા પછી ચોર હંમેશા ‘ધન’ કેટલું મળ્યું તેની જ વાત કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "તસ્ય જ્ઞાનાર્થં ______ કરૌમિ। (ભોજનમ્ / ગણનામ્ / પઠનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગણનામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પૈસા કેટલા છે તે જાણવા માટે ‘ગણના’ (ગણતરી) કરવી પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "______ મા કુરુ। (વ્યર્થશ્રમમ્ / અભ્યાસમ્ / કાર્યમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યર્થશ્રમમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બીજો ચોર આળસુ હતો, એટલે તે ગણતરી કરવાની મહેનતને ‘વ્યર્થ શ્રમ’ કહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "______ વાર્તા આગમિષ્યતિ એવ। (પુસ્તકે / સમાચારપત્રે / ચિત્રપટલે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાચારપત્રે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચોરીના સમાચાર ‘સમાચારપત્રે’ (છાપામાં) જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શ્વઃ સમાચારપત્રે વાર્તા ______ । (લેખિષ્યતિ / આગમિષ્યતિ / ગમિષ્યતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આગમિષ્યતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘આગમિષ્યતિ’ એટલે ‘આવશે’ (ભવિષ્યકાળ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "શંભુનાથઃ વદતિ - 'મમ પત્ની મમ ભોજનસ્ય ______ એવ ભોજનં કરોતિ' । (પૂર્વમ્ / પશ્ચાત્ / સહ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પશ્ચાત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘પશ્ચાત્’ એટલે પછી. અહીં પત્ની જમ્યા પછી જમે છે તેવો ઉલ્લેખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "તતઃ ભવાન પત્ન્યા સહ ભોજનં ન ______ ? (કરોતિ / વદતિ / પઠતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કરોતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભોજન કરવાની ક્રિયા માટે ‘કરોતિ’ ક્રિયાપદ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "આવયોઃ એકા એવ ______ અસ્તિ। (કૃત્રિમદન્તાવલી / લેખની / કૂપી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કૃત્રિમદન્તાવલી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘કૃત્રિમદન્તાવલી’ એટલે દાંતનું ચોકઠું. પતિ-પત્ની બંને પાસે એક જ ચોકઠું હતું એટલે વારાફરતી જમતા હતા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "રત્નાકરઃ રમાનાથં પ્રતિ વદતિ - '______ પત્ની મમ ભોજનસ્ય પશ્ચાત્ ભોજનં કરોતિ' । (તવ / મમ / સહ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મમ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘મમ’ એટલે મારી. પોતાની પત્નીની વાત કરવા માટે ‘મમ’ વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વેપારીએ ગ્રાહકને યંત્ર ખરીદવા માટે કયું ક્રિયાપદ વાપર્યું? (ગચ્છતુ / ક્રીણાતુ / પઠતુ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્રીણાતુ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘ક્રીણાતુ’ એટલે ‘ખરીદો’ (ખરીદવાની આજ્ઞા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "ચોર કેટલા હતા? (એકઃ / દ્વૌ / ત્રયઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વૌ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘ચૌરદ્વયમ્’ શબ્દમાં ‘દ્વયમ્’ એટલે બે (2) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "શંભુનાથની પત્ની કેમ મોડી જમતી હતી? કારણ કે તેમની પાસે એક જ ______ હતી. (થાલિકા / કૃત્રિમદન્તાવલી / ચમસઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કૃત્રિમદન્તાવલી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ ટુચકાનો મુખ્ય શબ્દ ‘કૃત્રિમદન્તાવલી’ (નકલી દાંત) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "‘ક્રીણાતુ’ શબ્દનો ગુજરાતી અર્થ ______ થાય. (વેચો / ખરીદો / જુઓ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરીદો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મૂળ ધાતુ ‘ક્રી’ એટલે ખરીદવું, તેના પરથી ‘ક્રીણાતુ’ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "‘વિત્તકોષઃ’ શબ્દનો અર્થ ______ છે. (શાળા / પુસ્તકાલય / બેંક)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બેંક</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિત્ત = પૈસા, કોષ = ભંડાર. જ્યાં પૈસાનો ભંડાર હોય તે એટલે બેંક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "ગ્રાહક કેટલા યંત્રો માંગે છે? (એકમ્ / દ્વે / પશ્ચાશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગ્રાહક મૂર્ખ હતો, એટલે તેને બે યંત્રો (દ્વે) જોઈતા હતા જેથી બધું કામ પતી જાય.</p></div>"
+    }
+  ]
+}
