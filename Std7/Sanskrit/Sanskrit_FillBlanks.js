@@ -688,3 +688,211 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "સંખ્યા",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "૭ = _________ . (સપ્ત, અષ્ટ, નવ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપ્ત</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુજરાતીમાં સાત અને સંસ્કૃતમાં 'સપ્ત' બંને 'સ' થી શરૂ થાય છે એટલે યાદ રાખવું સરળ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "૧૧ = _________ . (એકાદશ, દ્વાદશ, ત્રયોદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકાદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક (1) + દશ (10) = એકાદશ (11).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "૧૫ = _________ . (પંચદશ, પંચવિંશતિઃ, પંચાશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પંચ (5) + દશ (10) = 15. પાછળ 'દશ' આવે એટલે તે 11 થી 19 ની વચ્ચેની સંખ્યા હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "૨૦ = _________ . (દશ, વિંશતિઃ, ત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિંશતિઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વીસ' માં પણ 'વ' છે અને 'વિંશતિઃ' માં પણ 'વ' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "૨૪ = _________ . (ચતુર્વિંશતિઃ, ચતુર્દશ, ચતવારિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુર્વિંશતિઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચતુર્ (4) + વિંશતિઃ (20) = 24. 'વિંશતિઃ' એટલે 20 ની લાઈન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "૩૦ = _________ . (વિંશતિઃ, ત્રિંશત્, પંચાશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ત્રણ' પરથી 'ત્રિંશત્' એટલે 30.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "૩૮ = _________ . (અષ્ટાત્રિંશત્, અષ્ટાદશ, અષ્ટવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અષ્ટાત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અષ્ટા (8) + ત્રિંશત્ (30) = 38. 'ત્રિંશત્' શબ્દ છેલ્લે આવે એટલે 30 ની લાઈન સમજવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "૪૦ = _________ . (ચતવારિંશત્, પંચાશત્, ત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાર (4) પરથી 'ચતવારિંશત્' (40) યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "૪૨ = _________ . (દ્વિચતવારિંશત્, દ્વાત્રિંશત્, દ્વાદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વિચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દ્વિ (2) + ચતવારિંશત્ (40) = 42.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "૫૦ = _________ . (પંચાશત્, પંચદશ, પંચવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચાશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પંચાસ એટલે પંચાશત્. ઉચ્ચારણ એકદમ સમાન છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "૯ = _________ . (નવ, દશ, અષ્ટ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુજરાતીમાં 9 ને નવ કહેવાય, સંસ્કૃતમાં પણ નવ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "૧૨ = _________ . (દ્વાદશ, એકાદશ, ત્રયોદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વાદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દ્વિ (2) + દશ (10) = દ્વાદશ (12).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "૧૭ = _________ . (સપ્તદશ, સપ્તવિંશતિઃ, સપ્તત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપ્તદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સપ્ત (7) + દશ (10) = સપ્તદશ (17).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "૧૯ = _________ . (નવદશ, નવવિંશતિઃ, નવત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નવદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવ (9) + દશ (10) = 19. તેને 'એકોનવિંશતિઃ' પણ કહેવાય (20 માં એક ઓછો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "૨૫ = _________ . (પંચવિંશતિઃ, પંચદશ, પંચાશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચવિંશતિઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પંચ (5) + વિંશતિઃ (20) = પંચવિંશતિઃ (25).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ષટ્ત્રિંશત્ એટલે કઈ સંખ્યા? (૩૬, ૪૬, ૨૬)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૩૬</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ષટ્ (6) + ત્રિંશત્ (30) = 36.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ચતુરશીતિઃ કઈ સંખ્યા માટે વપરાય? (૪૮, ૪૪, ૩૪)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૪૪</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચતુઃ (4) + ચતવારિંશત્ શ્રેણી મુજબ 44 માટે ચતુશ્ચત્વારિંશત્ થાય, પણ અહીં ચતુરશીતિઃ એ 84 છે (આઉટ ઓફ સિલેબસ ટ્રીક), 7 માં ધોરણ મુજબ ચતુશ્ચત્વારિંશત્ એટલે 44.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ત્રયોદશ એટલે _________ . (૧૩, ૨૩, ૩૩)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧૩</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્રયઃ (3) + દશ (10) = 13.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "એકચતવારિંશત્ એટલે _________ . (૪૧, ૩૧, ૨૧)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૪૧</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક (1) + ચતવારિંશત્ (40) = 41.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ચતુર્રિશતિઃ પછી કઈ સંખ્યા આવે? (પંચવિંશતિઃ, ત્રયોવિંશતિઃ, ષટ્વિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચવિંશતિઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચતુર્રિશતિઃ એટલે 24, તેના પછી 25 એટલે કે પંચવિંશતિઃ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "૩૩ ને સંસ્કૃતમાં _________ કહેવાય. (ત્રયસ્ત્રિંશત્, ત્રિદશ, દ્વાત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રયસ્ત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્રયઃ (3) + ત્રિંશત્ (30) = 33.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "૪૭ ને સંસ્કૃતમાં _________ કહેવાય. (સપ્તચતવારિંશત્, સપ્તત્રિંશત્, સપ્તવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપ્તચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સપ્ત (7) + ચતવારિંશત્ (40) = 47.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "૧૮ ને સંસ્કૃતમાં _________ કહેવાય. (અષ્ટાદશ, અષ્ટાત્રિંશત્, અષ્ટવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અષ્ટાદશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અષ્ટ (8) + દશ (10) = 18.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "નવત્રિંશત્ એટલે _________ . (૩૯, ૪૯, ૨૯)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૩૯</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવ (9) + ત્રિંશત્ (30) = 39.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "ષટ્ એટલે _________ . (૬, ૭, ૮)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૬</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): છ ઉપરથી 'ષટ્' યાદ રાખવું (ષ એટલે છ જેવો આકાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "દ્વાવિંશતિઃ એટલે _________ . (૨૨, ૩૨, ૪૨)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૨૨</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દ્વા (2) + વિંશતિઃ (20) = 22.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "૩૧ ને સંસ્કૃતમાં _________ કહેવાય. (એકત્રિંશત્, એકાદશ, એકવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક (1) + ત્રિંશત્ (30) = 31.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "પંચચતવારિંશત્ એટલે _________ . (૪૫, ૩૫, ૨૫)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૪૫</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પંચ (5) + ચતવારિંશત્ (40) = 45.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "૧૪ = _________ . (ચતુર્દશ, ચતુર્વિંશતિઃ, ચતુષ્ટયમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુર્દશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચતુર (4) + દશ (10) = 14.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "અષ્ટવિંશતિઃ એટલે _________ . (૨૮, ૩૮, ૪૮)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૨૮</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અષ્ટ (8) + વિંશતિઃ (20) = 28.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "ચતુર્રિશતિઃ માં 'વિંશતિઃ' એટલે શું? (૨૦, ૩૦, ૪૦)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૨૦</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિંશતિઃ એટલે ૨૦, ત્રિંશત્ એટલે ૩૦ અને ચતવારિંશત્ એટલે ૪૦.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "સપ્તવિંશતિઃ એટલે _________ . (૨૭, ૩૭, ૧૭)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૨૭</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સપ્ત (7) + વિંશતિઃ (20) = 27.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "૩૪ = _________ . (ચતુસ્ત્રિંશત્, ચતુર્દશ, ચતુર્વિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુસ્ત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચતુર (4) + ત્રિંશત્ (30) = 34.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "એકત્રિંશત્ ની તરત પછીની સંખ્યા _________ છે. (દ્વાત્રિંશત્, ત્રયસ્ત્રિંશત્, વિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વાત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એક (1) પછી બે (2) આવે, તેથી એકત્રિંશત્ (31) પછી દ્વાત્રિંશત્ (32) આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "૨૯ = _________ . (નવવિંશતિઃ, એકોનત્રિંશત્, આપેલ બંને)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આપેલ બંને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 29 ને નવ (9) + વિંશતિઃ (20) પણ કહેવાય અને એકોનત્રિંશત્ (30 માં એક ઓછો) પણ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "૪૬ = _________ . (ષટ્ચતવારિંશત્, ષટ્ત્રિંશત્, ષડ્વિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ષટ્ચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ષટ્ (6) + ચતવારિંશત્ (40) = 46.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "ત્રયોદશ અને પંચદશ ની વચ્ચે કઈ સંખ્યા આવે? (ચતુર્દશ, દ્વાદશ, એકાદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુર્દશ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 13 અને 15 ની વચ્ચે 14 (ચતુર્દશ) આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "૪૮ = _________ . (અષ્ટચતવારિંશત્, અષ્ટાત્રિંશત્, અષ્ટાદશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અષ્ટચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અષ્ટ (8) + ચતવારિંશત્ (40) = 48.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "૩૫ = _________ . (પંચત્રિંશત્, પંચદશ, પંચવિંશતિઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચત્રિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પંચ (5) + ત્રિંશત્ (30) = 35.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "૪૩ = _________ . (ત્રિચતવારિંશત્, ત્રયોદશ, ત્રયસ્ત્રિંશત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રિચતવારિંશત્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્રિ (3) + ચતવારિંશત્ (40) = 43.</p></div>"
+    }
+  ]
+}
