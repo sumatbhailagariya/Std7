@@ -1262,3 +1262,161 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "અહમ્ અપિ વિદ્યાલયં ગમિષ્યામિ (હું પણ શાળાએ જઈશ)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "માલિની સ્વપ્રતિવેશિનીં ........... પ્રતિ કથયતિ. (ગિરિજામ્, દર્શનામ્, માલતીમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગિરિજામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠની શરૂઆતમાં જ માલિની તેની પડોશી 'ગિરિજા' સાથે વાત કરે છે. યાદ રાખો: માલિની + પડોશી = ગિરિજા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ગિરિજાએ માલિનીને ........... માટે પૂછ્યું હતું. (ભોજનાર્થમ, કાર્યાર્થમ, ક્રીડનાર્થમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કાર્યાર્થમ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કામ' માટે સંસ્કૃત શબ્દ 'કાર્ય' છે, તેથી કામ માટે એટલે 'કાર્યાર્થમ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "દર્શના ........... ગૃહાણાં કાર્યં કરોતિ સ્મ. (પઞ્ચ-ષડ્, દ્વિ-ત્રિ, અષ્ટ-દશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પઞ્ચ-ષડ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દર્શના 5-6 (પંચ-ષડ્) ઘરોમાં કામ કરતી હતી. આ આંકડો વારંવાર પરીક્ષામાં પૂછાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "દર્શનાયા: પુત્રી ........... વર્ષદેશીયા આસીત્. (પઞ્ચ, અષ્ટ, દશ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અષ્ટ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ મુજબ નાની બાળકીની ઉંમર 8 વર્ષ એટલે કે 'અષ્ટ' વર્ષ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શિક્ષા સર્વેષાં બાલાનાં ........... અધિકાર: અસ્તિ. (મૌલિક:, સામાન્ય:, સામાજિક:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મૌલિક:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભણતર એ 'મૂળભૂત' હક છે, જેને સંસ્કૃતમાં 'મૌલિક અધિકાર' કહેવાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "દર્શનાયા: પુત્રી ........... વાદનસહિતં કરતલવાદનસહિતં નૃત્યતિ. (ઉચ્ચૈ:, મન્દમ્, નીચૈ:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉચ્ચૈ:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આનંદમાં આવીને બાળકી 'મોટેથી' (ઉચ્ચૈ:) હસીને તાલીઓ પાડે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "અદ્યત્વે શિક્ષા ........... અધિકાર: ભવતિ. (સર્વેષાં બાલાનામ્, કેવલં ધનિકાનામ્, કેવલં પુરૂષાણામ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સર્વેષાં બાલાનામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: RTE મુજબ શિક્ષણ 'બધા જ' (સર્વેષાં) બાળકો માટે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ગિરિજાયા: ગૃહસહાયિકા કા આસીત્? (માલિની, દર્શના, સવિતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દર્શના</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામવાળી બહેનનું નામ 'દર્શના' હતું જે માલિનીને ત્યાં કામ શોધવા આવી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સરકારે ........... વર્ષત: પૂર્વં સર્વેષાં બાલાનાં કૃતે શિક્ષા ઘોષિતા. (ષડ્, અષ્ટ, દસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ષડ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 6 વર્ષથી (ષડ્ વર્ષત:) 14 વર્ષ સુધીના બાળકો માટે મફત શિક્ષણની જોગવાઈ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સર્વકારેણ ........... રક્ષણાય ઘોષણા કૃતા. (ધનિકાનામ્, બાલાનામ્, વૃદ્ધાનામ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાલાનામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ આખો પાઠ બાળકોના (બાલાનામ્) ભણતર અને રક્ષણ વિશે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "દર્શના ........... હસ્તં જોડયિત્વા માલિનીં પૃચ્છતિ. (એકં, દ્વૌ, ઉભૌ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉભૌ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિનંતી કરતી વખતે 'બંને' હાથ જોડવામાં આવે, જેને સંસ્કૃતમાં 'ઉભૌ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "આ પાઠમાં 'પ્રતિવેશિની' શબ્દનો અર્થ ........... થાય છે. (બહેનપણી, પડોશી, માતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પડોશી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રતિ + વેશ (રહેઠાણ) = બાજુમાં રહેનાર એટલે 'પડોશી'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "દર્શનાયા: પુત્રી કથયતિ - 'અહમ્ અપિ ........... ગમિષ્યામિ'. (વિદ્યાલયં, ઉદ્યાનં, ગૃહં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિદ્યાલયં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ વાક્ય પાઠનું શીર્ષક જ છે! ગમિષ્યામિ એટલે જઈશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "શિક્ષા મૌલિક અધિકાર: છે, એ વાત કોણે કહી? (માલિનીએ, ગિરિજાએ, દર્શનાએ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માલિનીએ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિનીએ જ દર્શનાને અવેરનેસ આપી હતી કે ભણવું એ બાળકોનો હક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "........... સર્વશુલ્કહીનં પ્રાપ્તુમ અર્હન્તિ. (પુસ્તકાનિ, ભોજનમ્, વસ્ત્રાણિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પુસ્તકાનિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરકારી શાળામાં 'પુસ્તકાનિ' (પુસ્તકો) મફત મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "દર્શનાની પુત્રી ........... સાથે નાચવા લાગી. (ગીત, કરતલવાદન, રડવા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કરતલવાદન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કરતલવાદન એટલે કે 'તાળીઓ પાડવી'. ખુશી વ્યક્ત કરવાની આ રીત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "માલિની ........... દ્વારમ ઉદ્દઘાટયતિ. (ગૃહસ્ય, વિદ્યાલયસ્ય, આપણસ્ય)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગૃહસ્ય</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિની તેના ઘરનું (ગૃહસ્ય) દરવાજો ખોલે છે જ્યારે બેલ વાગે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "શ્વ: એટલે કે ........... (ગઈકાલ, આવતીકાલ, આજે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આવતીકાલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'શ્વ:' એટલે Tomorrow. યાદ રાખો: 'હ્ય:' એટલે ગઈકાલ અને 'અદ્ય' એટલે આજે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "દર્શના કહે છે કે અમારે ........... તો ભોજનની વ્યવસ્થા કરવી પડે છે. (કેવલમ્, અપિ, એવ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેવલમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગરીબ લોકો માટે 'માત્ર' (કેવલમ્) જમવાનું મેળવવું જ મોટો સંઘર્ષ હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ભવત્સદૃશાનામ્ એટલે ........... (તમારા જેવાના, મારા જેવાના, તેઓના)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તમારા જેવાના</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભવત્ (આપ/તમે) + સદૃશ (જેવા) = તમારા જેવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "ગમિષ્યામિ એ કયા લકારનું રૂપ છે? (લટ્, લૃટ્, લઙ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લૃટ્ (ભવિષ્યકાળ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યાં 'સ્ય' (શ્ય) દેખાય તે લૃટ્ લકાર એટલે કે ભવિષ્યકાળ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "........... માલિનીં પૃચ્છતિ. (ગિરિજા, દર્શના, પુત્રી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દર્શના</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિની જ્યારે દરવાજો ખોલે છે ત્યારે દર્શના તેને કામ માટે પૂછે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "બાળકોને મફત ........... પણ આપવામાં આવે છે. (ભોજનમ્, વાહનમ્, ધનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભોજનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મધ્યાહન ભોજન (Mid-day meal) ને સંસ્કૃતમાં 'મધ્યાહ્નભોજનમ્' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "આ પાઠ ........... વિશે જાગૃતિ ફેલાવે છે. (પર્યાવરણ, શિક્ષણ, સ્વચ્છતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શિક્ષણ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વિદ્યાલય' અને 'શિક્ષા' શબ્દો પરથી જ ખબર પડી જાય કે આ શિક્ષણનો પાઠ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "કૃત્વા માં કયો પ્રત્યય છે? (તુમુન્, ક્ત્વા, લ્યપ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્ત્વા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શબ્દના અંતે '-ત્વા' આવે એટલે આંખ બંધ કરીને 'ક્ત્વા' પ્રત્યય લખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "માલિનીની પડોશણનું નામ ........... હતું. (ગિરિજા, દર્શના, સવિતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગિરિજા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માલિની અને ગિરિજા પડોશણો હતી, જ્યારે દર્શના કામવાળી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "........... એ ગરીબો માટે મોટી સમસ્યા છે. (ભણતર, ક્ષુધાપૂર્તિ, ફરવું)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્ષુધાપૂર્તિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્ષુધા (ભૂખ) + પૂર્તિ (સંતોષવી) = પેટ ભરવું. પાઠમાં દર્શના આ જ ચિંતા કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "ચતુર્દશવર્ષપર્યન્તં એટલે ........... વર્ષ સુધી. (૧૦, ૧૪, ૧૬)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧૪</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચતુર્ (૪) + દશ (૧૦) = ૧૪. સિમ્પલ મેથ્સ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "માલિની ........... આશ્ચર્ય સાથે જુએ છે. (ગિરિજાને, દર્શનાને, પુત્રીને)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દર્શનાને</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે દર્શના તેની નાની બાળકીને કામ માટે લાવે છે, ત્યારે માલિની આશ્ચર્યચકિત થઈ જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "........... માં બાળકોને ગણવેશ (Uniform) પણ મળે છે. (વિદ્યાલયે, આપણે, ગૃહે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિદ્યાલયે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગણવેશ (પાઠશાળાપોશાકમ્) હંમેશા શાળામાં જ મળે.</p></div>"
+    }
+  ]
+}
