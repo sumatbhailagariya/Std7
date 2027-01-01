@@ -1054,3 +1054,211 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "સમયઃ (સમય)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "૭:૦૦ ને સંસ્કૃત શબ્દોમાં ........ લખાય છે. (સપ્તવાદનમ્, સાર્ધસપ્તવાદનમ્, સપાદસપ્તવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપ્તવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> જ્યારે પૂરા વાગ્યા હોય ત્યારે સંખ્યાની પાછળ ફક્ત 'વાદનમ્' લગાડો. ૭ એટલે સપ્ત + વાદનમ્ = સપ્તવાદનમ્.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'સપાદ' શબ્દનો ગુજરાતી અર્થ ........ થાય છે. (સવા, સાડા, પોણા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સવા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> યાદ રાખો: 'સ' થી સપાદ અને 'સ' થી સવા. (૧૫ મિનિટ વધારે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "'સાર્ધ' શબ્દનો અર્થ ........ થાય છે. (સવા, સાડા, પોણા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાડા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> યાદ રાખો: 'સા' થી સાર્ધ અને 'સા' થી સાડા. (૩૦ મિનિટ વધારે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "'પાદોન' શબ્દનો અર્થ ........ થાય છે. (સવા, સાડા, પોણા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પોણા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> યાદ રાખો: 'પ' થી પાદોન અને 'પ' થી પોણા. (૧૫ મિનિટ ઓછી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "૫:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદપંચવાદનમ્, સાર્ધપંચવાદનમ્, પાદોનપંચવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદપંચવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૫:૧૫ એટલે સવા પાંચ. સવા = સપાદ, ૫ = પંચ. માટે સપાદપંચવાદનમ્.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "૮:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધઅષ્ટવાદનમ્, સાર્ધાષ્ટવાદનમ્, સપાદાષ્ટવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધાષ્ટવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૮:૩૦ એટલે સાડા આઠ. સાડા = સાર્ધ, ૮ = અષ્ટ. સંધિ મુજબ સાર્ધ + અષ્ટ = સાર્ધાષ્ટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "૯:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનનવવાદનમ્, પાદોનદશવાદનમ્, સપાદદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૯:૪૫ એટલે પોણા દસ. ગુજરાતીમાં જે બોલો તે જ સંસ્કૃતમાં. પોણા = પાદોન, ૧૦ = દશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "૧:૧૫ સમયને સંસ્કૃતમાં ........ લખાય છે. (સપાદએકવાદનમ્, સાર્ધૈકવાદનમ્, સપાદૈકવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદૈકવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સપાદ + એક = સપાદૈક. અહીં સંધિનો નિયમ ખાસ યાદ રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "૨:૩૦ ને સંસ્કૃતમાં ........ કહેવાય છે. (સાર્ધદ્વિવાદનમ્, સપાદદ્વિવાદનમ્, પાદોનદ્વિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધદ્વિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા બે = સાર્ધ + દ્વિ + વાદનમ્. સાડા માટે હંમેશા સાર્ધ વાપરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "૩:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનત્રિવાદનમ્, પાદોનચતુર્વાદનમ્, સાર્ધચતુર્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનચતુર્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૩:૪૫ એટલે પોણા ચાર. પોણા = પાદોન, ચાર = ચતુર્. જે આંકડો પોણામાં આવવાનો હોય તે સંખ્યા લખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "૧૧:૦૦ ને સંસ્કૃતમાં ........ કહેવાય. (એકાદશવાદનમ્, દ્વાદશવાદનમ્, દશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૧૧ એટલે એકાદશ. પૂરા કલાક હોય તો પાછળ વાદનમ્ લગાવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "૪:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધચતુર્વાદનમ્, સપાદચતુર્વાદનમ્, પાદોનચતુર્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદચતુર્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા ચાર = સપાદ (સવા) + ચતુર્ (ચાર). શબ્દોને છૂટા પાડીને યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "૧૨:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધદ્વાદશવાદનમ્, સપાદદ્વાદશવાદનમ્, પાદોનદ્વાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધદ્વાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા બાર = સાર્ધ + દ્વાદશ. ૧૨ ને સંસ્કૃતમાં દ્વાદશ કહેવાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "૬:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનષડ્વાદનમ્, પાદોનસપ્તવાદનમ્, સાર્ધસપ્તવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનસપ્તવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૬:૪૫ એટલે પોણા સાત. માટે પાદોન (પોણા) + સપ્ત (સાત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "૧૦:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધદશવાદનમ્, સપાદદશવાદનમ્, પાદોનદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા દસ = સપાદ + દશ. સવા એટલે સપાદ, યાદ રાખવું જ પડશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "૮:૪૫ એટલે ........ વાગ્યા. (પોણા નવ, સવા આઠ, સાડા આઠ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પોણા નવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૮:૪૫ ને સંસ્કૃતમાં પાદોનનવવાદનમ્ કહેવાય, જેનો ગુજરાતી અર્થ 'પોણા નવ' થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સંસ્કૃતમાં 'કેટલા વાગ્યા?' પૂછવા માટે ........ શબ્દ વપરાય છે. (કતિ વાદનમ્, કતિ સમયઃ, કદા વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કતિ વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> કતિ એટલે 'કેટલા'. સમય પૂછવા માટે હંમેશા 'કતિ વાદનમ્?' વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "૨:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધદ્વિવાદનમ્, સપાદદ્વિવાદનમ્, પાદોનદ્વિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદદ્વિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા બે = સપાદ (૧૫ મિનિટ) + દ્વિ (બે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "૩:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધત્રિવાદનમ્, સપાદત્રિવાદનમ્, પાદોનત્રિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધત્રિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા ત્રણ = સાર્ધ (૩૦ મિનિટ) + ત્રિ (ત્રણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "૧:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનએકવાદનમ્, પાદોનદ્વિવાદનમ્, સાર્ધદ્વિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનદ્વિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૧:૪૫ એટલે 'પોણા બે'. સંસ્કૃતમાં પોણા બે માટે પાદોન + દ્વિ (બે) વપરાશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "૫:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનષડ્વાદનમ્, પાદોનપંચવાદનમ્, સાર્ધષડ્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનષડ્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૫:૪૫ એટલે પોણા છ. જે પછીનો આંકડો આવવાનો હોય તે પાદોન સાથે લગાડવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "૭:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદસપ્તવાદનમ્, સાર્ધસપ્તવાદનમ્, પાદોનસપ્તવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદસપ્તવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા સાત = સપાદ + સપ્ત. સવા એટલે ૧૫ મિનિટ પ્લસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "૯:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધનવવાદનમ્, સપાદનવવાદનમ્, પાદોનનવવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધનવવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા નવ = સાર્ધ + નવ. અડધો કલાક એટલે સાર્ધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "૧૦:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનએકાદશવાદનમ્, પાદોનદશવાદનમ્, સપાદએકાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનએકાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૧૦:૪૫ એટલે પોણા અગિયાર. પોણા = પાદોન, ૧૧ = એકાદશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "૧૧:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદએકાદશવાદનમ્, સાર્ધએકાદશવાદનમ્, પાદોનએકાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદએકાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા અગિયાર = સપાદ + એકાદશ. સપાદ એટલે ૧૫ મિનિટ વધારે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "૧૨:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદદ્વાદશવાદનમ્, સાર્ધદ્વાદશવાદનમ્, પાદોનદ્વાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદદ્વાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા બાર = સપાદ (સવા) + દ્વાદશ (૧૨).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "૧:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધએકવાદનમ્, સાર્ધૈકવાદનમ્, સપાદૈકવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધૈકવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાર્ધ + એક = સાર્ધૈક. અહીં અ+એ = ઐ ની સંધિ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "૨:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનત્રિવાદનમ્, પાદોનદ્વિવાદનમ્, સાર્ધત્રિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનત્રિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૨:૪૫ એટલે પોણા ત્રણ. પોણા = પાદોન, ત્રણ = ત્રિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "૪:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધચતુર્વાદનમ્, સપાદચતુર્વાદનમ્, પાદોનચતુર્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધચતુર્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા ચાર = સાર્ધ + ચતુર્. અડધો કલાક એટલે સાર્ધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "૬:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદષડ્વાદનમ્, સાર્ધષડ્વાદનમ્, પાદોનષડ્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદષડ્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા છ = સપાદ (સવા) + ષડ્ (છ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "૧૨:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનએકવાદનમ્, પાદોનૈકવાદનમ્, સપાદૈકવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનૈકવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૧૨:૪૫ એટલે પોણો એક. પાદોન + એક = પાદોનૈક. સંધિ ધ્યાનથી જુઓ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "૮:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદઅષ્ટવાદનમ્, સપાદાષ્ટવાદનમ્, સાર્ધાષ્ટવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદાષ્ટવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા આઠ = સપાદ + અષ્ટ = સપાદાષ્ટ. અહીં દીર્ઘ સંધિ થઈ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "૧૧:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધએકાદશવાદનમ્, સપાદએકાદશવાદનમ્, પાદોનએકાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધએકાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા અગિયાર = સાર્ધ + એકાદશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "૪:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનપંચવાદનમ્, પાદોનચતુર્વાદનમ્, સાર્ધપંચવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનપંચવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૪:૪૫ એટલે પોણા પાંચ. માટે પાદોન + પંચ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "૫:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધપંચવાદનમ્, સપાદપંચવાદનમ્, પાદોનપંચવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધપંચવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા પાંચ = સાર્ધ (સાડા) + પંચ (પાંચ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "૯:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદનવવાદનમ્, સાર્ધનવવાદનમ્, પાદોનનવવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદનવવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા નવ = સપાદ (સવા) + નવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "૧૦:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધદશવાદનમ્, સપાદદશવાદનમ્, પાદોનદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા દસ = સાર્ધ (સાડા) + દશ (દસ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "૧૧:૪૫ ને સંસ્કૃતમાં ........ કહેવાય. (પાદોનદ્વાદશવાદનમ્, પાદોનએકાદશવાદનમ્, સાર્ધદ્વાદશવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાદોનદ્વાદશવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> ૧૧:૪૫ એટલે પોણા બાર. માટે પાદોન + દ્વાદશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "૬:૩૦ ને સંસ્કૃતમાં ........ કહેવાય. (સાર્ધષડ્વાદનમ્, સપાદષડ્વાદનમ્, પાદોનષડ્વાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાર્ધષડ્વાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સાડા છ = સાર્ધ + ષડ્. ૩૦ મિનિટ એટલે સાર્ધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "૩:૧૫ ને સંસ્કૃતમાં ........ કહેવાય. (સપાદત્રિવાદનમ્, સાર્ધત્રિવાદનમ્, પાદોનત્રિવાદનમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સપાદત્રિવાદનમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</strong> સવા ત્રણ = સપાદ + ત્રિ. સવા એટલે ૧૫ મિનિટ વધારે.</p></div>"
+    }
+  ]
+}
