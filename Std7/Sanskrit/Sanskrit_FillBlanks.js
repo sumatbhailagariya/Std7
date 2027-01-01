@@ -896,3 +896,161 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "વિશ્વાસઃ નૈવ કર્તવ્યઃ (વિશ્વાસ ન જ કરવો)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એકં વનમ્ અસ્તિ । વને એકા ______ અસ્તિ । (શૃગાલઃ / અજા / વ્યાઘ્રઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અજા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'એકા' સ્ત્રીલિંગ છે, માટે તેની સાથે સ્ત્રીલિંગ શબ્દ 'અજા' (બકરી) જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સા સ્વસ્ય ______ વદતિ - 'પુત્ર ! અહં બહિઃ ગચ્છામિ' । (જનકમ્ / અનુજમ્ / પુત્રમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પુત્રમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તામાં બકરી તેના બચ્ચા (પુત્ર) સાથે વાત કરે છે, માટે 'પુત્રમ્' સાચો જવાબ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "અહં ______ આગચ્છામિ । (શીઘ્રમ્ / શનૈઃ / મન્દમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શીઘ્રમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ જલ્દી પાછા આવવાની વાત કરે ત્યારે 'શીઘ્રમ્' (ઝડપથી) શબ્દ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અત્રૈવ ______ । (તિષ્ઠતુ / ગચ્છતુ / પઠતુ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તિષ્ઠતુ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માતા બાળકને ઘરે રહેવા કહે છે, 'તિષ્ઠતુ' એટલે 'થોભવું અથવા રહેવું'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "અજા વનં ગચ્છતિ । શિશુઃ અપિ અનુસરણં ______ । (કરિષ્યતિ / કરોતિ / અભવત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કરોતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાર્તા વર્તમાનકાળમાં છે, તેથી 'કરોતિ' (કરે છે) ક્રિયાપદ આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શિશુઃ માર્ગં ______ । (જાનાતિ / પશ્યતિ / વિસ્મરતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિસ્મરતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળક નાનું હોવાથી રસ્તો ભૂલી જાય છે, ભૂલી જવા માટે સંસ્કૃતમાં 'વિસ્મરતિ' વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "અતઃ સઃ ______ । (ગાયતિ / હસતિ / રોદિતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોદિતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રસ્તો ભૂલી જવાથી બાળક રડવા લાગે, રડવા માટે 'રોદિતિ' શબ્દ પાઠમાં છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શૃગાલઃ શિશું ______ । (પશ્યતિ / ખાદતિ / તાડયતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પશ્યતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળ પહેલા બાળકને 'જુએ' છે, જોવા માટે 'પશ્યતિ' વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સઃ કોમલં ______ ખાદિતુમ્ ઇચ્છતિ । (ફલમ્ / પત્રમ્ / માંસમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માંસમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળ માંસાહારી પ્રાણી છે, એટલે તે 'માંસ' ખાવાની જ ઈચ્છા રાખે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "શૃગાલઃ વદતિ - 'ભવાન ______ ?' (કિમ / કુત્ર / કઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ વ્યક્તિ કે પ્રાણી વિશે 'કોણ' પૂછવું હોય ત્યારે પુલ્લિંગમાં 'કઃ' વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "કિમર્થં ______ ? (હસતિ / રોદિતિ / ક્રીડતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોદિતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળક રડતું હતું એટલે શિયાળે પૂછ્યું, 'શા માટે રડો છો?' એટલે 'રોદિતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "શૃગાલઃ ______ અસ્તિ । (વચકઃ / નિપુણઃ / દયાલુઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વચકઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં શિયાળ માટે 'વચકઃ' (છેતરામણું/લુચ્ચું) શબ્દ વપરાયો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "તવ માતા અન્વિષ્યતિ । ______ ચલતુ । (તત્ર / અત્ર / કુત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તત્ર</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ત્યાં ચલો' કહેવા માટે 'તત્ર' અવ્યય વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "મમ સહ ______ । (આગચ્છતુ / પઠતુ / લિખતુ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આગચ્છતુ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળ બાળકને સાથે આવવા કહે છે, એટલે 'આગચ્છતુ' (આવો) સાચો જવાબ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "અજાશિશુઃ વદતિ - 'અહં ભવન્તં ન ______' । (પશ્યામિ / જાનામિ / પૃચ્છામિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જાનામિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળક કહે છે 'હું તમને ઓળખતો (જાણતો) નથી', જાણવા માટે 'જાનામિ' વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "મમ માતા વદતિ - '______ સહ કુત્રાપિ ન ગન્તવ્યમ્' । (મિત્રૈઃ / અપરિચિતેન / જનકેન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અપરિચિતેન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ પાઠનો મુખ્ય બોધ છે કે 'અજાણી વ્યક્તિ' (અપરિચિત) સાથે ક્યાંય ન જવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વચકઃ શૃગાલઃ વદતિ - 'મમ વિષયે ______ મા અસ્તુ' । (ક્રોધઃ / ભયમ્ / ચિન્તા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચિન્તા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લુચ્ચું શિયાળ બાળકને ભોળવવા કહે છે, 'મારી બાબતમાં ચિંતા ન કરો'. 'ચિન્તા' સાચો શબ્દ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "પશ્યતુ, તત્ર એકઃ ______ વૃક્ષઃ અસ્તિ । (આમ્ર / પીપલ / વટ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પીપલ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં શિયાળ 'પીપળાના વૃક્ષ' (પીપલ વૃક્ષઃ) નો ઉલ્લેખ કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "અજાશિશુઃ શૃગાલેન સહ ______ । (ગચ્છતિ / ખાદતિ / ક્રીડતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગચ્છતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળક શિયાળની વાતોમાં આવીને તેની સાથે 'જાય' છે, એટલે 'ગચ્છતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "તસ્મિન્ ક્ષણે અજા ______ । (આગચ્છતિ / ગચ્છતિ / પશ્યતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આગચ્છતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે બાળક જતું હોય ત્યારે માતા બકરી 'આવે છે', એટલે 'આગચ્છતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "સ્વપુત્રેણ સહ વચકં શૃગાલં દૃષ્ટ્વા અજા ______ । (હસતિ / વદતિ / રોદિતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વદતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળને જોઈને બકરી તેના પુત્રને 'કહે છે' અથવા પૂછે છે, એટલે 'વદતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "પુત્ર ! ભવાન એતેન સહ ______ ગચ્છતિ ? (કિમર્થં / કથં / કુત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કિમર્થં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માતા કારણ પૂછે છે કે તું 'શા માટે' આની સાથે જાય છે, એટલે 'કિમર્થં'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "અસ્ય ______ ન કર્તવ્યઃ । (વિશ્વાસઃ / આદરઃ / સત્કારઃ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિશ્વાસઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠનું શીર્ષક જ 'વિશ્વાસઃ નૈવ કર્તવ્યઃ' છે, એટલે અજાણ્યાનો 'વિશ્વાસ' ન કરવો જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "શિશુઃ માતુઃ સમીપં ______ । (ગચ્છતિ / ધાવતિ / પશ્યતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધાવતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): માતાને જોઈને બાળક તેની પાસે 'દોડી' જાય છે, દોડવા માટે 'ધાવતિ' વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "અજા શૃગાલાય ______ । (ક્રુધ્યતિ / હસતિ / રક્ષતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્રુધ્યતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળની લુચ્ચાઈ જોઈને બકરી 'ગુસ્સે થાય' છે, એટલે 'ક્રુધ્યતિ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "અજા શૃગાલં ______ । (પ્રહરતિ / ખાદતિ / વદતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રહરતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બકરી શિયાળ પર 'પ્રહાર' (હુમલો) કરે છે, તેથી 'પ્રહરતિ' સાચો જવાબ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "શૃગાલઃ ______ । (પલાયતે / તિષ્ઠતિ / ગાયતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પલાયતે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રહારથી બચવા શિયાળ 'ભાગી જાય' છે, ભાગવા માટે 'પલાયતે' શબ્દ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "અજા શિશું વદતિ - 'પુત્ર ! ______ સહ વિશ્વાસઃ નૈવ કર્તવ્યઃ' । (અપરિચિતેન / પરિચિતેન / મિત્રેણ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અપરિચિતેન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેમને ઓળખતા નથી તેવા 'અપરિચિત' લોકોનો વિશ્વાસ ન કરવો તે જ પાઠનો સંદેશ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "ન મૈત્રી કર્તવ્યઃ ન ______ ગન્તવ્યમ્ । (કુત્રાપિ / અત્ર / તત્ર)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કુત્રાપિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ક્યાંય પણ' ન જવું, તેના માટે સંસ્કૃતમાં 'કુત્રાપિ' (કુત્ર + અપિ) શબ્દ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "શિશુઃ મુખાદ્ ઘટનાં શ્રુત્વા અજા ______ । (ક્રુધ્યતિ / હસતિ / ભ્રમતિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ક્રુધ્યતિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળકના મોઢેથી વાત સાંભળીને માતા 'ગુસ્સે' થાય છે. ગુસ્સા માટે 'ક્રુધ્યતિ' ક્રિયાપદ યાદ રાખો.</p></div>"
+    }
+  ]
+}
