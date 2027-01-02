@@ -1420,3 +1420,136 @@ var Std7_Sanskrit_FillBlanks = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "વિશ્વબન્ધુત્વમ્ (વિશ્વબંધુત્વ)",
+  "questionType": "ખાલી જગ્યા પૂરો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ઉત્સવે, વ્યસને, દુર્ભિક્ષે ... ચ યઃ સહાયતાં કરોતિ સઃ બન્ધુઃ ભવતિ. (રાષ્ટ્રવિપ્લવે, ગૃહે, વિદ્યાલયે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રાષ્ટ્રવિપ્લવે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠની પ્રથમ પંક્તિ યાદ રાખો: ઉત્સવ, વ્યસન, દુષ્કાળ અને દેશ પર આપત્તિ (રાષ્ટ્રવિપ્લવ) સમયે જે સાથે રહે તે જ સાચો ભાઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યદિ વિશ્વે સર્વત્ર એતાદૃશઃ ભાવઃ ભવેત્ તદા ... સંભવતિ. (યુદ્ધમ્, વિશ્વબન્ધુત્વમ્, અશાંતિ:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિશ્વબન્ધુત્વમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સર્વત્ર એતાદૃશઃ ભાવઃ' એટલે કે ભાઈચારાની ભાવના હોય તો જ વિશ્વબંધુત્વ શક્ય બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "અધુના નિખિલે જગતિ ... વાતાવરણમ્ અસ્તિ. (શાંતિપૂર્ણમ્, અશાન્તેઃ કલહસ્ય ચ, સુખદમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અશાન્તેઃ કલહસ્ય ચ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વર્તમાન સમય (અધુના) ની સ્થિતિ નકારાત્મક છે, માટે 'અશાંતિ' અને 'કલહ' શબ્દો યાદ રાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "માનવાઃ પરસ્પરં ન ... (વિશ્વાસન્તિ, પઠન્તિ, ખાદન્તિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિશ્વાસન્તિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આજે માણસો એકબીજા પર 'વિશ્વાસ' કરતા નથી. સંસ્કૃતમાં વિશ્વાસ માટે 'વિશ્વાસન્તિ' ક્રિયાપદ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "તે પરસ્ય કષ્ટં સ્વકીયં કષ્ટં ન ... (લિખન્તિ, ગણયન્તિ, પશ્યન્તિ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગણયન્તિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ગણયન્તિ' એટલે ગણતા નથી. બીજાના દુઃખને પોતાનું દુઃખ ગણતા નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સંસારે સર્વત્ર વિદ્વેષસ્ય, શત્રુતાયાઃ, ... ચ ભાવના દૃશ્યતે. (હિંસાયા:, કરુણાયા:, મિત્રતાયા:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિંસાયા:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દ્વેષ અને શત્રુતા સાથે ત્રીજો નકારાત્મક શબ્દ 'હિંસા' જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "દેશાનાં વિકાસઃ અપિ ... ભવતિ. (સફલ:, અવરુદ્ધ:, શીઘ્ર:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અવરુદ્ધ:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અશાંતિ હોય તો વિકાસ અટકી જાય. સંસ્કૃતમાં 'અટકી જવું' એટલે 'અવરુદ્ધઃ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ઇયં મહતી ... યત્ એકઃ દેશઃ અન્યેન દેશેન સહ શુદ્ધેન હૃદયેન બન્ધુતાયાઃ વ્યવહારં કુર્યાત્. (આવશ્યકતા, લઘુતા, શૂન્યતા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આવશ્યકતા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિશ્વશાંતિ માટે ભાઈચારાની 'આવશ્યકતા' છે, તે મુખ્ય વિચાર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિશ્વસ્ય જનેષુ એષા ... અનિવાર્યા. (શત્રુતા, ભાવના, ઘૃણા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભાવના</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લોકોમાં બંધુત્વની 'ભાવના' હોવી અનિવાર્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "તતઃ વિકસિતાવિકસિતયોઃ દેશયોઃ મધ્યે સ્વસ્થા ... ભવિષ્યતિ. (સ્પર્ધા, મિત્રતા, યુદ્ધમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્પર્ધા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બે દેશો વચ્ચે 'સ્વસ્થ સ્પર્ધા' (Healthy Competition) શબ્દ પાઠમાં વપરાયો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સર્વે દેશાઃ જ્ઞાનવિજ્ઞાનયોઃ ક્ષેત્રે ... ભાવનયા ચ સહયોગેન સમૃદ્ધિં પ્રાપ્તું સમર્થાઃ ભવિષ્યન્તિ. (મૈત્રીભાવનયા, અહંકારભાવનયા, શત્રુભાવનયા)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મૈત્રીભાવનયા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સમૃદ્ધિ મેળવવા માટે 'મૈત્રી' (મિત્રતા) ની ભાવના જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સૂર્યસ્ય ચન્દ્રસ્ય ચ પ્રકાશઃ સર્વત્ર ... પ્રસ રતિ. (સમાનરૂપેણ, પૃથક્-પૃથક્, અન્ધકારે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાનરૂપેણ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કુદરત ક્યારેય ભેદભાવ રાખતી નથી, સૂર્ય-ચંદ્રનો પ્રકાશ 'સમાન' હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પ્રકૃતિઃ અપિ સર્વેષુ ... વ્યવહરતિ. (સમત્વેન, ક્રોધેન, વિષમતાયા:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમત્વેન</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સમત્વેન' એટલે સમાન રીતે. પ્રકૃતિ બધા સાથે સમાન વ્યવહાર કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "તસ્માત્ અસ્માભિઃ સર્વૈઃ પરસ્પરં ... વિહાય વિશ્વબન્ધુત્વં સ્થાપનીયમ્. (વૈરભાવમ્, મૈત્રીભાવમ્, સ્નેહભાવમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વૈરભાવમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વિહાય' એટલે છોડીને. વિશ્વબંધુત્વ માટે 'વૈરભાવ' (દુશ્મનાવટ) છોડવી પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "અયં નિજઃ પરો વેતિ ગણના ... (લઘુચેતસામ્, ઉદારચરિતાનામ્, મહાત્મનામ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લઘુચેતસામ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'આ મારું છે અને આ પારકું છે' આવી ગણતરી સંકુચિત મનવાળા (લઘુચેતસામ્) કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ઉદારચરિતાનાં તુ ... કુટુમ્બકમ્. (વસુધૈવ, ગૃહમેવ, દેશમેવ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વસુધૈવ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વસુધા + એવ = વસુધૈવ (આખી પૃથ્વી જ). ઉદાર હૃદયવાળા માટે પૃથ્વી જ પરિવાર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સમર્થાઃ દેશાઃ અસમર્થાન્ દેશાન્ પ્રતિ ... ભાવં પ્રદર્શયન્તિ. (ઉપેક્ષા, દયા, સન્માન)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપેક્ષા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શક્તિશાળી દેશો ગરીબ દેશોની 'ઉપેક્ષા' (તિરસ્કાર/અવગણના) કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સંસ્કૃત વ્યાકરણ મુજબ: 'નમઃ' શબ્દ સાથે કઈ વિભક્તિ વપરાય છે? (તૃતીયા, ચતુર્થી, પંચમી)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુર્થી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો - 'નમઃ યોગે ચતુર્થી'. જેમ કે, શ્રી ગણેશાય નમઃ, ગુરવે નમઃ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ગુરુવે ... . (નમઃ, સ્વાહા, અલમ્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નમઃ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ગુરુવે' એ ગુરુ શબ્દનું ચતુર્થી વિભક્તિનું રૂપ છે, જેની સાથે 'નમઃ' વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "બાલિકાઃ ... સહ વિદ્યાલયં ગચ્છન્તિ. (બાલકૈ:, બાલકાન્, બાલકાત)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાલકૈ:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સહ' (સાથે) શબ્દ હોય ત્યારે હંમેશા તૃતીયા વિભક્તિ લાગે. (બાલકૈ: એ તૃતીયા બહુવચન છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વિશ્વબંધુત્વનો અર્થ શું થાય? (વિશ્વ પ્રત્યે ભાઈચારો, વિશ્વ યુદ્ધ, દેશનો વિકાસ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિશ્વ પ્રત્યે ભાઈચારો</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિશ્વ + બંધુ (ભાઈ) + ત્વ (ભાવ) = આખા વિશ્વને પરિવાર માનવાની ભાવના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "દુર્ભિક્ષે શબ્દનો અર્થ ... થાય છે. (દુષ્કાળમાં, તહેવારમાં, રાતમાં)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દુષ્કાળમાં</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'દુર્' એટલે ખરાબ અને 'ભિક્ષા' એટલે અન્ન મળવું. જ્યાં અન્ન મળવું મુશ્કેલ હોય તે 'દુષ્કાળ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "... પરિતઃ કૃષિક્ષેત્રાણિ સન્તિ. (ગ્રામમ્, ગ્રામેણ, ગ્રામાત્)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગ્રામમ્</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'પરિતઃ' (ચારે બાજુ) શબ્દની સાથે હંમેશા દ્વિતીયા વિભક્તિ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "મંચસ્ય ... અભિનેતારઃ ઉપવિશન્તિ. (ઉપરિ, અધ:, અન્ત:)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉપરિ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સ્ટેજ (મંચ) ની ઉપર જ કલાકારો બેસે, એટલે 'ઉપરિ' સાચો જવાબ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "શત્રુતાયાઃ પદનો વિરોધી પદ ... છે. (મિત્રતાયા:, હિંસાયા:, વિદ્વેષસ્ય)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિત્રતાયા:</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શત્રુ (દુશ્મન) નું વિરોધી મિત્ર થાય, તેથી શત્રુતાયાઃ નું મિત્રતાયાઃ.</p></div>"
+    }
+  ]
+}
